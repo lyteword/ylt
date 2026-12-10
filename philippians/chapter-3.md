@@ -1,8 +1,7 @@
 ---
-title: "Philippians 3 YLT | Read the Bible Online"
+title: "Philippians 3"
 linkTitle: "3"
-description: >
-  Read Philippians 3 Online | As to the rest, my brethren, rejoice in the Lord; the same things to write to you to me indeed is not tiresome, and for you [is] sure...
+description: "Philippians 3 (YLT): As to the rest, my brethren, rejoice in the Lord; the same things to write to you to me indeed is not tiresome, and for you [is] sure..."
 weight: 3
 ---
 

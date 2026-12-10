@@ -1,8 +1,7 @@
 ---
-title: "Philippians 1 YLT | Read the Bible Online"
+title: "Philippians 1"
 linkTitle: "1"
-description: >
-  Read Philippians 1 Online | Paul and Timotheus, servants of Jesus Christ, to all the saints in Christ Jesus who are in Philippi, with overseers and ministrants...
+description: "Philippians 1 (YLT): Paul and Timotheus, servants of Jesus Christ, to all the saints in Christ Jesus who are in Philippi, with overseers and ministrants..."
 weight: 1
 ---
 
