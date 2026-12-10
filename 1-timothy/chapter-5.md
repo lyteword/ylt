@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 5 YLT | Read the Bible Online"
+title: "1 Timothy 5"
 linkTitle: "5"
-description: >
-  Read 1 Timothy 5 Online | An aged person thou mayest not rebuke, but be entreating as a father; younger persons as brethren...
+description: "1 Timothy 5 (YLT): An aged person thou mayest not rebuke, but be entreating as a father; younger persons as brethren..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 3 YLT | Read the Bible Online"
+title: "1 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 1 Timothy 3 Online | Stedfast [is] the word: If any one the oversight doth long for, a right work he desireth...
+description: "1 Timothy 3 (YLT): Stedfast [is] the word: If any one the oversight doth long for, a right work he desireth..."
 weight: 3
 ---
 

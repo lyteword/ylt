@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 4 YLT | Read the Bible Online"
+title: "1 Timothy 4"
 linkTitle: "4"
-description: >
-  Read 1 Timothy 4 Online | And the Spirit expressly speaketh, that in latter times shall certain fall away from the faith, giving heed to seducing spirits and teachings of demons...
+description: "1 Timothy 4 (YLT): And the Spirit expressly speaketh, that in latter times shall certain fall away from the faith, giving heed to seducing spirits and teachings of demons..."
 weight: 4
 ---
 

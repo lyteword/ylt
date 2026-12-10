@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 1 YLT | Read the Bible Online"
+title: "1 Timothy 1"
 linkTitle: "1"
-description: >
-  Read 1 Timothy 1 Online | Paul, an apostle of Jesus Christ, according to a command of God our Saviour, and of the Lord Jesus Christ our hope...
+description: "1 Timothy 1 (YLT): Paul, an apostle of Jesus Christ, according to a command of God our Saviour, and of the Lord Jesus Christ our hope..."
 weight: 1
 ---
 
