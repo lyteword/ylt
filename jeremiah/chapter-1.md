@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 1 YLT | Read the Bible Online"
+title: "Jeremiah 1"
 linkTitle: "1"
-description: >
-  Read Jeremiah 1 Online | Words of Jeremiah son of Hilkiah, of the priests who [are] in Anathoth, in the land of Benjamin...
+description: "Jeremiah 1 (YLT): Words of Jeremiah son of Hilkiah, of the priests who [are] in Anathoth, in the land of Benjamin..."
 weight: 1
 ---
 

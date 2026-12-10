@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 4 YLT | Read the Bible Online"
+title: "Jeremiah 4"
 linkTitle: "4"
-description: >
-  Read Jeremiah 4 Online | If thou dost turn back, O Israel, An affirmation of Jehovah, unto Me turn back, And if thou dost turn aside Thine abominations from My face, Then thou dost not bemoan...
+description: "Jeremiah 4 (YLT): If thou dost turn back, O Israel, An affirmation of Jehovah, unto Me turn back, And if thou dost turn aside Thine abominations from My face, Then thou dost not bemoan..."
 weight: 4
 ---
 

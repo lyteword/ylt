@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 38 YLT | Read the Bible Online"
+title: "Jeremiah 38"
 linkTitle: "38"
-description: >
-  Read Jeremiah 38 Online | And Shephatiah son of Mattan, and Gedaliah son of Pashhur, and Jucal son of Shelemiah, and Pashhur son of Malchiah, hear the words that Jeremiah is speaking unto all the people, saying...
+description: "Jeremiah 38 (YLT): And Shephatiah son of Mattan, and Gedaliah son of Pashhur, and Jucal son of Shelemiah, and Pashhur son of Malchiah, hear the words that Jeremiah is speaking unto all the people, saying..."
 weight: 38
 ---
 

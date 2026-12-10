@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 26 YLT | Read the Bible Online"
+title: "Jeremiah 26"
 linkTitle: "26"
-description: >
-  Read Jeremiah 26 Online | In the beginning of the reign of Jehoiakim son of Josiah, king of Judah, hath this word been from Jehovah, saying...
+description: "Jeremiah 26 (YLT): In the beginning of the reign of Jehoiakim son of Josiah, king of Judah, hath this word been from Jehovah, saying..."
 weight: 26
 ---
 

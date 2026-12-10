@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 33 YLT | Read the Bible Online"
+title: "Jeremiah 33"
 linkTitle: "33"
-description: >
-  Read Jeremiah 33 Online | And there is a word of Jehovah unto Jeremiah a second time — and he [is] yet detained in the court of the prison — saying...
+description: "Jeremiah 33 (YLT): And there is a word of Jehovah unto Jeremiah a second time — and he [is] yet detained in the court of the prison — saying..."
 weight: 33
 ---
 

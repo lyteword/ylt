@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 14 YLT | Read the Bible Online"
+title: "Jeremiah 14"
 linkTitle: "14"
-description: >
-  Read Jeremiah 14 Online | That which hath been the word of Jehovah unto Jeremiah concerning the matters of the dearths...
+description: "Jeremiah 14 (YLT): That which hath been the word of Jehovah unto Jeremiah concerning the matters of the dearths..."
 weight: 14
 ---
 

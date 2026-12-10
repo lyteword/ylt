@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 20 YLT | Read the Bible Online"
+title: "Jeremiah 20"
 linkTitle: "20"
-description: >
-  Read Jeremiah 20 Online | And Pashhur son of Immer the priest — who also [is] overseer, leader in the house of Jehovah — heareth Jeremiah prophesying these things...
+description: "Jeremiah 20 (YLT): And Pashhur son of Immer the priest — who also [is] overseer, leader in the house of Jehovah — heareth Jeremiah prophesying these things..."
 weight: 20
 ---
 

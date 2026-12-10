@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 24 YLT | Read the Bible Online"
+title: "Jeremiah 24"
 linkTitle: "24"
-description: >
-  Read Jeremiah 24 Online | Jehovah hath shewed me, and lo, two baskets of figs, appointed before the temple of Jehovah, — after the removing by Nebuchadrezzar king of Babylon, of Jeconiah, son of Jehoiakim king of Judah, and the heads of Judah, and the artisan, and the smith, from Jerusalem, when he bringeth them into Babylon ...
+description: "Jeremiah 24 (YLT): Jehovah hath shewed me, and lo, two baskets of figs, appointed before the temple of Jehovah, — after the removing by Nebuchadrezzar king of Babylon, of Jeconiah, son of Jehoiakim king of Judah, and the heads of Judah, and the artisan, and the smith, from Jerusalem, when he bringeth them into Babylon ..."
 weight: 24
 ---
 
