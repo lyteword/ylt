@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 2 YLT | Read the Bible Online"
+title: "Ephesians 2"
 linkTitle: "2"
-description: >
-  Read Ephesians 2 Online | Also you — being dead in the trespasses and the sins...
+description: "Ephesians 2 (YLT): Also you — being dead in the trespasses and the sins..."
 weight: 2
 ---
 

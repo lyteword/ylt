@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 3 YLT | Read the Bible Online"
+title: "Ephesians 3"
 linkTitle: "3"
-description: >
-  Read Ephesians 3 Online | For this cause, I Paul, the prisoner of Christ Jesus for you the nations...
+description: "Ephesians 3 (YLT): For this cause, I Paul, the prisoner of Christ Jesus for you the nations..."
 weight: 3
 ---
 
