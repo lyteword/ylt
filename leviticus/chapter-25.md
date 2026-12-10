@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 25 YLT | Read the Bible Online"
+title: "Leviticus 25"
 linkTitle: "25"
-description: >
-  Read Leviticus 25 Online | And Jehovah speaketh unto Moses, in mount Sinai, saying...
+description: "Leviticus 25 (YLT): And Jehovah speaketh unto Moses, in mount Sinai, saying..."
 weight: 25
 ---
 

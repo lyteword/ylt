@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 26 YLT | Read the Bible Online"
+title: "Leviticus 26"
 linkTitle: "26"
-description: >
-  Read Leviticus 26 Online | 'Ye do not make to yourselves idols; and graven image or standing image ye do not set up to yourselves; and a stone of imagery ye do not put in your land, to bow yourselves to it; for I [am] Jehovah your God...
+description: "Leviticus 26 (YLT): 'Ye do not make to yourselves idols; and graven image or standing image ye do not set up to yourselves; and a stone of imagery ye do not put in your land, to bow yourselves to it; for I [am] Jehovah your God..."
 weight: 26
 ---
 

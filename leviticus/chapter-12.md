@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 12 YLT | Read the Bible Online"
+title: "Leviticus 12"
 linkTitle: "12"
-description: >
-  Read Leviticus 12 Online | And Jehovah speaketh unto Moses, saying...
+description: "Leviticus 12 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 12
 ---
 

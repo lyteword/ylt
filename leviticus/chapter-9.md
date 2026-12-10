@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 9 YLT | Read the Bible Online"
+title: "Leviticus 9"
 linkTitle: "9"
-description: >
-  Read Leviticus 9 Online | And it cometh to pass on the eighth day, Moses hath called for Aaron and for his sons, and for the elders of Israel...
+description: "Leviticus 9 (YLT): And it cometh to pass on the eighth day, Moses hath called for Aaron and for his sons, and for the elders of Israel..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 YLT | Read the Bible Online"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Read Leviticus 20 Online | And Jehovah speaketh unto Moses, saying...
+description: "Leviticus 20 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 20
 ---
 

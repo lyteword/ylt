@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 13 YLT | Read the Bible Online"
+title: "Leviticus 13"
 linkTitle: "13"
-description: >
-  Read Leviticus 13 Online | And Jehovah speaketh unto Moses, and unto Aaron, saying...
+description: "Leviticus 13 (YLT): And Jehovah speaketh unto Moses, and unto Aaron, saying..."
 weight: 13
 ---
 
