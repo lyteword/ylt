@@ -1,8 +1,7 @@
 ---
-title: "Ezra 6 YLT | Read the Bible Online"
+title: "Ezra 6"
 linkTitle: "6"
-description: >
-  Read Ezra 6 Online | Then Darius the king made a decree, and they sought in the house of the books of the treasuries placed there in Babylon...
+description: "Ezra 6 (YLT): Then Darius the king made a decree, and they sought in the house of the books of the treasuries placed there in Babylon..."
 weight: 6
 ---
 
