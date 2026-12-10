@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 4 YLT | Read the Bible Online"
+title: "2 Timothy 4"
 linkTitle: "4"
-description: >
-  Read 2 Timothy 4 Online | I do fully testify, then, before God, and the Lord Jesus Christ, who is about to judge living and dead at his manifestation and his reign ...
+description: "2 Timothy 4 (YLT): I do fully testify, then, before God, and the Lord Jesus Christ, who is about to judge living and dead at his manifestation and his reign ..."
 weight: 4
 ---
 
