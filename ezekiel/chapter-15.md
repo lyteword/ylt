@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 15 YLT | Read the Bible Online"
+title: "Ezekiel 15"
 linkTitle: "15"
-description: >
-  Read Ezekiel 15 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 15 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 15
 ---
 

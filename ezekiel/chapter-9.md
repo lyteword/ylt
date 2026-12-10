@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 9 YLT | Read the Bible Online"
+title: "Ezekiel 9"
 linkTitle: "9"
-description: >
-  Read Ezekiel 9 Online | And He crieth in mine ears — a loud voice — saying, 'Drawn near have inspectors of the city, and each his destroying weapon in his hand....
+description: "Ezekiel 9 (YLT): And He crieth in mine ears — a loud voice — saying, 'Drawn near have inspectors of the city, and each his destroying weapon in his hand..."
 weight: 9
 ---
 

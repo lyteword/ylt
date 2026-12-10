@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 22 YLT | Read the Bible Online"
+title: "Ezekiel 22"
 linkTitle: "22"
-description: >
-  Read Ezekiel 22 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 22 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 22
 ---
 

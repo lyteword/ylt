@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 13 YLT | Read the Bible Online"
+title: "Ezekiel 13"
 linkTitle: "13"
-description: >
-  Read Ezekiel 13 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 13 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 13
 ---
 

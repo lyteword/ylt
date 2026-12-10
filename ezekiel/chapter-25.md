@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 25 YLT | Read the Bible Online"
+title: "Ezekiel 25"
 linkTitle: "25"
-description: >
-  Read Ezekiel 25 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 25 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 12 YLT | Read the Bible Online"
+title: "Ezekiel 12"
 linkTitle: "12"
-description: >
-  Read Ezekiel 12 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 12 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 12
 ---
 

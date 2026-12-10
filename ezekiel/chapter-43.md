@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 43 YLT | Read the Bible Online"
+title: "Ezekiel 43"
 linkTitle: "43"
-description: >
-  Read Ezekiel 43 Online | And he causeth me to go to the gate, the gate that is looking eastward...
+description: "Ezekiel 43 (YLT): And he causeth me to go to the gate, the gate that is looking eastward..."
 weight: 43
 ---
 
