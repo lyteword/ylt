@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 17 YLT | Read the Bible Online"
+title: "Deuteronomy 17"
 linkTitle: "17"
-description: >
-  Read Deuteronomy 17 Online | 'Thou dost not sacrifice to Jehovah thy God ox or sheep in which there is a blemish — any evil thing; for it [is] the abomination of Jehovah thy God...
+description: "Deuteronomy 17 (YLT): 'Thou dost not sacrifice to Jehovah thy God ox or sheep in which there is a blemish — any evil thing; for it [is] the abomination of Jehovah thy God..."
 weight: 17
 ---
 

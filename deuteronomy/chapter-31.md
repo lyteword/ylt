@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 31 YLT | Read the Bible Online"
+title: "Deuteronomy 31"
 linkTitle: "31"
-description: >
-  Read Deuteronomy 31 Online | And Moses goeth and speaketh these words unto all Israel...
+description: "Deuteronomy 31 (YLT): And Moses goeth and speaketh these words unto all Israel..."
 weight: 31
 ---
 

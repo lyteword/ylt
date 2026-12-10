@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 11 YLT | Read the Bible Online"
+title: "Deuteronomy 11"
 linkTitle: "11"
-description: >
-  Read Deuteronomy 11 Online | 'And thou hast loved Jehovah thy God, and kept His charge, and His statutes, and His judgments, and His commands, all the days...
+description: "Deuteronomy 11 (YLT): 'And thou hast loved Jehovah thy God, and kept His charge, and His statutes, and His judgments, and His commands, all the days..."
 weight: 11
 ---
 

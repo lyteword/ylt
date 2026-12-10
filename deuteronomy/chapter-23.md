@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 23 YLT | Read the Bible Online"
+title: "Deuteronomy 23"
 linkTitle: "23"
-description: >
-  Read Deuteronomy 23 Online | 'One wounded, bruised, or cut in the member doth not enter into the assembly of Jehovah...
+description: "Deuteronomy 23 (YLT): 'One wounded, bruised, or cut in the member doth not enter into the assembly of Jehovah..."
 weight: 23
 ---
 
