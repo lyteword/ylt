@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 7 YLT | Read the Bible Online"
+title: "2 Samuel 7"
 linkTitle: "7"
-description: >
-  Read 2 Samuel 7 Online | And it cometh to pass, when the king sat in his house, and Jehovah hath given rest to him round about, from all his enemies...
+description: "2 Samuel 7 (YLT): And it cometh to pass, when the king sat in his house, and Jehovah hath given rest to him round about, from all his enemies..."
 weight: 7
 ---
 

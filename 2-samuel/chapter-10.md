@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 10 YLT | Read the Bible Online"
+title: "2 Samuel 10"
 linkTitle: "10"
-description: >
-  Read 2 Samuel 10 Online | And it cometh to pass afterwards, that the king of the Bene-Ammon dieth, and Hanun his son reigneth in his stead...
+description: "2 Samuel 10 (YLT): And it cometh to pass afterwards, that the king of the Bene-Ammon dieth, and Hanun his son reigneth in his stead..."
 weight: 10
 ---
 

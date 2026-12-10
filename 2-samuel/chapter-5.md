@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 5 YLT | Read the Bible Online"
+title: "2 Samuel 5"
 linkTitle: "5"
-description: >
-  Read 2 Samuel 5 Online | And all the tribes of Israel come unto David, to Hebron, and speak, saying, 'Lo, we [are] thy bone and thy flesh...
+description: "2 Samuel 5 (YLT): And all the tribes of Israel come unto David, to Hebron, and speak, saying, 'Lo, we [are] thy bone and thy flesh..."
 weight: 5
 ---
 
