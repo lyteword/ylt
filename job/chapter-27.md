@@ -1,8 +1,7 @@
 ---
-title: "Job 27 YLT | Read the Bible Online"
+title: "Job 27"
 linkTitle: "27"
-description: >
-  Read Job 27 Online | And Job addeth to lift up his simile, and saith: ...
+description: "Job 27 (YLT): And Job addeth to lift up his simile, and saith: ..."
 weight: 27
 ---
 

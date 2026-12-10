@@ -1,8 +1,7 @@
 ---
-title: "Job 12 YLT | Read the Bible Online"
+title: "Job 12"
 linkTitle: "12"
-description: >
-  Read Job 12 Online | And Job answereth and saith: ...
+description: "Job 12 (YLT): And Job answereth and saith: ..."
 weight: 12
 ---
 

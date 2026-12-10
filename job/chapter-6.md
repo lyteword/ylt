@@ -1,8 +1,7 @@
 ---
-title: "Job 6 YLT | Read the Bible Online"
+title: "Job 6"
 linkTitle: "6"
-description: >
-  Read Job 6 Online | And Job answereth and saith: ...
+description: "Job 6 (YLT): And Job answereth and saith: ..."
 weight: 6
 ---
 

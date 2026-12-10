@@ -1,8 +1,7 @@
 ---
-title: "Job 32 YLT | Read the Bible Online"
+title: "Job 32"
 linkTitle: "32"
-description: >
-  Read Job 32 Online | And these three men cease from answering Job, for he [is] righteous in his own eyes...
+description: "Job 32 (YLT): And these three men cease from answering Job, for he [is] righteous in his own eyes..."
 weight: 32
 ---
 

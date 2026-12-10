@@ -1,8 +1,7 @@
 ---
-title: "Job 3 YLT | Read the Bible Online"
+title: "Job 3"
 linkTitle: "3"
-description: >
-  Read Job 3 Online | After this hath Job opened his mouth, and revileth his day...
+description: "Job 3 (YLT): After this hath Job opened his mouth, and revileth his day..."
 weight: 3
 ---
 

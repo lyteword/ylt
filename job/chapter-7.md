@@ -1,8 +1,7 @@
 ---
-title: "Job 7 YLT | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | Is there not a warfare to man on earth? And as the days of an hireling his days...
+description: "Job 7 (YLT): Is there not a warfare to man on earth? And as the days of an hireling his days..."
 weight: 7
 ---
 

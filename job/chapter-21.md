@@ -1,8 +1,7 @@
 ---
-title: "Job 21 YLT | Read the Bible Online"
+title: "Job 21"
 linkTitle: "21"
-description: >
-  Read Job 21 Online | And Job answereth and saith: ...
+description: "Job 21 (YLT): And Job answereth and saith: ..."
 weight: 21
 ---
 

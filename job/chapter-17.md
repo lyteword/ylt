@@ -1,8 +1,7 @@
 ---
-title: "Job 17 YLT | Read the Bible Online"
+title: "Job 17"
 linkTitle: "17"
-description: >
-  Read Job 17 Online | My spirit hath been destroyed, My days extinguished — graves [are] for me...
+description: "Job 17 (YLT): My spirit hath been destroyed, My days extinguished — graves [are] for me..."
 weight: 17
 ---
 

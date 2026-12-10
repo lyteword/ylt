@@ -1,8 +1,7 @@
 ---
-title: "Job 41 YLT | Read the Bible Online"
+title: "Job 41"
 linkTitle: "41"
-description: >
-  Read Job 41 Online | Dost thou draw leviathan with an angle? And with a rope thou lettest down — his tongue...
+description: "Job 41 (YLT): Dost thou draw leviathan with an angle? And with a rope thou lettest down — his tongue..."
 weight: 41
 ---
 

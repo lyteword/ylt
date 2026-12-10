@@ -1,8 +1,7 @@
 ---
-title: "Job 34 YLT | Read the Bible Online"
+title: "Job 34"
 linkTitle: "34"
-description: >
-  Read Job 34 Online | And Elihu answereth and saith...
+description: "Job 34 (YLT): And Elihu answereth and saith..."
 weight: 34
 ---
 

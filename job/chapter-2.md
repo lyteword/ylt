@@ -1,8 +1,7 @@
 ---
-title: "Job 2 YLT | Read the Bible Online"
+title: "Job 2"
 linkTitle: "2"
-description: >
-  Read Job 2 Online | And the day is, that sons of God come in to station themselves by Jehovah, and there doth come also the Adversary in their midst to station himself by Jehovah...
+description: "Job 2 (YLT): And the day is, that sons of God come in to station themselves by Jehovah, and there doth come also the Adversary in their midst to station himself by Jehovah..."
 weight: 2
 ---
 

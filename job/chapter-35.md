@@ -1,8 +1,7 @@
 ---
-title: "Job 35 YLT | Read the Bible Online"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Read Job 35 Online | And Elihu answereth and saith: ...
+description: "Job 35 (YLT): And Elihu answereth and saith: ..."
 weight: 35
 ---
 

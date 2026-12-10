@@ -1,8 +1,7 @@
 ---
-title: "Job 4 YLT | Read the Bible Online"
+title: "Job 4"
 linkTitle: "4"
-description: >
-  Read Job 4 Online | And Eliphaz the Temanite answereth and saith: ...
+description: "Job 4 (YLT): And Eliphaz the Temanite answereth and saith: ..."
 weight: 4
 ---
 

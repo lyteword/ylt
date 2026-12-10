@@ -1,8 +1,7 @@
 ---
-title: "Job 22 YLT | Read the Bible Online"
+title: "Job 22"
 linkTitle: "22"
-description: >
-  Read Job 22 Online | And Eliphaz the Temanite answereth and saith: ...
+description: "Job 22 (YLT): And Eliphaz the Temanite answereth and saith: ..."
 weight: 22
 ---
 

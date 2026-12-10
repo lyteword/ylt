@@ -1,8 +1,7 @@
 ---
-title: "Job 36 YLT | Read the Bible Online"
+title: "Job 36"
 linkTitle: "36"
-description: >
-  Read Job 36 Online | And Elihu addeth and saith: ...
+description: "Job 36 (YLT): And Elihu addeth and saith: ..."
 weight: 36
 ---
 

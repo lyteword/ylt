@@ -1,8 +1,7 @@
 ---
-title: "Job 5 YLT | Read the Bible Online"
+title: "Job 5"
 linkTitle: "5"
-description: >
-  Read Job 5 Online | Pray, call, is there any to answer thee? And unto which of the holy ones dost thou turn...
+description: "Job 5 (YLT): Pray, call, is there any to answer thee? And unto which of the holy ones dost thou turn..."
 weight: 5
 ---
 
