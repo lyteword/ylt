@@ -1,8 +1,7 @@
 ---
-title: "Matthew 16 YLT | Read the Bible Online"
+title: "Matthew 16"
 linkTitle: "16"
-description: >
-  Read Matthew 16 Online | And the Pharisees and Sadducees having come, tempting, did question him, to shew to them a sign from the heaven...
+description: "Matthew 16 (YLT): And the Pharisees and Sadducees having come, tempting, did question him, to shew to them a sign from the heaven..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 19 YLT | Read the Bible Online"
+title: "Matthew 19"
 linkTitle: "19"
-description: >
-  Read Matthew 19 Online | And it came to pass, when Jesus finished these words, he removed from Galilee, and did come to the borders of Judea, beyond the Jordan...
+description: "Matthew 19 (YLT): And it came to pass, when Jesus finished these words, he removed from Galilee, and did come to the borders of Judea, beyond the Jordan..."
 weight: 19
 ---
 

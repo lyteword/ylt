@@ -1,8 +1,7 @@
 ---
-title: "Matthew 1 YLT | Read the Bible Online"
+title: "Matthew 1"
 linkTitle: "1"
-description: >
-  Read Matthew 1 Online | A roll of the birth of Jesus Christ, son of David, son of Abraham...
+description: "Matthew 1 (YLT): A roll of the birth of Jesus Christ, son of David, son of Abraham..."
 weight: 1
 ---
 

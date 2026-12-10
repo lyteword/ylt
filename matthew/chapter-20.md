@@ -1,8 +1,7 @@
 ---
-title: "Matthew 20 YLT | Read the Bible Online"
+title: "Matthew 20"
 linkTitle: "20"
-description: >
-  Read Matthew 20 Online | 'For the reign of the heavens is like to a man, a householder, who went forth with the morning to hire workmen for his vineyard...
+description: "Matthew 20 (YLT): 'For the reign of the heavens is like to a man, a householder, who went forth with the morning to hire workmen for his vineyard..."
 weight: 20
 ---
 

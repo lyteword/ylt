@@ -1,8 +1,7 @@
 ---
-title: "Matthew 18 YLT | Read the Bible Online"
+title: "Matthew 18"
 linkTitle: "18"
-description: >
-  Read Matthew 18 Online | At that hour came the disciples near to Jesus, saying, 'Who, now, is greater in the reign of the heavens?...
+description: "Matthew 18 (YLT): At that hour came the disciples near to Jesus, saying, 'Who, now, is greater in the reign of the heavens?..."
 weight: 18
 ---
 

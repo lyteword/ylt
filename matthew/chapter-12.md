@@ -1,8 +1,7 @@
 ---
-title: "Matthew 12 YLT | Read the Bible Online"
+title: "Matthew 12"
 linkTitle: "12"
-description: >
-  Read Matthew 12 Online | At that time did Jesus go on the sabbaths through the corn, and his disciples were hungry, and they began to pluck ears, and to eat...
+description: "Matthew 12 (YLT): At that time did Jesus go on the sabbaths through the corn, and his disciples were hungry, and they began to pluck ears, and to eat..."
 weight: 12
 ---
 

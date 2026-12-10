@@ -1,8 +1,7 @@
 ---
-title: "Matthew 24 YLT | Read the Bible Online"
+title: "Matthew 24"
 linkTitle: "24"
-description: >
-  Read Matthew 24 Online | And having gone forth, Jesus departed from the temple, and his disciples came near to show him the buildings of the temple...
+description: "Matthew 24 (YLT): And having gone forth, Jesus departed from the temple, and his disciples came near to show him the buildings of the temple..."
 weight: 24
 ---
 

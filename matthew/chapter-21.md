@@ -1,8 +1,7 @@
 ---
-title: "Matthew 21 YLT | Read the Bible Online"
+title: "Matthew 21"
 linkTitle: "21"
-description: >
-  Read Matthew 21 Online | And when they came nigh to Jerusalem, and came to Bethphage, unto the mount of the Olives, then Jesus sent two disciples...
+description: "Matthew 21 (YLT): And when they came nigh to Jerusalem, and came to Bethphage, unto the mount of the Olives, then Jesus sent two disciples..."
 weight: 21
 ---
 

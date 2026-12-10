@@ -1,8 +1,7 @@
 ---
-title: "Matthew 22 YLT | Read the Bible Online"
+title: "Matthew 22"
 linkTitle: "22"
-description: >
-  Read Matthew 22 Online | And Jesus answering, again spake to them in similes, saying...
+description: "Matthew 22 (YLT): And Jesus answering, again spake to them in similes, saying..."
 weight: 22
 ---
 

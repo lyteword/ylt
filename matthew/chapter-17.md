@@ -1,8 +1,7 @@
 ---
-title: "Matthew 17 YLT | Read the Bible Online"
+title: "Matthew 17"
 linkTitle: "17"
-description: >
-  Read Matthew 17 Online | And after six days Jesus taketh Peter, and James, and John his brother, and doth bring them up to a high mount by themselves...
+description: "Matthew 17 (YLT): And after six days Jesus taketh Peter, and James, and John his brother, and doth bring them up to a high mount by themselves..."
 weight: 17
 ---
 

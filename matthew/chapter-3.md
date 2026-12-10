@@ -1,8 +1,7 @@
 ---
-title: "Matthew 3 YLT | Read the Bible Online"
+title: "Matthew 3"
 linkTitle: "3"
-description: >
-  Read Matthew 3 Online | And in those days cometh John the Baptist, proclaiming in the wilderness of Judea...
+description: "Matthew 3 (YLT): And in those days cometh John the Baptist, proclaiming in the wilderness of Judea..."
 weight: 3
 ---
 

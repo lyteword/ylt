@@ -1,8 +1,7 @@
 ---
-title: "Matthew 9 YLT | Read the Bible Online"
+title: "Matthew 9"
 linkTitle: "9"
-description: >
-  Read Matthew 9 Online | And having gone to the boat, he passed over, and came to his own city...
+description: "Matthew 9 (YLT): And having gone to the boat, he passed over, and came to his own city..."
 weight: 9
 ---
 
