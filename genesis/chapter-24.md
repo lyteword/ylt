@@ -1,8 +1,7 @@
 ---
-title: "Genesis 24 YLT | Read the Bible Online"
+title: "Genesis 24"
 linkTitle: "24"
-description: >
-  Read Genesis 24 Online | And Abraham [is] old, he hath entered into days, and Jehovah hath blessed Abraham in all [things]...
+description: "Genesis 24 (YLT): And Abraham [is] old, he hath entered into days, and Jehovah hath blessed Abraham in all [things]..."
 weight: 24
 ---
 

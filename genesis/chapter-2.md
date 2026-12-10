@@ -1,8 +1,7 @@
 ---
-title: "Genesis 2 YLT | Read the Bible Online"
+title: "Genesis 2"
 linkTitle: "2"
-description: >
-  Read Genesis 2 Online | And the heavens and the earth are completed, and all their host...
+description: "Genesis 2 (YLT): And the heavens and the earth are completed, and all their host..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 38 YLT | Read the Bible Online"
+title: "Genesis 38"
 linkTitle: "38"
-description: >
-  Read Genesis 38 Online | And it cometh to pass, at that time, that Judah goeth down from his brethren, and turneth aside unto a man, an Adullamite, whose name [is] Hirah...
+description: "Genesis 38 (YLT): And it cometh to pass, at that time, that Judah goeth down from his brethren, and turneth aside unto a man, an Adullamite, whose name [is] Hirah..."
 weight: 38
 ---
 

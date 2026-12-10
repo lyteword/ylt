@@ -1,8 +1,7 @@
 ---
-title: "Genesis 6 YLT | Read the Bible Online"
+title: "Genesis 6"
 linkTitle: "6"
-description: >
-  Read Genesis 6 Online | And it cometh to pass that mankind have begun to multiply on the face of the ground, and daughters have been born to them...
+description: "Genesis 6 (YLT): And it cometh to pass that mankind have begun to multiply on the face of the ground, and daughters have been born to them..."
 weight: 6
 ---
 

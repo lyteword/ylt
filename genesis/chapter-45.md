@@ -1,8 +1,7 @@
 ---
-title: "Genesis 45 YLT | Read the Bible Online"
+title: "Genesis 45"
 linkTitle: "45"
-description: >
-  Read Genesis 45 Online | And Joseph hath not been able to refrain himself before all those standing by him, and he calleth, 'Put out every man from me;' and no man hath stood with him when Joseph maketh himself known unto his brethren...
+description: "Genesis 45 (YLT): And Joseph hath not been able to refrain himself before all those standing by him, and he calleth, 'Put out every man from me;' and no man hath stood with him when Joseph maketh himself known unto his brethren..."
 weight: 45
 ---
 

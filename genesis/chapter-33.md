@@ -1,8 +1,7 @@
 ---
-title: "Genesis 33 YLT | Read the Bible Online"
+title: "Genesis 33"
 linkTitle: "33"
-description: >
-  Read Genesis 33 Online | And Jacob lifteth up his eyes, and looketh, and lo, Esau is coming, and with him four hundred men; and he divideth the children unto Leah, and unto Rachel, and unto the two maid-servants...
+description: "Genesis 33 (YLT): And Jacob lifteth up his eyes, and looketh, and lo, Esau is coming, and with him four hundred men; and he divideth the children unto Leah, and unto Rachel, and unto the two maid-servants..."
 weight: 33
 ---
 

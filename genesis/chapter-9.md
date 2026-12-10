@@ -1,8 +1,7 @@
 ---
-title: "Genesis 9 YLT | Read the Bible Online"
+title: "Genesis 9"
 linkTitle: "9"
-description: >
-  Read Genesis 9 Online | And God blesseth Noah, and his sons, and saith to them, 'Be fruitful, and multiply, and fill the earth...
+description: "Genesis 9 (YLT): And God blesseth Noah, and his sons, and saith to them, 'Be fruitful, and multiply, and fill the earth..."
 weight: 9
 ---
 

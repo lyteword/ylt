@@ -1,8 +1,7 @@
 ---
-title: "Genesis 39 YLT | Read the Bible Online"
+title: "Genesis 39"
 linkTitle: "39"
-description: >
-  Read Genesis 39 Online | And Joseph hath been brought down to Egypt, and Potiphar, a eunuch of Pharaoh, head of the executioners, an Egyptian man, buyeth him out of the hands of the Ishmaelites who have brought him thither...
+description: "Genesis 39 (YLT): And Joseph hath been brought down to Egypt, and Potiphar, a eunuch of Pharaoh, head of the executioners, an Egyptian man, buyeth him out of the hands of the Ishmaelites who have brought him thither..."
 weight: 39
 ---
 

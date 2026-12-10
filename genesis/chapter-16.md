@@ -1,8 +1,7 @@
 ---
-title: "Genesis 16 YLT | Read the Bible Online"
+title: "Genesis 16"
 linkTitle: "16"
-description: >
-  Read Genesis 16 Online | And Sarai, Abram's wife, hath not borne to him, and she hath an handmaid, an Egyptian, and her name [is] Hagar...
+description: "Genesis 16 (YLT): And Sarai, Abram's wife, hath not borne to him, and she hath an handmaid, an Egyptian, and her name [is] Hagar..."
 weight: 16
 ---
 
