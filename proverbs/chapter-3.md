@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 3 YLT | Read the Bible Online"
+title: "Proverbs 3"
 linkTitle: "3"
-description: >
-  Read Proverbs 3 Online | My son! my law forget not, And my commands let thy heart keep...
+description: "Proverbs 3 (YLT): My son! my law forget not, And my commands let thy heart keep..."
 weight: 3
 ---
 

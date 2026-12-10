@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 11 YLT | Read the Bible Online"
+title: "Proverbs 11"
 linkTitle: "11"
-description: >
-  Read Proverbs 11 Online | Balances of deceit [are] an abomination to Jehovah, And a perfect weight [is] His delight...
+description: "Proverbs 11 (YLT): Balances of deceit [are] an abomination to Jehovah, And a perfect weight [is] His delight..."
 weight: 11
 ---
 

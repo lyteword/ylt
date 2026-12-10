@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 9 YLT | Read the Bible Online"
+title: "Proverbs 9"
 linkTitle: "9"
-description: >
-  Read Proverbs 9 Online | Wisdom hath builded her house, She hath hewn out her pillars — seven...
+description: "Proverbs 9 (YLT): Wisdom hath builded her house, She hath hewn out her pillars — seven..."
 weight: 9
 ---
 

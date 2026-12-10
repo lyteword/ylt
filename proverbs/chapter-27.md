@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 27 YLT | Read the Bible Online"
+title: "Proverbs 27"
 linkTitle: "27"
-description: >
-  Read Proverbs 27 Online | Boast not thyself of to-morrow, For thou knowest not what a day bringeth forth...
+description: "Proverbs 27 (YLT): Boast not thyself of to-morrow, For thou knowest not what a day bringeth forth..."
 weight: 27
 ---
 

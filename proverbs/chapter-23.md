@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 23 YLT | Read the Bible Online"
+title: "Proverbs 23"
 linkTitle: "23"
-description: >
-  Read Proverbs 23 Online | When thou sittest to eat with a ruler, Thou considerest diligently that which [is] before thee...
+description: "Proverbs 23 (YLT): When thou sittest to eat with a ruler, Thou considerest diligently that which [is] before thee..."
 weight: 23
 ---
 

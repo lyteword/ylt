@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 22 YLT | Read the Bible Online"
+title: "Proverbs 22"
 linkTitle: "22"
-description: >
-  Read Proverbs 22 Online | A name is chosen rather than much wealth, Than silver and than gold — good grace...
+description: "Proverbs 22 (YLT): A name is chosen rather than much wealth, Than silver and than gold — good grace..."
 weight: 22
 ---
 

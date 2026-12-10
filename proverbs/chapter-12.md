@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 12 YLT | Read the Bible Online"
+title: "Proverbs 12"
 linkTitle: "12"
-description: >
-  Read Proverbs 12 Online | Whoso is loving instruction, is loving knowledge, And whoso is hating reproof [is] brutish...
+description: "Proverbs 12 (YLT): Whoso is loving instruction, is loving knowledge, And whoso is hating reproof [is] brutish..."
 weight: 12
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 14 YLT | Read the Bible Online"
+title: "Proverbs 14"
 linkTitle: "14"
-description: >
-  Read Proverbs 14 Online | Every wise woman hath builded her house, And the foolish with her hands breaketh it down...
+description: "Proverbs 14 (YLT): Every wise woman hath builded her house, And the foolish with her hands breaketh it down..."
 weight: 14
 ---
 
