@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 2 YLT | Read the Bible Online"
+title: "Hebrews 2"
 linkTitle: "2"
-description: >
-  Read Hebrews 2 Online | Because of this it behoveth [us] more abundantly to take heed to the things heard, lest we may glide aside...
+description: "Hebrews 2 (YLT): Because of this it behoveth [us] more abundantly to take heed to the things heard, lest we may glide aside..."
 weight: 2
 ---
 

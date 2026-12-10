@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 8 YLT | Read the Bible Online"
+title: "Hebrews 8"
 linkTitle: "8"
-description: >
-  Read Hebrews 8 Online | And the sum concerning the things spoken of [is]: we have such a chief priest, who did sit down at the right hand of the throne of the greatness in the heavens...
+description: "Hebrews 8 (YLT): And the sum concerning the things spoken of [is]: we have such a chief priest, who did sit down at the right hand of the throne of the greatness in the heavens..."
 weight: 8
 ---
 

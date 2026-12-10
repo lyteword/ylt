@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 11 YLT | Read the Bible Online"
+title: "Hebrews 11"
 linkTitle: "11"
-description: >
-  Read Hebrews 11 Online | And faith is of things hoped for a confidence, of matters not seen a conviction...
+description: "Hebrews 11 (YLT): And faith is of things hoped for a confidence, of matters not seen a conviction..."
 weight: 11
 ---
 
