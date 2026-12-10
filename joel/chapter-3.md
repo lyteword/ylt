@@ -1,8 +1,7 @@
 ---
-title: "Joel 3 YLT | Read the Bible Online"
+title: "Joel 3"
 linkTitle: "3"
-description: >
-  Read Joel 3 Online | For lo, in those days, and in that time, When I turn back [to] the captivity of Judah and Jerusalem...
+description: "Joel 3 (YLT): For lo, in those days, and in that time, When I turn back [to] the captivity of Judah and Jerusalem..."
 weight: 3
 ---
 

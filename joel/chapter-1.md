@@ -1,8 +1,7 @@
 ---
-title: "Joel 1 YLT | Read the Bible Online"
+title: "Joel 1"
 linkTitle: "1"
-description: >
-  Read Joel 1 Online | A word of Jehovah that hath been unto Joel, son of Pethuel...
+description: "Joel 1 (YLT): A word of Jehovah that hath been unto Joel, son of Pethuel..."
 weight: 1
 ---
 
