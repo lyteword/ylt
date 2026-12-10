@@ -1,8 +1,7 @@
 ---
-title: "Micah 2 YLT | Read the Bible Online"
+title: "Micah 2"
 linkTitle: "2"
-description: >
-  Read Micah 2 Online | Woe [to] those devising iniquity, And working evil on their beds, In the light of the morning they do it, For their hand is — to God...
+description: "Micah 2 (YLT): Woe [to] those devising iniquity, And working evil on their beds, In the light of the morning they do it, For their hand is — to God..."
 weight: 2
 ---
 
