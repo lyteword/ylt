@@ -1,8 +1,7 @@
 ---
-title: "Acts 13 YLT | Read the Bible Online"
+title: "Acts 13"
 linkTitle: "13"
-description: >
-  Read Acts 13 Online | And there were certain in Antioch, in the assembly there, prophets and teachers; both Barnabas, and Simeon who is called Niger, and Lucius the Cyrenian, Manaen also — Herod the tetrarch's foster-brother — and Saul...
+description: "Acts 13 (YLT): And there were certain in Antioch, in the assembly there, prophets and teachers; both Barnabas, and Simeon who is called Niger, and Lucius the Cyrenian, Manaen also — Herod the tetrarch's foster-brother — and Saul..."
 weight: 13
 ---
 

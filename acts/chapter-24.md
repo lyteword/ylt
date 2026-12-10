@@ -1,8 +1,7 @@
 ---
-title: "Acts 24 YLT | Read the Bible Online"
+title: "Acts 24"
 linkTitle: "24"
-description: >
-  Read Acts 24 Online | And after five days came down the chief priest Ananias, with the elders, and a certain orator — Tertullus, and they made manifest to the governor [the things] against Paul...
+description: "Acts 24 (YLT): And after five days came down the chief priest Ananias, with the elders, and a certain orator — Tertullus, and they made manifest to the governor [the things] against Paul..."
 weight: 24
 ---
 

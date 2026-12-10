@@ -1,8 +1,7 @@
 ---
-title: "Acts 23 YLT | Read the Bible Online"
+title: "Acts 23"
 linkTitle: "23"
-description: >
-  Read Acts 23 Online | And Paul having earnestly beheld the sanhedrim, said, 'Men, brethren, I in all good conscience have lived to God unto this day;...
+description: "Acts 23 (YLT): And Paul having earnestly beheld the sanhedrim, said, 'Men, brethren, I in all good conscience have lived to God unto this day;..."
 weight: 23
 ---
 

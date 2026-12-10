@@ -1,8 +1,7 @@
 ---
-title: "Acts 21 YLT | Read the Bible Online"
+title: "Acts 21"
 linkTitle: "21"
-description: >
-  Read Acts 21 Online | And it came to pass, at our sailing, having been parted from them, having run direct, we came to Coos, and the succeeding [day] to Rhodes, and thence to Patara...
+description: "Acts 21 (YLT): And it came to pass, at our sailing, having been parted from them, having run direct, we came to Coos, and the succeeding [day] to Rhodes, and thence to Patara..."
 weight: 21
 ---
 

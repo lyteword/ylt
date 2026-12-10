@@ -1,8 +1,7 @@
 ---
-title: "Acts 18 YLT | Read the Bible Online"
+title: "Acts 18"
 linkTitle: "18"
-description: >
-  Read Acts 18 Online | And after these things, Paul having departed out of Athens, came to Corinth...
+description: "Acts 18 (YLT): And after these things, Paul having departed out of Athens, came to Corinth..."
 weight: 18
 ---
 

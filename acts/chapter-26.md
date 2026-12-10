@@ -1,8 +1,7 @@
 ---
-title: "Acts 26 YLT | Read the Bible Online"
+title: "Acts 26"
 linkTitle: "26"
-description: >
-  Read Acts 26 Online | And Agrippa said unto Paul, 'It is permitted to thee to speak for thyself;' then Paul having stretched forth the hand, was making a defence...
+description: "Acts 26 (YLT): And Agrippa said unto Paul, 'It is permitted to thee to speak for thyself;' then Paul having stretched forth the hand, was making a defence..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 YLT | Read the Bible Online"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Read Acts 28 Online | And having been saved, then they knew that the island is called Melita...
+description: "Acts 28 (YLT): And having been saved, then they knew that the island is called Melita..."
 weight: 28
 ---
 

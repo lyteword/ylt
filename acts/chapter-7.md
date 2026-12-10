@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 YLT | Read the Bible Online"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Read Acts 7 Online | And the chief priest said, 'Are then these things so?...
+description: "Acts 7 (YLT): And the chief priest said, 'Are then these things so?..."
 weight: 7
 ---
 
