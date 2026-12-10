@@ -1,8 +1,7 @@
 ---
-title: "Titus 1 YLT | Read the Bible Online"
+title: "Titus 1"
 linkTitle: "1"
-description: >
-  Read Titus 1 Online | Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of the choice ones of God, and an acknowledging of truth that [is] according to piety...
+description: "Titus 1 (YLT): Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of the choice ones of God, and an acknowledging of truth that [is] according to piety..."
 weight: 1
 ---
 
