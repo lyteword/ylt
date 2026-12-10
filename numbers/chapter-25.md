@@ -1,8 +1,7 @@
 ---
-title: "Numbers 25 YLT | Read the Bible Online"
+title: "Numbers 25"
 linkTitle: "25"
-description: >
-  Read Numbers 25 Online | And Israel dwelleth in Shittim, and the people begin to go a-whoring unto daughters of Moab...
+description: "Numbers 25 (YLT): And Israel dwelleth in Shittim, and the people begin to go a-whoring unto daughters of Moab..."
 weight: 25
 ---
 

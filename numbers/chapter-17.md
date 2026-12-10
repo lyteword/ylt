@@ -1,8 +1,7 @@
 ---
-title: "Numbers 17 YLT | Read the Bible Online"
+title: "Numbers 17"
 linkTitle: "17"
-description: >
-  Read Numbers 17 Online | And Jehovah speaketh unto Moses, saying...
+description: "Numbers 17 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Numbers 21 YLT | Read the Bible Online"
+title: "Numbers 21"
 linkTitle: "21"
-description: >
-  Read Numbers 21 Online | And the Canaanite — king Arad — dwelling in the south, heareth that Israel hath come the way of the Atharim, and he fighteth against Israel, and taketh [some] of them captive...
+description: "Numbers 21 (YLT): And the Canaanite — king Arad — dwelling in the south, heareth that Israel hath come the way of the Atharim, and he fighteth against Israel, and taketh [some] of them captive..."
 weight: 21
 ---
 

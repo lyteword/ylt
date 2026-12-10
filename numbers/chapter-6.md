@@ -1,8 +1,7 @@
 ---
-title: "Numbers 6 YLT | Read the Bible Online"
+title: "Numbers 6"
 linkTitle: "6"
-description: >
-  Read Numbers 6 Online | And Jehovah speaketh unto Moses, saying...
+description: "Numbers 6 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 6
 ---
 
