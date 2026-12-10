@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 3 YLT | Read the Bible Online"
+title: "1 Thessalonians 3"
 linkTitle: "3"
-description: >
-  Read 1 Thessalonians 3 Online | Wherefore no longer forbearing, we thought good to be left in Athens alone...
+description: "1 Thessalonians 3 (YLT): Wherefore no longer forbearing, we thought good to be left in Athens alone..."
 weight: 3
 ---
 
