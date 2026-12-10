@@ -1,8 +1,7 @@
 ---
-title: "3 John 1 YLT | Read the Bible Online"
+title: "3 John 1"
 linkTitle: "1"
-description: >
-  Read 3 John 1 Online | The Elder to Gaius the beloved, whom I love in truth...
+description: "3 John 1 (YLT): The Elder to Gaius the beloved, whom I love in truth..."
 weight: 1
 ---
 

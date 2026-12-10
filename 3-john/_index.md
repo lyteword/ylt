@@ -1,14 +1,8 @@
 ---
-title: "3 John YLT | Read the Bible Online"
+title: "3 John"
 linkTitle: "3 John"
+description: "Read 3 John in Young's Literal Translation (YLT)."
+group: "New Testament"
 weight: 64
-description: >
-  Read 3 John from the Young's Literal Translation (YLT) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# 3 John
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}
