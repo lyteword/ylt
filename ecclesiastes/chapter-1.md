@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 1 YLT | Read the Bible Online"
+title: "Ecclesiastes 1"
 linkTitle: "1"
-description: >
-  Read Ecclesiastes 1 Online | Words of a preacher, son of David, king in Jerusalem...
+description: "Ecclesiastes 1 (YLT): Words of a preacher, son of David, king in Jerusalem..."
 weight: 1
 ---
 

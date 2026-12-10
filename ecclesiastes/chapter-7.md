@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 7 YLT | Read the Bible Online"
+title: "Ecclesiastes 7"
 linkTitle: "7"
-description: >
-  Read Ecclesiastes 7 Online | Better [is] a name than good perfume, And the day of death than the day of birth...
+description: "Ecclesiastes 7 (YLT): Better [is] a name than good perfume, And the day of death than the day of birth..."
 weight: 7
 ---
 

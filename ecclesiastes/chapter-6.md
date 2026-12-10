@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 6 YLT | Read the Bible Online"
+title: "Ecclesiastes 6"
 linkTitle: "6"
-description: >
-  Read Ecclesiastes 6 Online | There is an evil that I have seen under the sun, and it [is] great on man...
+description: "Ecclesiastes 6 (YLT): There is an evil that I have seen under the sun, and it [is] great on man..."
 weight: 6
 ---
 
