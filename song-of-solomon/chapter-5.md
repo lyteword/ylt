@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 5 YLT | Read the Bible Online"
+title: "Song of Solomon 5"
 linkTitle: "5"
-description: >
-  Read Song Of Solomon 5 Online | I have come in to my garden, my sister-spouse, I have plucked my myrrh with my spice, I have eaten my comb with my honey, I have drunk my wine with my milk. Eat, O friends, drink, Yea, drink abundantly, O beloved ones...
+description: "Song of Solomon 5 (YLT): I have come in to my garden, my sister-spouse, I have plucked my myrrh with my spice, I have eaten my comb with my honey, I have drunk my wine with my milk. Eat, O friends, drink, Yea, drink abundantly, O beloved ones..."
 weight: 5
 ---
 
