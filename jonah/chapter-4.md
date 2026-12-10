@@ -1,8 +1,7 @@
 ---
-title: "Jonah 4 YLT | Read the Bible Online"
+title: "Jonah 4"
 linkTitle: "4"
-description: >
-  Read Jonah 4 Online | And it is grievous unto Jonah — a great evil — and he is displeased at it...
+description: "Jonah 4 (YLT): And it is grievous unto Jonah — a great evil — and he is displeased at it..."
 weight: 4
 ---
 

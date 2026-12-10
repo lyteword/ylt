@@ -1,8 +1,7 @@
 ---
-title: "Jonah 3 YLT | Read the Bible Online"
+title: "Jonah 3"
 linkTitle: "3"
-description: >
-  Read Jonah 3 Online | And there is a word of Jehovah unto Jonah a second time, saying...
+description: "Jonah 3 (YLT): And there is a word of Jehovah unto Jonah a second time, saying..."
 weight: 3
 ---
 
