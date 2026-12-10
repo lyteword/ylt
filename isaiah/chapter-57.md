@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 57 YLT | Read the Bible Online"
+title: "Isaiah 57"
 linkTitle: "57"
-description: >
-  Read Isaiah 57 Online | The righteous hath perished, And there is none laying [it] to heart, And men of kindness are gathered, Without any considering that from the face of evil Gathered is the righteous one...
+description: "Isaiah 57 (YLT): The righteous hath perished, And there is none laying [it] to heart, And men of kindness are gathered, Without any considering that from the face of evil Gathered is the righteous one..."
 weight: 57
 ---
 

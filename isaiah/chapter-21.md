@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 21 YLT | Read the Bible Online"
+title: "Isaiah 21"
 linkTitle: "21"
-description: >
-  Read Isaiah 21 Online | The burden of the wilderness of the sea. 'Like hurricanes in the south for passing through, From the wilderness it hath come, From a fearful land...
+description: "Isaiah 21 (YLT): The burden of the wilderness of the sea. 'Like hurricanes in the south for passing through, From the wilderness it hath come, From a fearful land..."
 weight: 21
 ---
 

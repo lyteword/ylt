@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 39 YLT | Read the Bible Online"
+title: "Isaiah 39"
 linkTitle: "39"
-description: >
-  Read Isaiah 39 Online | At that time hath Merodach-Baladan, son of Baladan, king of Babylon, sent letters and a present unto Hezekiah, when he heareth that he hath been sick, and is become strong...
+description: "Isaiah 39 (YLT): At that time hath Merodach-Baladan, son of Baladan, king of Babylon, sent letters and a present unto Hezekiah, when he heareth that he hath been sick, and is become strong..."
 weight: 39
 ---
 

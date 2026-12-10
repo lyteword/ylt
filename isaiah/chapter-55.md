@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 55 YLT | Read the Bible Online"
+title: "Isaiah 55"
 linkTitle: "55"
-description: >
-  Read Isaiah 55 Online | Ho, every thirsty one, come ye to the waters, And he who hath no money, Come ye, buy and eat, yea, come, buy Without money and without price, wine and milk...
+description: "Isaiah 55 (YLT): Ho, every thirsty one, come ye to the waters, And he who hath no money, Come ye, buy and eat, yea, come, buy Without money and without price, wine and milk..."
 weight: 55
 ---
 

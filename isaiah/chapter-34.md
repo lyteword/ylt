@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 34 YLT | Read the Bible Online"
+title: "Isaiah 34"
 linkTitle: "34"
-description: >
-  Read Isaiah 34 Online | Come near, ye nations, to hear, And ye peoples, give attention, Hear doth the earth and its fulness, The world, and all its productions...
+description: "Isaiah 34 (YLT): Come near, ye nations, to hear, And ye peoples, give attention, Hear doth the earth and its fulness, The world, and all its productions..."
 weight: 34
 ---
 

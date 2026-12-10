@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 2 YLT | Read the Bible Online"
+title: "Isaiah 2"
 linkTitle: "2"
-description: >
-  Read Isaiah 2 Online | The thing that Isaiah son of Amoz hath seen concerning Judah and Jerusalem...
+description: "Isaiah 2 (YLT): The thing that Isaiah son of Amoz hath seen concerning Judah and Jerusalem..."
 weight: 2
 ---
 

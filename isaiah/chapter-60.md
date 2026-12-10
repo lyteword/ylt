@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 60 YLT | Read the Bible Online"
+title: "Isaiah 60"
 linkTitle: "60"
-description: >
-  Read Isaiah 60 Online | Arise, be bright, for come hath thy light, And the honour of Jehovah hath risen on thee...
+description: "Isaiah 60 (YLT): Arise, be bright, for come hath thy light, And the honour of Jehovah hath risen on thee..."
 weight: 60
 ---
 

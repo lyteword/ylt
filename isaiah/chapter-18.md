@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 18 YLT | Read the Bible Online"
+title: "Isaiah 18"
 linkTitle: "18"
-description: >
-  Read Isaiah 18 Online | Ho, land shadowed [with] wings, That [is] beyond the rivers of Cush...
+description: "Isaiah 18 (YLT): Ho, land shadowed [with] wings, That [is] beyond the rivers of Cush..."
 weight: 18
 ---
 

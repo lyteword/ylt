@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 8 YLT | Read the Bible Online"
+title: "Isaiah 8"
 linkTitle: "8"
-description: >
-  Read Isaiah 8 Online | And Jehovah saith unto me, 'Take to thee a great tablet, and write upon it with a graving tool of man, To haste spoil, enjoy prey....
+description: "Isaiah 8 (YLT): And Jehovah saith unto me, 'Take to thee a great tablet, and write upon it with a graving tool of man, To haste spoil, enjoy prey..."
 weight: 8
 ---
 

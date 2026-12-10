@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 53 YLT | Read the Bible Online"
+title: "Isaiah 53"
 linkTitle: "53"
-description: >
-  Read Isaiah 53 Online | Who hath given credence to that which we heard? And the arm of Jehovah, On whom hath it been revealed...
+description: "Isaiah 53 (YLT): Who hath given credence to that which we heard? And the arm of Jehovah, On whom hath it been revealed..."
 weight: 53
 ---
 
