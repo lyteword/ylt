@@ -1,8 +1,7 @@
 ---
-title: "Judges 21 YLT | Read the Bible Online"
+title: "Judges 21"
 linkTitle: "21"
-description: >
-  Read Judges 21 Online | And the men of Israel have sworn in Mizpeh, saying, 'None of us doth give his daughter to Benjamin for a wife....
+description: "Judges 21 (YLT): And the men of Israel have sworn in Mizpeh, saying, 'None of us doth give his daughter to Benjamin for a wife..."
 weight: 21
 ---
 

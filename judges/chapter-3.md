@@ -1,8 +1,7 @@
 ---
-title: "Judges 3 YLT | Read the Bible Online"
+title: "Judges 3"
 linkTitle: "3"
-description: >
-  Read Judges 3 Online | And these [are] the nations which Jehovah left, to try Israel by them, all who have not known all the wars of Canaan...
+description: "Judges 3 (YLT): And these [are] the nations which Jehovah left, to try Israel by them, all who have not known all the wars of Canaan..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 12 YLT | Read the Bible Online"
+title: "Judges 12"
 linkTitle: "12"
-description: >
-  Read Judges 12 Online | And the men of Ephraim are called together, and pass over northward, and say to Jephthah, 'Wherefore has thou passed over to fight against the Bene-Ammon, and on us hast not called to go with thee? thy house we burn over thee with fire....
+description: "Judges 12 (YLT): And the men of Ephraim are called together, and pass over northward, and say to Jephthah, 'Wherefore has thou passed over to fight against the Bene-Ammon, and on us hast not called to go with thee? thy house we burn over thee with fire..."
 weight: 12
 ---
 
