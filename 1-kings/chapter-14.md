@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 14 YLT | Read the Bible Online"
+title: "1 Kings 14"
 linkTitle: "14"
-description: >
-  Read 1 Kings 14 Online | At that time was Abijah son of Jeroboam sick...
+description: "1 Kings 14 (YLT): At that time was Abijah son of Jeroboam sick..."
 weight: 14
 ---
 

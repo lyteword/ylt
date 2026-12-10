@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 11 YLT | Read the Bible Online"
+title: "1 Kings 11"
 linkTitle: "11"
-description: >
-  Read 1 Kings 11 Online | And king Solomon hath loved many strange women, and the daughter of Pharaoh, females of Moab, Ammon, Edom, Zidon, [and] of the Hittites...
+description: "1 Kings 11 (YLT): And king Solomon hath loved many strange women, and the daughter of Pharaoh, females of Moab, Ammon, Edom, Zidon, [and] of the Hittites..."
 weight: 11
 ---
 

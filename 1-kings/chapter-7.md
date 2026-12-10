@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 7 YLT | Read the Bible Online"
+title: "1 Kings 7"
 linkTitle: "7"
-description: >
-  Read 1 Kings 7 Online | And his own house hath Solomon built thirteen years, and he finisheth all his house...
+description: "1 Kings 7 (YLT): And his own house hath Solomon built thirteen years, and he finisheth all his house..."
 weight: 7
 ---
 
