@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 19 YLT | Read the Bible Online"
+title: "2 Chronicles 19"
 linkTitle: "19"
-description: >
-  Read 2 Chronicles 19 Online | And Jehoshaphat king of Judah turneth back unto his house in peace to Jerusalem...
+description: "2 Chronicles 19 (YLT): And Jehoshaphat king of Judah turneth back unto his house in peace to Jerusalem..."
 weight: 19
 ---
 

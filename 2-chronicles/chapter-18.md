@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 18 YLT | Read the Bible Online"
+title: "2 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 2 Chronicles 18 Online | And Jehoshaphat hath riches and honour in abundance, and joineth affinity to Ahab...
+description: "2 Chronicles 18 (YLT): And Jehoshaphat hath riches and honour in abundance, and joineth affinity to Ahab..."
 weight: 18
 ---
 

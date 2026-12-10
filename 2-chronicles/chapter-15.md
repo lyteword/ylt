@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 15 YLT | Read the Bible Online"
+title: "2 Chronicles 15"
 linkTitle: "15"
-description: >
-  Read 2 Chronicles 15 Online | And upon Azariah son of Oded hath been the Spirit of God...
+description: "2 Chronicles 15 (YLT): And upon Azariah son of Oded hath been the Spirit of God..."
 weight: 15
 ---
 

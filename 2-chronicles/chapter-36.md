@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 36 YLT | Read the Bible Online"
+title: "2 Chronicles 36"
 linkTitle: "36"
-description: >
-  Read 2 Chronicles 36 Online | And the people of the land take Jehoahaz son of Josiah, and cause him to reign instead of his father in Jerusalem...
+description: "2 Chronicles 36 (YLT): And the people of the land take Jehoahaz son of Josiah, and cause him to reign instead of his father in Jerusalem..."
 weight: 36
 ---
 

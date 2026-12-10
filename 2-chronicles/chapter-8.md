@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 8 YLT | Read the Bible Online"
+title: "2 Chronicles 8"
 linkTitle: "8"
-description: >
-  Read 2 Chronicles 8 Online | And it cometh to pass, at the end of twenty years, that Solomon hath built the house of Jehovah, and his own house...
+description: "2 Chronicles 8 (YLT): And it cometh to pass, at the end of twenty years, that Solomon hath built the house of Jehovah, and his own house..."
 weight: 8
 ---
 

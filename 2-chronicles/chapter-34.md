@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 34 YLT | Read the Bible Online"
+title: "2 Chronicles 34"
 linkTitle: "34"
-description: >
-  Read 2 Chronicles 34 Online | A son of eight years [is] Josiah in his reigning, and thirty and one years he hath reigned in Jerusalem...
+description: "2 Chronicles 34 (YLT): A son of eight years [is] Josiah in his reigning, and thirty and one years he hath reigned in Jerusalem..."
 weight: 34
 ---
 
