@@ -1,8 +1,7 @@
 ---
-title: "John 5 YLT | Read the Bible Online"
+title: "John 5"
 linkTitle: "5"
-description: >
-  Read John 5 Online | After these things there was a feast of the Jews, and Jesus went up to Jerusalem...
+description: "John 5 (YLT): After these things there was a feast of the Jews, and Jesus went up to Jerusalem..."
 weight: 5
 ---
 

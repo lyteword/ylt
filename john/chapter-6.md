@@ -1,8 +1,7 @@
 ---
-title: "John 6 YLT | Read the Bible Online"
+title: "John 6"
 linkTitle: "6"
-description: >
-  Read John 6 Online | After these things Jesus went away beyond the sea of Galilee (of Tiberias)...
+description: "John 6 (YLT): After these things Jesus went away beyond the sea of Galilee (of Tiberias)..."
 weight: 6
 ---
 

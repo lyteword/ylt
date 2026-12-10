@@ -1,8 +1,7 @@
 ---
-title: "John 3 YLT | Read the Bible Online"
+title: "John 3"
 linkTitle: "3"
-description: >
-  Read John 3 Online | And there was a man of the Pharisees, Nicodemus his name, a ruler of the Jews...
+description: "John 3 (YLT): And there was a man of the Pharisees, Nicodemus his name, a ruler of the Jews..."
 weight: 3
 ---
 

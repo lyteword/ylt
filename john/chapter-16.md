@@ -1,8 +1,7 @@
 ---
-title: "John 16 YLT | Read the Bible Online"
+title: "John 16"
 linkTitle: "16"
-description: >
-  Read John 16 Online | 'These things I have spoken to you, that ye may not be stumbled...
+description: "John 16 (YLT): 'These things I have spoken to you, that ye may not be stumbled..."
 weight: 16
 ---
 
