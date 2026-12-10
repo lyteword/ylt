@@ -1,8 +1,7 @@
 ---
-title: "Revelation 5 YLT | Read the Bible Online"
+title: "Revelation 5"
 linkTitle: "5"
-description: >
-  Read Revelation 5 Online | And I saw upon the right hand of Him who is sitting upon the throne a scroll, written within and on the back, sealed with seven seals...
+description: "Revelation 5 (YLT): And I saw upon the right hand of Him who is sitting upon the throne a scroll, written within and on the back, sealed with seven seals..."
 weight: 5
 ---
 

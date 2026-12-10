@@ -1,8 +1,7 @@
 ---
-title: "Revelation 8 YLT | Read the Bible Online"
+title: "Revelation 8"
 linkTitle: "8"
-description: >
-  Read Revelation 8 Online | And when he openeth the seventh seal, there came silence in the heaven about half-an-hour...
+description: "Revelation 8 (YLT): And when he openeth the seventh seal, there came silence in the heaven about half-an-hour..."
 weight: 8
 ---
 

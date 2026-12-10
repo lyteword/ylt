@@ -1,8 +1,7 @@
 ---
-title: "Revelation 16 YLT | Read the Bible Online"
+title: "Revelation 16"
 linkTitle: "16"
-description: >
-  Read Revelation 16 Online | And I heard a great voice out of the sanctuary saying to the seven messengers, 'Go away, and pour out the vials of the wrath of God to the earth;...
+description: "Revelation 16 (YLT): And I heard a great voice out of the sanctuary saying to the seven messengers, 'Go away, and pour out the vials of the wrath of God to the earth;..."
 weight: 16
 ---
 
