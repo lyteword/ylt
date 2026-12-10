@@ -1,8 +1,7 @@
 ---
-title: "Psalm 21 YLT | Read the Bible Online"
+title: "Psalm 21"
 linkTitle: "21"
-description: >
-  Read Psalm 21 Online | To the Overseer. — A Psalm of David. Jehovah, in Thy strength is the king joyful, In Thy salvation how greatly he rejoiceth...
+description: "Psalm 21 (YLT): To the Overseer. — A Psalm of David. Jehovah, in Thy strength is the king joyful, In Thy salvation how greatly he rejoiceth..."
 weight: 21
 ---
 

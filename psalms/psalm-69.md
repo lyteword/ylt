@@ -1,8 +1,7 @@
 ---
-title: "Psalm 69 YLT | Read the Bible Online"
+title: "Psalm 69"
 linkTitle: "69"
-description: >
-  Read Psalm 69 Online | To the Overseer. — 'On the Lilies,' by David. Save me, O God, for come have waters unto the soul...
+description: "Psalm 69 (YLT): To the Overseer. — 'On the Lilies,' by David. Save me, O God, for come have waters unto the soul..."
 weight: 69
 ---
 

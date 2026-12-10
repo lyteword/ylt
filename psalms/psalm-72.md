@@ -1,8 +1,7 @@
 ---
-title: "Psalm 72 YLT | Read the Bible Online"
+title: "Psalm 72"
 linkTitle: "72"
-description: >
-  Read Psalm 72 Online | By Solomon. O God, Thy judgments to the king give, And Thy righteousness to the king's son...
+description: "Psalm 72 (YLT): By Solomon. O God, Thy judgments to the king give, And Thy righteousness to the king's son..."
 weight: 72
 ---
 

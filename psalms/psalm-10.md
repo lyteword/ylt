@@ -1,8 +1,7 @@
 ---
-title: "Psalm 10 YLT | Read the Bible Online"
+title: "Psalm 10"
 linkTitle: "10"
-description: >
-  Read Psalm 10 Online | Why, Jehovah, dost Thou stand at a distance? Thou dost hide in times of adversity...
+description: "Psalm 10 (YLT): Why, Jehovah, dost Thou stand at a distance? Thou dost hide in times of adversity..."
 weight: 10
 ---
 

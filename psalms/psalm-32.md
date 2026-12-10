@@ -1,8 +1,7 @@
 ---
-title: "Psalm 32 YLT | Read the Bible Online"
+title: "Psalm 32"
 linkTitle: "32"
-description: >
-  Read Psalm 32 Online | By David. — An Instruction. O the happiness of him whose transgression [is] forgiven, Whose sin is covered...
+description: "Psalm 32 (YLT): By David. — An Instruction. O the happiness of him whose transgression [is] forgiven, Whose sin is covered..."
 weight: 32
 ---
 

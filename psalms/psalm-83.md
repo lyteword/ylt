@@ -1,8 +1,7 @@
 ---
-title: "Psalm 83 YLT | Read the Bible Online"
+title: "Psalm 83"
 linkTitle: "83"
-description: >
-  Read Psalm 83 Online | A Song, — A Psalm of Asaph. O God, let there be no silence to Thee, Be not silent, nor be quiet, O God...
+description: "Psalm 83 (YLT): A Song, — A Psalm of Asaph. O God, let there be no silence to Thee, Be not silent, nor be quiet, O God..."
 weight: 83
 ---
 

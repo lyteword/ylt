@@ -1,8 +1,7 @@
 ---
-title: "Psalm 133 YLT | Read the Bible Online"
+title: "Psalm 133"
 linkTitle: "133"
-description: >
-  Read Psalm 133 Online | A Song of the Ascents, by David. Lo, how good and how pleasant The dwelling of brethren — even together...
+description: "Psalm 133 (YLT): A Song of the Ascents, by David. Lo, how good and how pleasant The dwelling of brethren — even together..."
 weight: 133
 ---
 

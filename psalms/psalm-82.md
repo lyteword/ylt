@@ -1,8 +1,7 @@
 ---
-title: "Psalm 82 YLT | Read the Bible Online"
+title: "Psalm 82"
 linkTitle: "82"
-description: >
-  Read Psalm 82 Online | — A Psalm of Asaph. God hath stood in the company of God, In the midst God doth judge...
+description: "Psalm 82 (YLT): — A Psalm of Asaph. God hath stood in the company of God, In the midst God doth judge..."
 weight: 82
 ---
 

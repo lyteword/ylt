@@ -1,8 +1,7 @@
 ---
-title: "Psalm 121 YLT | Read the Bible Online"
+title: "Psalm 121"
 linkTitle: "121"
-description: >
-  Read Psalm 121 Online | A Song of the Ascents. I lift up mine eyes unto the hills, Whence doth my help come...
+description: "Psalm 121 (YLT): A Song of the Ascents. I lift up mine eyes unto the hills, Whence doth my help come..."
 weight: 121
 ---
 

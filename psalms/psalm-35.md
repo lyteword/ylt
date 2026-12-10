@@ -1,8 +1,7 @@
 ---
-title: "Psalm 35 YLT | Read the Bible Online"
+title: "Psalm 35"
 linkTitle: "35"
-description: >
-  Read Psalm 35 Online | By David. Strive, Jehovah, with my strivers, fight with my fighters...
+description: "Psalm 35 (YLT): By David. Strive, Jehovah, with my strivers, fight with my fighters..."
 weight: 35
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 116 YLT | Read the Bible Online"
+title: "Psalm 116"
 linkTitle: "116"
-description: >
-  Read Psalm 116 Online | I have loved, because Jehovah heareth My voice, my supplication...
+description: "Psalm 116 (YLT): I have loved, because Jehovah heareth My voice, my supplication..."
 weight: 116
 ---
 

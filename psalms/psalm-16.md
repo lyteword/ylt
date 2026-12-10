@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 YLT | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | A Secret Treasure of David. Preserve me, O God, for I did trust in Thee...
+description: "Psalm 16 (YLT): A Secret Treasure of David. Preserve me, O God, for I did trust in Thee..."
 weight: 16
 ---
 

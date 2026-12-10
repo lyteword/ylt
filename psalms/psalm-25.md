@@ -1,8 +1,7 @@
 ---
-title: "Psalm 25 YLT | Read the Bible Online"
+title: "Psalm 25"
 linkTitle: "25"
-description: >
-  Read Psalm 25 Online | By David. Unto Thee, O Jehovah, my soul I lift up...
+description: "Psalm 25 (YLT): By David. Unto Thee, O Jehovah, my soul I lift up..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 98 YLT | Read the Bible Online"
+title: "Psalm 98"
 linkTitle: "98"
-description: >
-  Read Psalm 98 Online | A Psalm. Sing ye to Jehovah a new song, For wonders He hath done, Given salvation to Him hath His right hand and His holy arm...
+description: "Psalm 98 (YLT): A Psalm. Sing ye to Jehovah a new song, For wonders He hath done, Given salvation to Him hath His right hand and His holy arm..."
 weight: 98
 ---
 

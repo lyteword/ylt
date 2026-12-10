@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 YLT | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | A Psalm of David. Kindness and judgment I sing, To Thee, O Jehovah, I sing praise...
+description: "Psalm 101 (YLT): A Psalm of David. Kindness and judgment I sing, To Thee, O Jehovah, I sing praise..."
 weight: 101
 ---
 

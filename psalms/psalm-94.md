@@ -1,8 +1,7 @@
 ---
-title: "Psalm 94 YLT | Read the Bible Online"
+title: "Psalm 94"
 linkTitle: "94"
-description: >
-  Read Psalm 94 Online | God of vengeance — Jehovah! God of vengeance, shine forth...
+description: "Psalm 94 (YLT): God of vengeance — Jehovah! God of vengeance, shine forth..."
 weight: 94
 ---
 

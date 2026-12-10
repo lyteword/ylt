@@ -1,8 +1,7 @@
 ---
-title: "Psalm 29 YLT | Read the Bible Online"
+title: "Psalm 29"
 linkTitle: "29"
-description: >
-  Read Psalm 29 Online | A Psalm of David. Ascribe to Jehovah, ye sons of the mighty, Ascribe to Jehovah honour and strength...
+description: "Psalm 29 (YLT): A Psalm of David. Ascribe to Jehovah, ye sons of the mighty, Ascribe to Jehovah honour and strength..."
 weight: 29
 ---
 

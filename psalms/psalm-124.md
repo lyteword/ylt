@@ -1,8 +1,7 @@
 ---
-title: "Psalm 124 YLT | Read the Bible Online"
+title: "Psalm 124"
 linkTitle: "124"
-description: >
-  Read Psalm 124 Online | A Song of the Ascents, by David. Save [for] Jehovah — who hath been for us, (Pray, let Israel say)...
+description: "Psalm 124 (YLT): A Song of the Ascents, by David. Save [for] Jehovah — who hath been for us, (Pray, let Israel say)..."
 weight: 124
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 YLT | Read the Bible Online"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Read Psalm 100 Online | A Psalm of Thanksgiving. Shout to Jehovah, all the earth...
+description: "Psalm 100 (YLT): A Psalm of Thanksgiving. Shout to Jehovah, all the earth..."
 weight: 100
 ---
 

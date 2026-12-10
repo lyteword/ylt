@@ -1,8 +1,7 @@
 ---
-title: "Psalm 88 YLT | Read the Bible Online"
+title: "Psalm 88"
 linkTitle: "88"
-description: >
-  Read Psalm 88 Online | A Song, a Psalm, by sons of Korah, to the Overseer, 'Concerning the Sickness of Afflictions.' — An instruction, by Heman the Ezrahite. O Jehovah, God of my salvation, Daily I have cried, nightly before Thee...
+description: "Psalm 88 (YLT): A Song, a Psalm, by sons of Korah, to the Overseer, 'Concerning the Sickness of Afflictions.' — An instruction, by Heman the Ezrahite. O Jehovah, God of my salvation, Daily I have cried, nightly before Thee..."
 weight: 88
 ---
 

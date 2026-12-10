@@ -1,8 +1,7 @@
 ---
-title: "Psalm 137 YLT | Read the Bible Online"
+title: "Psalm 137"
 linkTitle: "137"
-description: >
-  Read Psalm 137 Online | By rivers of Babylon — There we did sit, Yea, we wept when we remembered Zion...
+description: "Psalm 137 (YLT): By rivers of Babylon — There we did sit, Yea, we wept when we remembered Zion..."
 weight: 137
 ---
 

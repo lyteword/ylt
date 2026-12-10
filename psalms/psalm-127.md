@@ -1,8 +1,7 @@
 ---
-title: "Psalm 127 YLT | Read the Bible Online"
+title: "Psalm 127"
 linkTitle: "127"
-description: >
-  Read Psalm 127 Online | A Song of the Ascents, by Solomon. If Jehovah doth not build the house, In vain have its builders laboured at it, If Jehovah doth not watch a city, In vain hath a watchman waked...
+description: "Psalm 127 (YLT): A Song of the Ascents, by Solomon. If Jehovah doth not build the house, In vain have its builders laboured at it, If Jehovah doth not watch a city, In vain hath a watchman waked..."
 weight: 127
 ---
 

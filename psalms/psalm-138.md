@@ -1,8 +1,7 @@
 ---
-title: "Psalm 138 YLT | Read the Bible Online"
+title: "Psalm 138"
 linkTitle: "138"
-description: >
-  Read Psalm 138 Online | By David. I confess Thee, with all my heart, Before the gods I do praise Thee...
+description: "Psalm 138 (YLT): By David. I confess Thee, with all my heart, Before the gods I do praise Thee..."
 weight: 138
 ---
 

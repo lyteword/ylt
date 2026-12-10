@@ -1,8 +1,7 @@
 ---
-title: "Psalm 71 YLT | Read the Bible Online"
+title: "Psalm 71"
 linkTitle: "71"
-description: >
-  Read Psalm 71 Online | In Thee, O Jehovah, I have trusted, Let me not be ashamed to the age...
+description: "Psalm 71 (YLT): In Thee, O Jehovah, I have trusted, Let me not be ashamed to the age..."
 weight: 71
 ---
 

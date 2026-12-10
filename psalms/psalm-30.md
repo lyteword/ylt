@@ -1,8 +1,7 @@
 ---
-title: "Psalm 30 YLT | Read the Bible Online"
+title: "Psalm 30"
 linkTitle: "30"
-description: >
-  Read Psalm 30 Online | A Psalm. — A song of the dedication of the house of David. I exalt Thee, O Jehovah, For Thou hast drawn me up, and hast not let mine enemies rejoice over me...
+description: "Psalm 30 (YLT): A Psalm. — A song of the dedication of the house of David. I exalt Thee, O Jehovah, For Thou hast drawn me up, and hast not let mine enemies rejoice over me..."
 weight: 30
 ---
 

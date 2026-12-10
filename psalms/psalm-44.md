@@ -1,8 +1,7 @@
 ---
-title: "Psalm 44 YLT | Read the Bible Online"
+title: "Psalm 44"
 linkTitle: "44"
-description: >
-  Read Psalm 44 Online | To the Overseer. — By sons of Korah. An Instruction. O God, with our ears we have heard, Our fathers have recounted to us, The work Thou didst work in their days, In the days of old...
+description: "Psalm 44 (YLT): To the Overseer. — By sons of Korah. An Instruction. O God, with our ears we have heard, Our fathers have recounted to us, The work Thou didst work in their days, In the days of old..."
 weight: 44
 ---
 

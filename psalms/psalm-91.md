@@ -1,8 +1,7 @@
 ---
-title: "Psalm 91 YLT | Read the Bible Online"
+title: "Psalm 91"
 linkTitle: "91"
-description: >
-  Read Psalm 91 Online | He who is dwelling In the secret place of the Most High, In the shade of the Mighty lodgeth habitually...
+description: "Psalm 91 (YLT): He who is dwelling In the secret place of the Most High, In the shade of the Mighty lodgeth habitually..."
 weight: 91
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 YLT | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | To the Overseer. — 'On the Gittith By sons of Korah.' — A Psalm. How beloved Thy tabernacles, Jehovah of Hosts...
+description: "Psalm 84 (YLT): To the Overseer. — 'On the Gittith By sons of Korah.' — A Psalm. How beloved Thy tabernacles, Jehovah of Hosts..."
 weight: 84
 ---
 

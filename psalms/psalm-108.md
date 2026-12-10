@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 YLT | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | A Song, a Psalm of David. Prepared is my heart, O God, I sing, yea, I sing praise, also my honour...
+description: "Psalm 108 (YLT): A Song, a Psalm of David. Prepared is my heart, O God, I sing, yea, I sing praise, also my honour..."
 weight: 108
 ---
 

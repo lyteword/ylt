@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 YLT | Read the Bible Online"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Read Psalm 14 Online | To the Overseer. — By David. A fool hath said in his heart, 'God is not;' They have done corruptly, They have done abominable actions, There is not a doer of good...
+description: "Psalm 14 (YLT): To the Overseer. — By David. A fool hath said in his heart, 'God is not;' They have done corruptly, They have done abominable actions, There is not a doer of good..."
 weight: 14
 ---
 

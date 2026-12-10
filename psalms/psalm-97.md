@@ -1,8 +1,7 @@
 ---
-title: "Psalm 97 YLT | Read the Bible Online"
+title: "Psalm 97"
 linkTitle: "97"
-description: >
-  Read Psalm 97 Online | Jehovah hath reigned, The earth is joyful, many isles rejoice...
+description: "Psalm 97 (YLT): Jehovah hath reigned, The earth is joyful, many isles rejoice..."
 weight: 97
 ---
 

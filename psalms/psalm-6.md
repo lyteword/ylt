@@ -1,8 +1,7 @@
 ---
-title: "Psalm 6 YLT | Read the Bible Online"
+title: "Psalm 6"
 linkTitle: "6"
-description: >
-  Read Psalm 6 Online | To the Overseer with stringed instruments, on the octave. — A Psalm of David. O Jehovah, in Thine anger reprove me not, Nor in Thy fury chastise me...
+description: "Psalm 6 (YLT): To the Overseer with stringed instruments, on the octave. — A Psalm of David. O Jehovah, in Thine anger reprove me not, Nor in Thy fury chastise me..."
 weight: 6
 ---
 

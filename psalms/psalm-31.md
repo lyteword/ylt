@@ -1,8 +1,7 @@
 ---
-title: "Psalm 31 YLT | Read the Bible Online"
+title: "Psalm 31"
 linkTitle: "31"
-description: >
-  Read Psalm 31 Online | To the Overseer. — A Psalm of David. In Thee, O Jehovah, I have trusted, Let me not be ashamed to the age, In Thy righteousness deliver me...
+description: "Psalm 31 (YLT): To the Overseer. — A Psalm of David. In Thee, O Jehovah, I have trusted, Let me not be ashamed to the age, In Thy righteousness deliver me..."
 weight: 31
 ---
 

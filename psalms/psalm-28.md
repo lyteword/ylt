@@ -1,8 +1,7 @@
 ---
-title: "Psalm 28 YLT | Read the Bible Online"
+title: "Psalm 28"
 linkTitle: "28"
-description: >
-  Read Psalm 28 Online | By David. Unto Thee, O Jehovah, I call, My rock, be not silent to me! Lest Thou be silent to me, And I have been compared With those going down to the pit...
+description: "Psalm 28 (YLT): By David. Unto Thee, O Jehovah, I call, My rock, be not silent to me! Lest Thou be silent to me, And I have been compared With those going down to the pit..."
 weight: 28
 ---
 

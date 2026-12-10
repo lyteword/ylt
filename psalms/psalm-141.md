@@ -1,8 +1,7 @@
 ---
-title: "Psalm 141 YLT | Read the Bible Online"
+title: "Psalm 141"
 linkTitle: "141"
-description: >
-  Read Psalm 141 Online | A Psalm, by David. O Jehovah, I have called Thee, haste to me, Give ear [to] my voice when I call to Thee...
+description: "Psalm 141 (YLT): A Psalm, by David. O Jehovah, I have called Thee, haste to me, Give ear [to] my voice when I call to Thee..."
 weight: 141
 ---
 

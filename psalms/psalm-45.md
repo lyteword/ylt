@@ -1,8 +1,7 @@
 ---
-title: "Psalm 45 YLT | Read the Bible Online"
+title: "Psalm 45"
 linkTitle: "45"
-description: >
-  Read Psalm 45 Online | To the Overseer. — 'On the Lilies.' — By sons of Korah. — An Instruction. — A song of loves. My heart hath indited a good thing, I am telling my works to a king, My tongue [is] the pen of a speedy writer...
+description: "Psalm 45 (YLT): To the Overseer. — 'On the Lilies.' — By sons of Korah. — An Instruction. — A song of loves. My heart hath indited a good thing, I am telling my works to a king, My tongue [is] the pen of a speedy writer..."
 weight: 45
 ---
 

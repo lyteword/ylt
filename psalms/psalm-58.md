@@ -1,8 +1,7 @@
 ---
-title: "Psalm 58 YLT | Read the Bible Online"
+title: "Psalm 58"
 linkTitle: "58"
-description: >
-  Read Psalm 58 Online | To the Overseer. — 'Destroy not.' — A secret treasure, by David. Is it true, O dumb one, righteously ye speak? Uprightly ye judge, O sons of men...
+description: "Psalm 58 (YLT): To the Overseer. — 'Destroy not.' — A secret treasure, by David. Is it true, O dumb one, righteously ye speak? Uprightly ye judge, O sons of men..."
 weight: 58
 ---
 

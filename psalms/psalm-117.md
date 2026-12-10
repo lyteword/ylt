@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 YLT | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | Praise Jehovah, all ye nations, Glorify Him, all ye peoples...
+description: "Psalm 117 (YLT): Praise Jehovah, all ye nations, Glorify Him, all ye peoples..."
 weight: 117
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 YLT | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | To the Overseer, 'Concerning the Inheritances.' — A Psalm of David. My sayings hear, O Jehovah, Consider my meditation...
+description: "Psalm 5 (YLT): To the Overseer, 'Concerning the Inheritances.' — A Psalm of David. My sayings hear, O Jehovah, Consider my meditation..."
 weight: 5
 ---
 

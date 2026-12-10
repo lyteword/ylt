@@ -1,8 +1,7 @@
 ---
-title: "Psalm 33 YLT | Read the Bible Online"
+title: "Psalm 33"
 linkTitle: "33"
-description: >
-  Read Psalm 33 Online | Sing, ye righteous, in Jehovah, For upright ones praise [is] comely...
+description: "Psalm 33 (YLT): Sing, ye righteous, in Jehovah, For upright ones praise [is] comely..."
 weight: 33
 ---
 
