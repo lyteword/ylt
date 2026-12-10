@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 7 YLT | Read the Bible Online"
+title: "Nehemiah 7"
 linkTitle: "7"
-description: >
-  Read Nehemiah 7 Online | And it cometh to pass, when the wall hath been built, that I set up the doors, and the gatekeepers are appointed, and the singers, and the Levites...
+description: "Nehemiah 7 (YLT): And it cometh to pass, when the wall hath been built, that I set up the doors, and the gatekeepers are appointed, and the singers, and the Levites..."
 weight: 7
 ---
 

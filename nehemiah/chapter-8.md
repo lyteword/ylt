@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 8 YLT | Read the Bible Online"
+title: "Nehemiah 8"
 linkTitle: "8"
-description: >
-  Read Nehemiah 8 Online | And all the people are gathered as one man unto the broad place that [is] before the water-gate, and they say to Ezra the scribe to bring the book of the law of Moses, that Jehovah commanded Israel...
+description: "Nehemiah 8 (YLT): And all the people are gathered as one man unto the broad place that [is] before the water-gate, and they say to Ezra the scribe to bring the book of the law of Moses, that Jehovah commanded Israel..."
 weight: 8
 ---
 

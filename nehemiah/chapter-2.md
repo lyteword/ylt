@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 2 YLT | Read the Bible Online"
+title: "Nehemiah 2"
 linkTitle: "2"
-description: >
-  Read Nehemiah 2 Online | And it cometh to pass, in the month of Nisan, the twentieth year of Artaxerxes the king, wine [is] before him, and I lift up the wine, and give to the king, and I had not been sad before him...
+description: "Nehemiah 2 (YLT): And it cometh to pass, in the month of Nisan, the twentieth year of Artaxerxes the king, wine [is] before him, and I lift up the wine, and give to the king, and I had not been sad before him..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 9 YLT | Read the Bible Online"
+title: "Nehemiah 9"
 linkTitle: "9"
-description: >
-  Read Nehemiah 9 Online | And in the twenty and fourth day of this month have the sons of Israel been gathered, with fasting, and with sackcloth, and earth upon them...
+description: "Nehemiah 9 (YLT): And in the twenty and fourth day of this month have the sons of Israel been gathered, with fasting, and with sackcloth, and earth upon them..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 YLT | Read the Bible Online"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Read Nehemiah 5 Online | And there is a great cry of the people and their wives, concerning their brethren the Jews...
+description: "Nehemiah 5 (YLT): And there is a great cry of the people and their wives, concerning their brethren the Jews..."
 weight: 5
 ---
 
