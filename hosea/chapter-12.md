@@ -1,8 +1,7 @@
 ---
-title: "Hosea 12 YLT | Read the Bible Online"
+title: "Hosea 12"
 linkTitle: "12"
-description: >
-  Read Hosea 12 Online | Ephraim is enjoying wind, And is pursuing an east wind, All the day lying and spoiling he multiplieth, And a covenant with Asshur they make, And oil to Egypt is carried...
+description: "Hosea 12 (YLT): Ephraim is enjoying wind, And is pursuing an east wind, All the day lying and spoiling he multiplieth, And a covenant with Asshur they make, And oil to Egypt is carried..."
 weight: 12
 ---
 
