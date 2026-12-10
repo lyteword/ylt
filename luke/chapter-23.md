@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 YLT | Read the Bible Online"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Read Luke 23 Online | And having risen, the whole multitude of them did lead him to Pilate...
+description: "Luke 23 (YLT): And having risen, the whole multitude of them did lead him to Pilate..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 9 YLT | Read the Bible Online"
+title: "Luke 9"
 linkTitle: "9"
-description: >
-  Read Luke 9 Online | And having called together his twelve disciples, he gave them power and authority over all the demons, and to cure sicknesses...
+description: "Luke 9 (YLT): And having called together his twelve disciples, he gave them power and authority over all the demons, and to cure sicknesses..."
 weight: 9
 ---
 

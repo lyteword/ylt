@@ -1,8 +1,7 @@
 ---
-title: "Luke 2 YLT | Read the Bible Online"
+title: "Luke 2"
 linkTitle: "2"
-description: >
-  Read Luke 2 Online | And it came to pass in those days, there went forth a decree from Caesar Augustus, that all the world be enrolled ...
+description: "Luke 2 (YLT): And it came to pass in those days, there went forth a decree from Caesar Augustus, that all the world be enrolled ..."
 weight: 2
 ---
 
