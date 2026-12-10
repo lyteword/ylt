@@ -1,8 +1,7 @@
 ---
-title: "Joshua 19 YLT | Read the Bible Online"
+title: "Joshua 19"
 linkTitle: "19"
-description: >
-  Read Joshua 19 Online | And the second lot goeth out for Simeon, for the tribe of the sons of Simeon, for their families; and their inheritance is in the midst of the inheritance of the sons of Judah...
+description: "Joshua 19 (YLT): And the second lot goeth out for Simeon, for the tribe of the sons of Simeon, for their families; and their inheritance is in the midst of the inheritance of the sons of Judah..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Joshua 11 YLT | Read the Bible Online"
+title: "Joshua 11"
 linkTitle: "11"
-description: >
-  Read Joshua 11 Online | And it cometh to pass when Jabin king of Hazor heareth, that he sendeth unto Jobab king of Madon, and unto the king of Shimron, and unto the king of Achshaph...
+description: "Joshua 11 (YLT): And it cometh to pass when Jabin king of Hazor heareth, that he sendeth unto Jobab king of Madon, and unto the king of Shimron, and unto the king of Achshaph..."
 weight: 11
 ---
 

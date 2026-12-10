@@ -1,8 +1,7 @@
 ---
-title: "Joshua 18 YLT | Read the Bible Online"
+title: "Joshua 18"
 linkTitle: "18"
-description: >
-  Read Joshua 18 Online | And all the company of the sons of Israel are assembled [at] Shiloh, and they cause the tent of meeting to tabernacle there, and the land hath been subdued before them...
+description: "Joshua 18 (YLT): And all the company of the sons of Israel are assembled [at] Shiloh, and they cause the tent of meeting to tabernacle there, and the land hath been subdued before them..."
 weight: 18
 ---
 
