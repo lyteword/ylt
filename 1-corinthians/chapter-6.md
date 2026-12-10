@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 6 YLT | Read the Bible Online"
+title: "1 Corinthians 6"
 linkTitle: "6"
-description: >
-  Read 1 Corinthians 6 Online | Dare any one of you, having a matter with the other, go to be judged before the unrighteous, and not before the saints...
+description: "1 Corinthians 6 (YLT): Dare any one of you, having a matter with the other, go to be judged before the unrighteous, and not before the saints..."
 weight: 6
 ---
 

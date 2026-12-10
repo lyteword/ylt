@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 3 YLT | Read the Bible Online"
+title: "1 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 1 Corinthians 3 Online | And I, brethren, was not able to speak to you as to spiritual, but as to fleshly — as to babes in Christ...
+description: "1 Corinthians 3 (YLT): And I, brethren, was not able to speak to you as to spiritual, but as to fleshly — as to babes in Christ..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 1 YLT | Read the Bible Online"
+title: "1 Corinthians 1"
 linkTitle: "1"
-description: >
-  Read 1 Corinthians 1 Online | Paul, a called apostle of Jesus Christ, through the will of God, and Sosthenes the brother...
+description: "1 Corinthians 1 (YLT): Paul, a called apostle of Jesus Christ, through the will of God, and Sosthenes the brother..."
 weight: 1
 ---
 

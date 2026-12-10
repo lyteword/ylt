@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 5 YLT | Read the Bible Online"
+title: "1 Corinthians 5"
 linkTitle: "5"
-description: >
-  Read 1 Corinthians 5 Online | Whoredom is actually heard of among you, and such whoredom as is not even named among the nations — as that one hath the wife of the father! ...
+description: "1 Corinthians 5 (YLT): Whoredom is actually heard of among you, and such whoredom as is not even named among the nations — as that one hath the wife of the father! ..."
 weight: 5
 ---
 

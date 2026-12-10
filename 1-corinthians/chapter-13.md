@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 13 YLT | Read the Bible Online"
+title: "1 Corinthians 13"
 linkTitle: "13"
-description: >
-  Read 1 Corinthians 13 Online | If with the tongues of men and of messengers I speak, and have not love, I have become brass sounding, or a cymbal tinkling...
+description: "1 Corinthians 13 (YLT): If with the tongues of men and of messengers I speak, and have not love, I have become brass sounding, or a cymbal tinkling..."
 weight: 13
 ---
 
