@@ -1,8 +1,7 @@
 ---
-title: "Malachi 1 YLT | Read the Bible Online"
+title: "Malachi 1"
 linkTitle: "1"
-description: >
-  Read Malachi 1 Online | The burden of a word of Jehovah unto Israel by the hand of Malachi...
+description: "Malachi 1 (YLT): The burden of a word of Jehovah unto Israel by the hand of Malachi..."
 weight: 1
 ---
 

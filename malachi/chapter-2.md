@@ -1,8 +1,7 @@
 ---
-title: "Malachi 2 YLT | Read the Bible Online"
+title: "Malachi 2"
 linkTitle: "2"
-description: >
-  Read Malachi 2 Online | And now, to you [is] this charge, O priests...
+description: "Malachi 2 (YLT): And now, to you [is] this charge, O priests..."
 weight: 2
 ---
 
