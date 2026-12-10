@@ -1,8 +1,7 @@
 ---
-title: "Exodus 35 YLT | Read the Bible Online"
+title: "Exodus 35"
 linkTitle: "35"
-description: >
-  Read Exodus 35 Online | And Moses assembleth all the company of the sons of Israel, and saith unto them, 'These [are] the things which Jehovah hath commanded — to do them...
+description: "Exodus 35 (YLT): And Moses assembleth all the company of the sons of Israel, and saith unto them, 'These [are] the things which Jehovah hath commanded — to do them..."
 weight: 35
 ---
 

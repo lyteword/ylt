@@ -1,8 +1,7 @@
 ---
-title: "Exodus 12 YLT | Read the Bible Online"
+title: "Exodus 12"
 linkTitle: "12"
-description: >
-  Read Exodus 12 Online | And Jehovah speaketh unto Moses and unto Aaron, in the land of Egypt, saying...
+description: "Exodus 12 (YLT): And Jehovah speaketh unto Moses and unto Aaron, in the land of Egypt, saying..."
 weight: 12
 ---
 
