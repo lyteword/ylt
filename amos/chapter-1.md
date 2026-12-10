@@ -1,8 +1,7 @@
 ---
-title: "Amos 1 YLT | Read the Bible Online"
+title: "Amos 1"
 linkTitle: "1"
-description: >
-  Read Amos 1 Online | Words of Amos — who hath been among herdsmen of Tekoa — that he hath seen concerning Israel, in the days of Uzziah king of Judah, and in the days of Jeroboam son of Joash king of Israel, two years before the shaking...
+description: "Amos 1 (YLT): Words of Amos — who hath been among herdsmen of Tekoa — that he hath seen concerning Israel, in the days of Uzziah king of Judah, and in the days of Jeroboam son of Joash king of Israel, two years before the shaking..."
 weight: 1
 ---
 

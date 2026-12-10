@@ -1,8 +1,7 @@
 ---
-title: "Amos 2 YLT | Read the Bible Online"
+title: "Amos 2"
 linkTitle: "2"
-description: >
-  Read Amos 2 Online | Thus said Jehovah: For three transgressions of Moab, And for four, I do not reverse it, Because of his burning the bones of the king of Edom to lime...
+description: "Amos 2 (YLT): Thus said Jehovah: For three transgressions of Moab, And for four, I do not reverse it, Because of his burning the bones of the king of Edom to lime..."
 weight: 2
 ---
 
