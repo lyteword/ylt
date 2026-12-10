@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 15 YLT | Read the Bible Online"
+title: "Jeremiah 15"
 linkTitle: "15"
-description: >
-  Read Jeremiah 15 Online | And Jehovah saith unto me: Though Moses and Samuel should stand before Me, My soul is not toward this people, Send from before My face, and they go out...
+description: "Jeremiah 15 (YLT): And Jehovah saith unto me: Though Moses and Samuel should stand before Me, My soul is not toward this people, Send from before My face, and they go out..."
 weight: 15
 ---
 

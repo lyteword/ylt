@@ -1,8 +1,7 @@
 ---
-title: "John 2 YLT | Read the Bible Online"
+title: "John 2"
 linkTitle: "2"
-description: >
-  Read John 2 Online | And the third day a marriage happened in Cana of Galilee, and the mother of Jesus was there...
+description: "John 2 (YLT): And the third day a marriage happened in Cana of Galilee, and the mother of Jesus was there..."
 weight: 2
 ---
 

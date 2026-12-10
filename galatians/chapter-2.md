@@ -1,8 +1,7 @@
 ---
-title: "Galatians 2 YLT | Read the Bible Online"
+title: "Galatians 2"
 linkTitle: "2"
-description: >
-  Read Galatians 2 Online | Then, after fourteen years again I went up to Jerusalem with Barnabas, having taken with me also Titus...
+description: "Galatians 2 (YLT): Then, after fourteen years again I went up to Jerusalem with Barnabas, having taken with me also Titus..."
 weight: 2
 ---
 

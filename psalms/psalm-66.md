@@ -1,8 +1,7 @@
 ---
-title: "Psalm 66 YLT | Read the Bible Online"
+title: "Psalm 66"
 linkTitle: "66"
-description: >
-  Read Psalm 66 Online | To the Overseer. — A Song, a Psalm. Shout ye to God, all the earth...
+description: "Psalm 66 (YLT): To the Overseer. — A Song, a Psalm. Shout ye to God, all the earth..."
 weight: 66
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 17 YLT | Read the Bible Online"
+title: "Proverbs 17"
 linkTitle: "17"
-description: >
-  Read Proverbs 17 Online | Better [is] a dry morsel, and rest with it, Than a house full of the sacrifices of strife...
+description: "Proverbs 17 (YLT): Better [is] a dry morsel, and rest with it, Than a house full of the sacrifices of strife..."
 weight: 17
 ---
 

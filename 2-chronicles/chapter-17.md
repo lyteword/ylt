@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 17 YLT | Read the Bible Online"
+title: "2 Chronicles 17"
 linkTitle: "17"
-description: >
-  Read 2 Chronicles 17 Online | And Jehoshaphat his son reigneth in his stead, and he strengtheneth himself against Israel...
+description: "2 Chronicles 17 (YLT): And Jehoshaphat his son reigneth in his stead, and he strengtheneth himself against Israel..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 27 YLT | Read the Bible Online"
+title: "2 Chronicles 27"
 linkTitle: "27"
-description: >
-  Read 2 Chronicles 27 Online | A son of twenty and five years [is] Jotham in his reigning, and sixteen years he hath reigned in Jerusalem, and the name of his mother [is] Jerushah daughter of Zadok...
+description: "2 Chronicles 27 (YLT): A son of twenty and five years [is] Jotham in his reigning, and sixteen years he hath reigned in Jerusalem, and the name of his mother [is] Jerushah daughter of Zadok..."
 weight: 27
 ---
 

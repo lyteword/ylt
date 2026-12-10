@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 5 YLT | Read the Bible Online"
+title: "Zechariah 5"
 linkTitle: "5"
-description: >
-  Read Zechariah 5 Online | And I turn back, and lift up mine eyes, and look, and lo, a flying roll...
+description: "Zechariah 5 (YLT): And I turn back, and lift up mine eyes, and look, and lo, a flying roll..."
 weight: 5
 ---
 

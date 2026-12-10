@@ -1,8 +1,7 @@
 ---
-title: "Matthew 5 YLT | Read the Bible Online"
+title: "Matthew 5"
 linkTitle: "5"
-description: >
-  Read Matthew 5 Online | And having seen the multitudes, he went up to the mount, and he having sat down, his disciples came to him...
+description: "Matthew 5 (YLT): And having seen the multitudes, he went up to the mount, and he having sat down, his disciples came to him..."
 weight: 5
 ---
 

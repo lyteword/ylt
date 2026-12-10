@@ -1,8 +1,7 @@
 ---
-title: "Genesis 30 YLT | Read the Bible Online"
+title: "Genesis 30"
 linkTitle: "30"
-description: >
-  Read Genesis 30 Online | And Rachel seeth that she hath not borne to Jacob, and Rachel is envious of her sister, and saith unto Jacob, 'Give me sons, and if there is none — I die....
+description: "Genesis 30 (YLT): And Rachel seeth that she hath not borne to Jacob, and Rachel is envious of her sister, and saith unto Jacob, 'Give me sons, and if there is none — I die..."
 weight: 30
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 4 YLT | Read the Bible Online"
+title: "Acts 4"
 linkTitle: "4"
-description: >
-  Read Acts 4 Online | And as they are speaking unto the people, there came to them the priests, and the magistrate of the temple, and the Sadducees ...
+description: "Acts 4 (YLT): And as they are speaking unto the people, there came to them the priests, and the magistrate of the temple, and the Sadducees ..."
 weight: 4
 ---
 

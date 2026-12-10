@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 21 YLT | Read the Bible Online"
+title: "Ezekiel 21"
 linkTitle: "21"
-description: >
-  Read Ezekiel 21 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 21 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 21
 ---
 

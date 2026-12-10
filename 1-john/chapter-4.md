@@ -1,8 +1,7 @@
 ---
-title: "1 John 4 YLT | Read the Bible Online"
+title: "1 John 4"
 linkTitle: "4"
-description: >
-  Read 1 John 4 Online | Beloved, every spirit believe not, but prove the spirits, if of God they are, because many false prophets have gone forth to the world...
+description: "1 John 4 (YLT): Beloved, every spirit believe not, but prove the spirits, if of God they are, because many false prophets have gone forth to the world..."
 weight: 4
 ---
 

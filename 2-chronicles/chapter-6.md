@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 6 YLT | Read the Bible Online"
+title: "2 Chronicles 6"
 linkTitle: "6"
-description: >
-  Read 2 Chronicles 6 Online | Then said Solomon, 'Jehovah said — to dwell in thick darkness...
+description: "2 Chronicles 6 (YLT): Then said Solomon, 'Jehovah said — to dwell in thick darkness..."
 weight: 6
 ---
 

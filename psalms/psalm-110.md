@@ -1,8 +1,7 @@
 ---
-title: "Psalm 110 YLT | Read the Bible Online"
+title: "Psalm 110"
 linkTitle: "110"
-description: >
-  Read Psalm 110 Online | A Psalm of David. The affirmation of Jehovah to my Lord: 'Sit at My right hand, Till I make thine enemies thy footstool....
+description: "Psalm 110 (YLT): A Psalm of David. The affirmation of Jehovah to my Lord: 'Sit at My right hand, Till I make thine enemies thy footstool..."
 weight: 110
 ---
 

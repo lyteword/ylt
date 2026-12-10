@@ -1,8 +1,7 @@
 ---
-title: "Romans 3 YLT | Read the Bible Online"
+title: "Romans 3"
 linkTitle: "3"
-description: >
-  Read Romans 3 Online | What, then, [is] the superiority of the Jew? or what the profit of the circumcision...
+description: "Romans 3 (YLT): What, then, [is] the superiority of the Jew? or what the profit of the circumcision..."
 weight: 3
 ---
 

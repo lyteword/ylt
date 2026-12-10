@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 50 YLT | Read the Bible Online"
+title: "Jeremiah 50"
 linkTitle: "50"
-description: >
-  Read Jeremiah 50 Online | The word that Jehovah hath spoken concerning Babylon, concerning the land of the Chaldeans, by the hand of Jeremiah the prophet...
+description: "Jeremiah 50 (YLT): The word that Jehovah hath spoken concerning Babylon, concerning the land of the Chaldeans, by the hand of Jeremiah the prophet..."
 weight: 50
 ---
 

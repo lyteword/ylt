@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 9 YLT | Read the Bible Online"
+title: "Isaiah 9"
 linkTitle: "9"
-description: >
-  Read Isaiah 9 Online | As the former time made light The land of Zebulun and the land of Naphtali, So the latter hath honoured the way of the sea, Beyond the Jordan, Galilee of the nations...
+description: "Isaiah 9 (YLT): As the former time made light The land of Zebulun and the land of Naphtali, So the latter hath honoured the way of the sea, Beyond the Jordan, Galilee of the nations..."
 weight: 9
 ---
 

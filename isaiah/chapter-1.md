@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 1 YLT | Read the Bible Online"
+title: "Isaiah 1"
 linkTitle: "1"
-description: >
-  Read Isaiah 1 Online | The Visions of Isaiah son of Amoz, that he hath seen concerning Judah and Jerusalem, in the days of Uzziah, Jotham, Ahaz, Hezekiah, kings of Judah...
+description: "Isaiah 1 (YLT): The Visions of Isaiah son of Amoz, that he hath seen concerning Judah and Jerusalem, in the days of Uzziah, Jotham, Ahaz, Hezekiah, kings of Judah..."
 weight: 1
 ---
 

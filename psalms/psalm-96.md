@@ -1,8 +1,7 @@
 ---
-title: "Psalm 96 YLT | Read the Bible Online"
+title: "Psalm 96"
 linkTitle: "96"
-description: >
-  Read Psalm 96 Online | Sing to Jehovah a new song, Sing to Jehovah all the earth...
+description: "Psalm 96 (YLT): Sing to Jehovah a new song, Sing to Jehovah all the earth..."
 weight: 96
 ---
 

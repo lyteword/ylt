@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 8 YLT | Read the Bible Online"
+title: "1 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 1 Samuel 8 Online | And it cometh to pass, when Samuel [is] aged, that he maketh his sons judges over Israel...
+description: "1 Samuel 8 (YLT): And it cometh to pass, when Samuel [is] aged, that he maketh his sons judges over Israel..."
 weight: 8
 ---
 

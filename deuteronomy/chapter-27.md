@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 27 YLT | Read the Bible Online"
+title: "Deuteronomy 27"
 linkTitle: "27"
-description: >
-  Read Deuteronomy 27 Online | 'And Moses — the elders of Israel also — commandeth the people, saying, Keep all the command which I am commanding you to-day...
+description: "Deuteronomy 27 (YLT): 'And Moses — the elders of Israel also — commandeth the people, saying, Keep all the command which I am commanding you to-day..."
 weight: 27
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 28 YLT | Read the Bible Online"
+title: "Proverbs 28"
 linkTitle: "28"
-description: >
-  Read Proverbs 28 Online | The wicked have fled and there is no pursuer. And the righteous as a young lion is confident...
+description: "Proverbs 28 (YLT): The wicked have fled and there is no pursuer. And the righteous as a young lion is confident..."
 weight: 28
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 42 YLT | Read the Bible Online"
+title: "Psalm 42"
 linkTitle: "42"
-description: >
-  Read Psalm 42 Online | To the Overseer. — An Instruction. By sons of Korah. As a hart doth pant for streams of water, So my soul panteth toward Thee, O God...
+description: "Psalm 42 (YLT): To the Overseer. — An Instruction. By sons of Korah. As a hart doth pant for streams of water, So my soul panteth toward Thee, O God..."
 weight: 42
 ---
 

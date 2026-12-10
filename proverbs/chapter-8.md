@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 YLT | Read the Bible Online"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Read Proverbs 8 Online | Doth not wisdom call? And understanding give forth her voice...
+description: "Proverbs 8 (YLT): Doth not wisdom call? And understanding give forth her voice..."
 weight: 8
 ---
 

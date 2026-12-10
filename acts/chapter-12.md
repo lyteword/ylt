@@ -1,8 +1,7 @@
 ---
-title: "Acts 12 YLT | Read the Bible Online"
+title: "Acts 12"
 linkTitle: "12"
-description: >
-  Read Acts 12 Online | And about that time, Herod the king put forth his hands, to do evil to certain of those of the assembly...
+description: "Acts 12 (YLT): And about that time, Herod the king put forth his hands, to do evil to certain of those of the assembly..."
 weight: 12
 ---
 

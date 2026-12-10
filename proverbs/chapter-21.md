@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 21 YLT | Read the Bible Online"
+title: "Proverbs 21"
 linkTitle: "21"
-description: >
-  Read Proverbs 21 Online | Rivulets of waters [is] the heart of a king in the hand of Jehovah, Wherever He pleaseth He inclineth it...
+description: "Proverbs 21 (YLT): Rivulets of waters [is] the heart of a king in the hand of Jehovah, Wherever He pleaseth He inclineth it..."
 weight: 21
 ---
 

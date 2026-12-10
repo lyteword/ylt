@@ -1,8 +1,7 @@
 ---
-title: "Psalm 2 YLT | Read the Bible Online"
+title: "Psalm 2"
 linkTitle: "2"
-description: >
-  Read Psalm 2 Online | Why have nations tumultuously assembled? And do peoples meditate vanity...
+description: "Psalm 2 (YLT): Why have nations tumultuously assembled? And do peoples meditate vanity..."
 weight: 2
 ---
 

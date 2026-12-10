@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 14 YLT | Read the Bible Online"
+title: "Deuteronomy 14"
 linkTitle: "14"
-description: >
-  Read Deuteronomy 14 Online | 'Sons ye [are] to Jehovah your God; ye do not cut yourselves, nor make baldness between your eyes for the dead...
+description: "Deuteronomy 14 (YLT): 'Sons ye [are] to Jehovah your God; ye do not cut yourselves, nor make baldness between your eyes for the dead..."
 weight: 14
 ---
 

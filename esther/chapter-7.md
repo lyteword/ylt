@@ -1,8 +1,7 @@
 ---
-title: "Esther 7 YLT | Read the Bible Online"
+title: "Esther 7"
 linkTitle: "7"
-description: >
-  Read Esther 7 Online | And the king cometh in, and Haman, to drink with Esther the queen...
+description: "Esther 7 (YLT): And the king cometh in, and Haman, to drink with Esther the queen..."
 weight: 7
 ---
 

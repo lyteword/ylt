@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 38 YLT | Read the Bible Online"
+title: "Ezekiel 38"
 linkTitle: "38"
-description: >
-  Read Ezekiel 38 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 38 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 38
 ---
 

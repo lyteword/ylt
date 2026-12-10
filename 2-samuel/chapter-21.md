@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 21 YLT | Read the Bible Online"
+title: "2 Samuel 21"
 linkTitle: "21"
-description: >
-  Read 2 Samuel 21 Online | And there is a famine in the days of David three years, year after year, and David seeketh the face of Jehovah, and Jehovah saith, 'For Saul and for the bloody house, because that he put to death the Gibeonites....
+description: "2 Samuel 21 (YLT): And there is a famine in the days of David three years, year after year, and David seeketh the face of Jehovah, and Jehovah saith, 'For Saul and for the bloody house, because that he put to death the Gibeonites..."
 weight: 21
 ---
 

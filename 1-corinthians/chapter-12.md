@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 12 YLT | Read the Bible Online"
+title: "1 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 1 Corinthians 12 Online | And concerning the spiritual things, brethren, I do not wish you to be ignorant...
+description: "1 Corinthians 12 (YLT): And concerning the spiritual things, brethren, I do not wish you to be ignorant..."
 weight: 12
 ---
 

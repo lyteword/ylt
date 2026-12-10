@@ -1,8 +1,7 @@
 ---
-title: "Exodus 31 YLT | Read the Bible Online"
+title: "Exodus 31"
 linkTitle: "31"
-description: >
-  Read Exodus 31 Online | And Jehovah speaketh unto Moses, saying...
+description: "Exodus 31 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 31
 ---
 

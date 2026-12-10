@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 3 YLT | Read the Bible Online"
+title: "Leviticus 3"
 linkTitle: "3"
-description: >
-  Read Leviticus 3 Online | 'And if his offering [is] a sacrifice of peace-offerings, if out of the herd he is bringing near, whether male or female, a perfect one he doth bring near before Jehovah...
+description: "Leviticus 3 (YLT): 'And if his offering [is] a sacrifice of peace-offerings, if out of the herd he is bringing near, whether male or female, a perfect one he doth bring near before Jehovah..."
 weight: 3
 ---
 

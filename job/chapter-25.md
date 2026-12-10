@@ -1,8 +1,7 @@
 ---
-title: "Job 25 YLT | Read the Bible Online"
+title: "Job 25"
 linkTitle: "25"
-description: >
-  Read Job 25 Online | And Bildad the Shuhite answereth and saith: ...
+description: "Job 25 (YLT): And Bildad the Shuhite answereth and saith: ..."
 weight: 25
 ---
 

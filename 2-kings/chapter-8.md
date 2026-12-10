@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 8 YLT | Read the Bible Online"
+title: "2 Kings 8"
 linkTitle: "8"
-description: >
-  Read 2 Kings 8 Online | And Elisha spake unto the woman whose son he had revived, saying, 'Rise and go, thou and thy household, and sojourn where thou dost sojourn, for Jehovah hath called for a famine, and also, it is coming unto the land seven years....
+description: "2 Kings 8 (YLT): And Elisha spake unto the woman whose son he had revived, saying, 'Rise and go, thou and thy household, and sojourn where thou dost sojourn, for Jehovah hath called for a famine, and also, it is coming unto the land seven years..."
 weight: 8
 ---
 

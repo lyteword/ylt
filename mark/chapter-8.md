@@ -1,8 +1,7 @@
 ---
-title: "Mark 8 YLT | Read the Bible Online"
+title: "Mark 8"
 linkTitle: "8"
-description: >
-  Read Mark 8 Online | In those days the multitude being very great, and not having what they may eat, Jesus having called near his disciples, saith to them...
+description: "Mark 8 (YLT): In those days the multitude being very great, and not having what they may eat, Jesus having called near his disciples, saith to them..."
 weight: 8
 ---
 

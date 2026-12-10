@@ -1,8 +1,7 @@
 ---
-title: "Psalm 1 YLT | Read the Bible Online"
+title: "Psalm 1"
 linkTitle: "1"
-description: >
-  Read Psalm 1 Online | O the happiness of that one, who Hath not walked in the counsel of the wicked. And in the way of sinners hath not stood, And in the seat of scorners hath not sat...
+description: "Psalm 1 (YLT): O the happiness of that one, who Hath not walked in the counsel of the wicked. And in the way of sinners hath not stood, And in the seat of scorners hath not sat..."
 weight: 1
 ---
 

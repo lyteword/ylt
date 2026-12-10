@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 YLT | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | A prayer of Habakkuk the prophet concerning erring ones...
+description: "Habakkuk 3 (YLT): A prayer of Habakkuk the prophet concerning erring ones..."
 weight: 3
 ---
 

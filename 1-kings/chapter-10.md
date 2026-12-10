@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 10 YLT | Read the Bible Online"
+title: "1 Kings 10"
 linkTitle: "10"
-description: >
-  Read 1 Kings 10 Online | And the queen of Sheba is hearing of the fame of Solomon concerning the name of Jehovah, and cometh to try him with enigmas...
+description: "1 Kings 10 (YLT): And the queen of Sheba is hearing of the fame of Solomon concerning the name of Jehovah, and cometh to try him with enigmas..."
 weight: 10
 ---
 

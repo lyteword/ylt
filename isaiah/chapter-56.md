@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 56 YLT | Read the Bible Online"
+title: "Isaiah 56"
 linkTitle: "56"
-description: >
-  Read Isaiah 56 Online | Thus said Jehovah: 'Keep ye judgment, and do righteousness, For near [is] My salvation to come, And My righteousness to be revealed....
+description: "Isaiah 56 (YLT): Thus said Jehovah: 'Keep ye judgment, and do righteousness, For near [is] My salvation to come, And My righteousness to be revealed..."
 weight: 56
 ---
 

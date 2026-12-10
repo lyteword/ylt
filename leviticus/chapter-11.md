@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 11 YLT | Read the Bible Online"
+title: "Leviticus 11"
 linkTitle: "11"
-description: >
-  Read Leviticus 11 Online | And Jehovah speaketh unto Moses and unto Aaron, saying unto them...
+description: "Leviticus 11 (YLT): And Jehovah speaketh unto Moses and unto Aaron, saying unto them..."
 weight: 11
 ---
 

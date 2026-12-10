@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 30 YLT | Read the Bible Online"
+title: "Jeremiah 30"
 linkTitle: "30"
-description: >
-  Read Jeremiah 30 Online | The word that hath been unto Jeremiah from Jehovah, saying...
+description: "Jeremiah 30 (YLT): The word that hath been unto Jeremiah from Jehovah, saying..."
 weight: 30
 ---
 

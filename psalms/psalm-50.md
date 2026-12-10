@@ -1,8 +1,7 @@
 ---
-title: "Psalm 50 YLT | Read the Bible Online"
+title: "Psalm 50"
 linkTitle: "50"
-description: >
-  Read Psalm 50 Online | A Psalm of Asaph. The God of gods — Jehovah — hath spoken, And He calleth to the earth From the rising of the sun unto its going in...
+description: "Psalm 50 (YLT): A Psalm of Asaph. The God of gods — Jehovah — hath spoken, And He calleth to the earth From the rising of the sun unto its going in..."
 weight: 50
 ---
 

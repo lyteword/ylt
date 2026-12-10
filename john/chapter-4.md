@@ -1,8 +1,7 @@
 ---
-title: "John 4 YLT | Read the Bible Online"
+title: "John 4"
 linkTitle: "4"
-description: >
-  Read John 4 Online | When therefore the Lord knew that the Pharisees heard that Jesus more disciples doth make and baptize than John...
+description: "John 4 (YLT): When therefore the Lord knew that the Pharisees heard that Jesus more disciples doth make and baptize than John..."
 weight: 4
 ---
 

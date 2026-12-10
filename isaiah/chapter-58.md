@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 58 YLT | Read the Bible Online"
+title: "Isaiah 58"
 linkTitle: "58"
-description: >
-  Read Isaiah 58 Online | Call with the throat, restrain not, As a trumpet lift up thy voice, And declare to My people their transgression, And to the house of Jacob their sins...
+description: "Isaiah 58 (YLT): Call with the throat, restrain not, As a trumpet lift up thy voice, And declare to My people their transgression, And to the house of Jacob their sins..."
 weight: 58
 ---
 

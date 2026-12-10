@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 21 YLT | Read the Bible Online"
+title: "Jeremiah 21"
 linkTitle: "21"
-description: >
-  Read Jeremiah 21 Online | The word that hath been unto Jeremiah from Jehovah, in the king Zedekiah's sending unto him Pashhur son of Malchiah, and Zephaniah son of Maaseiah the priest, saying...
+description: "Jeremiah 21 (YLT): The word that hath been unto Jeremiah from Jehovah, in the king Zedekiah's sending unto him Pashhur son of Malchiah, and Zephaniah son of Maaseiah the priest, saying..."
 weight: 21
 ---
 

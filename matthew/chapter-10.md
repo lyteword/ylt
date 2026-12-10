@@ -1,8 +1,7 @@
 ---
-title: "Matthew 10 YLT | Read the Bible Online"
+title: "Matthew 10"
 linkTitle: "10"
-description: >
-  Read Matthew 10 Online | And having called to him his twelve disciples, he gave to them power over unclean spirits, so as to be casting them out, and to be healing every sickness, and every malady...
+description: "Matthew 10 (YLT): And having called to him his twelve disciples, he gave to them power over unclean spirits, so as to be casting them out, and to be healing every sickness, and every malady..."
 weight: 10
 ---
 

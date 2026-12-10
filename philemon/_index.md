@@ -1,14 +1,8 @@
 ---
-title: "Philemon YLT | Read the Bible Online"
+title: "Philemon"
 linkTitle: "Philemon"
+description: "Read Philemon in Young's Literal Translation (YLT)."
+group: "New Testament"
 weight: 57
-description: >
-  Read Philemon from the Young's Literal Translation (YLT) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Philemon
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}

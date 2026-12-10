@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 6 YLT | Read the Bible Online"
+title: "Song of Solomon 6"
 linkTitle: "6"
-description: >
-  Read Song Of Solomon 6 Online | Whither hath thy beloved gone, O fair among women? Whither hath thy beloved turned, And we seek him with thee...
+description: "Song of Solomon 6 (YLT): Whither hath thy beloved gone, O fair among women? Whither hath thy beloved turned, And we seek him with thee..."
 weight: 6
 ---
 

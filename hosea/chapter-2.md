@@ -1,8 +1,7 @@
 ---
-title: "Hosea 2 YLT | Read the Bible Online"
+title: "Hosea 2"
 linkTitle: "2"
-description: >
-  Read Hosea 2 Online | 'Say ye to your brethren — Ammi, And to your sisters — Ruhamah...
+description: "Hosea 2 (YLT): 'Say ye to your brethren — Ammi, And to your sisters — Ruhamah..."
 weight: 2
 ---
 

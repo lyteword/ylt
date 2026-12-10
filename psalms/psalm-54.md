@@ -1,8 +1,7 @@
 ---
-title: "Psalm 54 YLT | Read the Bible Online"
+title: "Psalm 54"
 linkTitle: "54"
-description: >
-  Read Psalm 54 Online | To the Overseer with stringed instruments. — An instruction, by David, in the coming in of the Ziphim, and they say to Saul, 'Is not David hiding himself with us?' O God, by Thy name save me, and by Thy might judge me...
+description: "Psalm 54 (YLT): To the Overseer with stringed instruments. — An instruction, by David, in the coming in of the Ziphim, and they say to Saul, 'Is not David hiding himself with us?' O God, by Thy name save me, and by Thy might judge me..."
 weight: 54
 ---
 

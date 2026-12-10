@@ -1,8 +1,7 @@
 ---
-title: "Psalm 86 YLT | Read the Bible Online"
+title: "Psalm 86"
 linkTitle: "86"
-description: >
-  Read Psalm 86 Online | A Prayer of David. Incline, O Jehovah, Thine ear, Answer me, for I [am] poor and needy...
+description: "Psalm 86 (YLT): A Prayer of David. Incline, O Jehovah, Thine ear, Answer me, for I [am] poor and needy..."
 weight: 86
 ---
 

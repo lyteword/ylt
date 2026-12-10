@@ -1,8 +1,7 @@
 ---
-title: "Exodus 28 YLT | Read the Bible Online"
+title: "Exodus 28"
 linkTitle: "28"
-description: >
-  Read Exodus 28 Online | 'And thou, bring thou near unto thee Aaron thy brother, and his sons with him, from the midst of the sons of Israel, for his being priest to Me, [even] Aaron, Nadab, and Abihu, Eleazar and Ithamar, sons of Aaron...
+description: "Exodus 28 (YLT): 'And thou, bring thou near unto thee Aaron thy brother, and his sons with him, from the midst of the sons of Israel, for his being priest to Me, [even] Aaron, Nadab, and Abihu, Eleazar and Ithamar, sons of Aaron..."
 weight: 28
 ---
 

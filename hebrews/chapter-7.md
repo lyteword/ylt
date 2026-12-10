@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 7 YLT | Read the Bible Online"
+title: "Hebrews 7"
 linkTitle: "7"
-description: >
-  Read Hebrews 7 Online | For this Melchisedek, king of Salem, priest of God Most High, who did meet Abraham turning back from the smiting of the kings, and did bless him...
+description: "Hebrews 7 (YLT): For this Melchisedek, king of Salem, priest of God Most High, who did meet Abraham turning back from the smiting of the kings, and did bless him..."
 weight: 7
 ---
 

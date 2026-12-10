@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 45 YLT | Read the Bible Online"
+title: "Isaiah 45"
 linkTitle: "45"
-description: >
-  Read Isaiah 45 Online | Thus said Jehovah, To His anointed, to Cyrus, Whose right hand I have laid hold on, To subdue nations before him, Yea, loins of kings I loose, To open before him two-leaved doors, Yea, gates are not shut...
+description: "Isaiah 45 (YLT): Thus said Jehovah, To His anointed, to Cyrus, Whose right hand I have laid hold on, To subdue nations before him, Yea, loins of kings I loose, To open before him two-leaved doors, Yea, gates are not shut..."
 weight: 45
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 11 YLT | Read the Bible Online"
+title: "Isaiah 11"
 linkTitle: "11"
-description: >
-  Read Isaiah 11 Online | And a rod hath come out from the stock of Jesse, And a branch from his roots is fruitful...
+description: "Isaiah 11 (YLT): And a rod hath come out from the stock of Jesse, And a branch from his roots is fruitful..."
 weight: 11
 ---
 

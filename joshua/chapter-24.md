@@ -1,8 +1,7 @@
 ---
-title: "Joshua 24 YLT | Read the Bible Online"
+title: "Joshua 24"
 linkTitle: "24"
-description: >
-  Read Joshua 24 Online | And Joshua gathereth all the tribes of Israel to Shechem, and calleth for the elders of Israel, and for its heads, and for its judges, and for its authorities, and they station themselves before God...
+description: "Joshua 24 (YLT): And Joshua gathereth all the tribes of Israel to Shechem, and calleth for the elders of Israel, and for its heads, and for its judges, and for its authorities, and they station themselves before God..."
 weight: 24
 ---
 

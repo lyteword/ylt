@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 19 YLT | Read the Bible Online"
+title: "1 Chronicles 19"
 linkTitle: "19"
-description: >
-  Read 1 Chronicles 19 Online | And it cometh to pass after this, that Nahash king of the sons of Ammon dieth, and his son reigneth in his stead...
+description: "1 Chronicles 19 (YLT): And it cometh to pass after this, that Nahash king of the sons of Ammon dieth, and his son reigneth in his stead..."
 weight: 19
 ---
 

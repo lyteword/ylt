@@ -1,8 +1,7 @@
 ---
-title: "Matthew 26 YLT | Read the Bible Online"
+title: "Matthew 26"
 linkTitle: "26"
-description: >
-  Read Matthew 26 Online | And it came to pass, when Jesus finished all these words, he said to his disciples...
+description: "Matthew 26 (YLT): And it came to pass, when Jesus finished all these words, he said to his disciples..."
 weight: 26
 ---
 

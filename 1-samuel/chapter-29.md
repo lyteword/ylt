@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 29 YLT | Read the Bible Online"
+title: "1 Samuel 29"
 linkTitle: "29"
-description: >
-  Read 1 Samuel 29 Online | And the Philistines gather all their camps to Aphek, and the Israelites are encamping at a fountain which [is] in Jezreel...
+description: "1 Samuel 29 (YLT): And the Philistines gather all their camps to Aphek, and the Israelites are encamping at a fountain which [is] in Jezreel..."
 weight: 29
 ---
 

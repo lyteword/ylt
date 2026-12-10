@@ -1,8 +1,7 @@
 ---
-title: "Revelation 4 YLT | Read the Bible Online"
+title: "Revelation 4"
 linkTitle: "4"
-description: >
-  Read Revelation 4 Online | After these things I saw, and lo, a door opened in the heaven, and the first voice that I heard [is] as of a trumpet speaking with me, saying, 'Come up hither, and I will shew thee what it behoveth to come to pass after these things;...
+description: "Revelation 4 (YLT): After these things I saw, and lo, a door opened in the heaven, and the first voice that I heard [is] as of a trumpet speaking with me, saying, 'Come up hither, and I will shew thee what it behoveth to come to pass after these things;..."
 weight: 4
 ---
 

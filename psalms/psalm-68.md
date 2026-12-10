@@ -1,8 +1,7 @@
 ---
-title: "Psalm 68 YLT | Read the Bible Online"
+title: "Psalm 68"
 linkTitle: "68"
-description: >
-  Read Psalm 68 Online | To the Overseer. — A Psalm, a song of David. Rise doth God — scattered are His enemies! And those hating Him flee from His face...
+description: "Psalm 68 (YLT): To the Overseer. — A Psalm, a song of David. Rise doth God — scattered are His enemies! And those hating Him flee from His face..."
 weight: 68
 ---
 

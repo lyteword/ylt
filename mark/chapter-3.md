@@ -1,8 +1,7 @@
 ---
-title: "Mark 3 YLT | Read the Bible Online"
+title: "Mark 3"
 linkTitle: "3"
-description: >
-  Read Mark 3 Online | And he entered again into the synagogue, and there was there a man having the hand withered...
+description: "Mark 3 (YLT): And he entered again into the synagogue, and there was there a man having the hand withered..."
 weight: 3
 ---
 

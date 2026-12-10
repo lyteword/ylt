@@ -1,8 +1,7 @@
 ---
-title: "Hosea 13 YLT | Read the Bible Online"
+title: "Hosea 13"
 linkTitle: "13"
-description: >
-  Read Hosea 13 Online | When Ephraim speaketh tremblingly, He hath been lifted up in Israel, When he becometh guilty in Baal he dieth...
+description: "Hosea 13 (YLT): When Ephraim speaketh tremblingly, He hath been lifted up in Israel, When he becometh guilty in Baal he dieth..."
 weight: 13
 ---
 

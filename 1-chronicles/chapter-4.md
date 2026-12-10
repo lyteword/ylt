@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 4 YLT | Read the Bible Online"
+title: "1 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 1 Chronicles 4 Online | Sons of Judah: Pharez, Hezron, and Carmi, and Hur, and Shobal...
+description: "1 Chronicles 4 (YLT): Sons of Judah: Pharez, Hezron, and Carmi, and Hur, and Shobal..."
 weight: 4
 ---
 

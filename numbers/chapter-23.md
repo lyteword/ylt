@@ -1,8 +1,7 @@
 ---
-title: "Numbers 23 YLT | Read the Bible Online"
+title: "Numbers 23"
 linkTitle: "23"
-description: >
-  Read Numbers 23 Online | And Balaam saith unto Balak, 'Build for me in this [place] seven altars, and make ready for me in this [place] seven bullocks and seven rams....
+description: "Numbers 23 (YLT): And Balaam saith unto Balak, 'Build for me in this [place] seven altars, and make ready for me in this [place] seven bullocks and seven rams..."
 weight: 23
 ---
 

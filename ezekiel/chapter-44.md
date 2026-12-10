@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 44 YLT | Read the Bible Online"
+title: "Ezekiel 44"
 linkTitle: "44"
-description: >
-  Read Ezekiel 44 Online | And he causeth me to turn back the way of the gate of the outer sanctuary that is looking eastward, and it is shut...
+description: "Ezekiel 44 (YLT): And he causeth me to turn back the way of the gate of the outer sanctuary that is looking eastward, and it is shut..."
 weight: 44
 ---
 

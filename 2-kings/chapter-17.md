@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 17 YLT | Read the Bible Online"
+title: "2 Kings 17"
 linkTitle: "17"
-description: >
-  Read 2 Kings 17 Online | In the twelfth year of Ahaz king of Judah reigned hath Hoshea son of Elah in Samaria, over Israel — nine years...
+description: "2 Kings 17 (YLT): In the twelfth year of Ahaz king of Judah reigned hath Hoshea son of Elah in Samaria, over Israel — nine years..."
 weight: 17
 ---
 

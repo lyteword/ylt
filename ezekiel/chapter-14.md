@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 14 YLT | Read the Bible Online"
+title: "Ezekiel 14"
 linkTitle: "14"
-description: >
-  Read Ezekiel 14 Online | And come in unto me do certain of the elders of Israel, and sit before me...
+description: "Ezekiel 14 (YLT): And come in unto me do certain of the elders of Israel, and sit before me..."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 19 YLT | Read the Bible Online"
+title: "Leviticus 19"
 linkTitle: "19"
-description: >
-  Read Leviticus 19 Online | And Jehovah speaketh unto Moses, saying...
+description: "Leviticus 19 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 19
 ---
 

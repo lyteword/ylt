@@ -1,8 +1,7 @@
 ---
-title: "Micah 3 YLT | Read the Bible Online"
+title: "Micah 3"
 linkTitle: "3"
-description: >
-  Read Micah 3 Online | And I say, 'Hear, I pray you, heads of Jacob, And ye judges of the house of Israel, Is it not for you to know the judgment...
+description: "Micah 3 (YLT): And I say, 'Hear, I pray you, heads of Jacob, And ye judges of the house of Israel, Is it not for you to know the judgment..."
 weight: 3
 ---
 

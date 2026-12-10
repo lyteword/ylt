@@ -1,8 +1,7 @@
 ---
-title: "Revelation 11 YLT | Read the Bible Online"
+title: "Revelation 11"
 linkTitle: "11"
-description: >
-  Read Revelation 11 Online | And there was given to me a reed like to a rod, and the messenger stood, saying, 'Rise, and measure the sanctuary of God, and the altar, and those worshipping in it...
+description: "Revelation 11 (YLT): And there was given to me a reed like to a rod, and the messenger stood, saying, 'Rise, and measure the sanctuary of God, and the altar, and those worshipping in it..."
 weight: 11
 ---
 

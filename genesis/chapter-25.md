@@ -1,8 +1,7 @@
 ---
-title: "Genesis 25 YLT | Read the Bible Online"
+title: "Genesis 25"
 linkTitle: "25"
-description: >
-  Read Genesis 25 Online | And Abraham addeth and taketh a wife, and her name [is] Keturah...
+description: "Genesis 25 (YLT): And Abraham addeth and taketh a wife, and her name [is] Keturah..."
 weight: 25
 ---
 

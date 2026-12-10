@@ -1,8 +1,7 @@
 ---
-title: "Genesis 42 YLT | Read the Bible Online"
+title: "Genesis 42"
 linkTitle: "42"
-description: >
-  Read Genesis 42 Online | And Jacob seeth that there is corn in Egypt, and Jacob saith to his sons, 'Why do you look at each other?...
+description: "Genesis 42 (YLT): And Jacob seeth that there is corn in Egypt, and Jacob saith to his sons, 'Why do you look at each other?..."
 weight: 42
 ---
 

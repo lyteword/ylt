@@ -1,8 +1,7 @@
 ---
-title: "Daniel 6 YLT | Read the Bible Online"
+title: "Daniel 6"
 linkTitle: "6"
-description: >
-  Read Daniel 6 Online | It hath been good before Darius, and he hath established over the kingdom satraps — a hundred and twenty — that they may be throughout the whole kingdom...
+description: "Daniel 6 (YLT): It hath been good before Darius, and he hath established over the kingdom satraps — a hundred and twenty — that they may be throughout the whole kingdom..."
 weight: 6
 ---
 

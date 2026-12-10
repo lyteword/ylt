@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 5 YLT | Read the Bible Online"
+title: "2 Corinthians 5"
 linkTitle: "5"
-description: >
-  Read 2 Corinthians 5 Online | For we have known that if our earthly house of the tabernacle may be thrown down, a building from God we have, an house not made with hands — age-during — in the heavens...
+description: "2 Corinthians 5 (YLT): For we have known that if our earthly house of the tabernacle may be thrown down, a building from God we have, an house not made with hands — age-during — in the heavens..."
 weight: 5
 ---
 

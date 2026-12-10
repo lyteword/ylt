@@ -1,8 +1,7 @@
 ---
-title: "Nahum 2 YLT | Read the Bible Online"
+title: "Nahum 2"
 linkTitle: "2"
-description: >
-  Read Nahum 2 Online | Come up hath a scatterer to thy face, Keep the bulwark, watch the way, Strengthen the loins, strengthen power mightily...
+description: "Nahum 2 (YLT): Come up hath a scatterer to thy face, Keep the bulwark, watch the way, Strengthen the loins, strengthen power mightily..."
 weight: 2
 ---
 

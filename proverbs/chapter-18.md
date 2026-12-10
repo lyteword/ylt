@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 18 YLT | Read the Bible Online"
+title: "Proverbs 18"
 linkTitle: "18"
-description: >
-  Read Proverbs 18 Online | For [an object of] desire he who is separated doth seek, With all wisdom he intermeddleth...
+description: "Proverbs 18 (YLT): For [an object of] desire he who is separated doth seek, With all wisdom he intermeddleth..."
 weight: 18
 ---
 

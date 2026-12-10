@@ -1,8 +1,7 @@
 ---
-title: "Joshua 20 YLT | Read the Bible Online"
+title: "Joshua 20"
 linkTitle: "20"
-description: >
-  Read Joshua 20 Online | And Jehovah speaketh unto Joshua, saying...
+description: "Joshua 20 (YLT): And Jehovah speaketh unto Joshua, saying..."
 weight: 20
 ---
 

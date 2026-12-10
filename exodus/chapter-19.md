@@ -1,8 +1,7 @@
 ---
-title: "Exodus 19 YLT | Read the Bible Online"
+title: "Exodus 19"
 linkTitle: "19"
-description: >
-  Read Exodus 19 Online | In the third month of the going out of the sons of Israel from the land of Egypt, in this day they have come into the wilderness of Sinai...
+description: "Exodus 19 (YLT): In the third month of the going out of the sons of Israel from the land of Egypt, in this day they have come into the wilderness of Sinai..."
 weight: 19
 ---
 

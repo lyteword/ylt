@@ -1,8 +1,7 @@
 ---
-title: "Numbers 9 YLT | Read the Bible Online"
+title: "Numbers 9"
 linkTitle: "9"
-description: >
-  Read Numbers 9 Online | And Jehovah speaketh unto Moses, in the wilderness of Sinai, in the second year of their going out of the land of Egypt, in the first month, saying...
+description: "Numbers 9 (YLT): And Jehovah speaketh unto Moses, in the wilderness of Sinai, in the second year of their going out of the land of Egypt, in the first month, saying..."
 weight: 9
 ---
 

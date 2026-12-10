@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 22 YLT | Read the Bible Online"
+title: "1 Kings 22"
 linkTitle: "22"
-description: >
-  Read 1 Kings 22 Online | And they sit still three years, there is no war between Aram and Israel...
+description: "1 Kings 22 (YLT): And they sit still three years, there is no war between Aram and Israel..."
 weight: 22
 ---
 

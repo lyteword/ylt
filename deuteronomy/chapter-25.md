@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 25 YLT | Read the Bible Online"
+title: "Deuteronomy 25"
 linkTitle: "25"
-description: >
-  Read Deuteronomy 25 Online | 'When there is a strife between men, and they have come nigh unto the judgment, and they have judged, and declared righteous the righteous, and declared wrong the wrong-doer...
+description: "Deuteronomy 25 (YLT): 'When there is a strife between men, and they have come nigh unto the judgment, and they have judged, and declared righteous the righteous, and declared wrong the wrong-doer..."
 weight: 25
 ---
 

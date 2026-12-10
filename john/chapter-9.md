@@ -1,8 +1,7 @@
 ---
-title: "John 9 YLT | Read the Bible Online"
+title: "John 9"
 linkTitle: "9"
-description: >
-  Read John 9 Online | And passing by, he saw a man blind from birth...
+description: "John 9 (YLT): And passing by, he saw a man blind from birth..."
 weight: 9
 ---
 

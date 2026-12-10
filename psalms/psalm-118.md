@@ -1,8 +1,7 @@
 ---
-title: "Psalm 118 YLT | Read the Bible Online"
+title: "Psalm 118"
 linkTitle: "118"
-description: >
-  Read Psalm 118 Online | Give ye thanks to Jehovah, For good, for to the age [is] His kindness...
+description: "Psalm 118 (YLT): Give ye thanks to Jehovah, For good, for to the age [is] His kindness..."
 weight: 118
 ---
 

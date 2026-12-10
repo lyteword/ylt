@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 15 YLT | Read the Bible Online"
+title: "2 Samuel 15"
 linkTitle: "15"
-description: >
-  Read 2 Samuel 15 Online | And it cometh to pass afterwards, that Absalom prepareth for himself a chariot, and horses, and fifty men are running before him...
+description: "2 Samuel 15 (YLT): And it cometh to pass afterwards, that Absalom prepareth for himself a chariot, and horses, and fifty men are running before him..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 1 YLT | Read the Bible Online"
+title: "Ephesians 1"
 linkTitle: "1"
-description: >
-  Read Ephesians 1 Online | Paul, an apostle of Jesus Christ through the will of God, to the saints who are in Ephesus, and to the faithful in Christ Jesus...
+description: "Ephesians 1 (YLT): Paul, an apostle of Jesus Christ through the will of God, to the saints who are in Ephesus, and to the faithful in Christ Jesus..."
 weight: 1
 ---
 

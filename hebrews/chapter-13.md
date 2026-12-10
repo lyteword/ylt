@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 13 YLT | Read the Bible Online"
+title: "Hebrews 13"
 linkTitle: "13"
-description: >
-  Read Hebrews 13 Online | Let brotherly love remain...
+description: "Hebrews 13 (YLT): Let brotherly love remain..."
 weight: 13
 ---
 

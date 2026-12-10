@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 52 YLT | Read the Bible Online"
+title: "Isaiah 52"
 linkTitle: "52"
-description: >
-  Read Isaiah 52 Online | Awake, awake, put on thy strength, O Zion, Put on the garments of thy beauty, Jerusalem — the Holy City; For enter no more into thee again, Do the uncircumcised and unclean...
+description: "Isaiah 52 (YLT): Awake, awake, put on thy strength, O Zion, Put on the garments of thy beauty, Jerusalem — the Holy City; For enter no more into thee again, Do the uncircumcised and unclean..."
 weight: 52
 ---
 

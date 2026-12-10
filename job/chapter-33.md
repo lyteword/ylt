@@ -1,8 +1,7 @@
 ---
-title: "Job 33 YLT | Read the Bible Online"
+title: "Job 33"
 linkTitle: "33"
-description: >
-  Read Job 33 Online | And yet, I pray thee, O Job, Hear my speech and [to] all my words give ear...
+description: "Job 33 (YLT): And yet, I pray thee, O Job, Hear my speech and [to] all my words give ear..."
 weight: 33
 ---
 

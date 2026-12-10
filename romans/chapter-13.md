@@ -1,8 +1,7 @@
 ---
-title: "Romans 13 YLT | Read the Bible Online"
+title: "Romans 13"
 linkTitle: "13"
-description: >
-  Read Romans 13 Online | Let every soul to the higher authorities be subject, for there is no authority except from God, and the authorities existing are appointed by God...
+description: "Romans 13 (YLT): Let every soul to the higher authorities be subject, for there is no authority except from God, and the authorities existing are appointed by God..."
 weight: 13
 ---
 

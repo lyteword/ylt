@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 34 YLT | Read the Bible Online"
+title: "Jeremiah 34"
 linkTitle: "34"
-description: >
-  Read Jeremiah 34 Online | The word that hath been unto Jeremiah from Jehovah — and Nebuchadnezzar king of Babylon, and all his force, and all kingdoms of the land of the dominion of his hand, and all the peoples are fighting against Jerusalem, and against all its cities — saying...
+description: "Jeremiah 34 (YLT): The word that hath been unto Jeremiah from Jehovah — and Nebuchadnezzar king of Babylon, and all his force, and all kingdoms of the land of the dominion of his hand, and all the peoples are fighting against Jerusalem, and against all its cities — saying..."
 weight: 34
 ---
 

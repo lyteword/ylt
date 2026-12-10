@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 10 YLT | Read the Bible Online"
+title: "Zechariah 10"
 linkTitle: "10"
-description: >
-  Read Zechariah 10 Online | They asked of Jehovah rain in a time of latter rain, Jehovah is making lightnings, And rain [in] showers He doth give to them. To each — the herb in the field...
+description: "Zechariah 10 (YLT): They asked of Jehovah rain in a time of latter rain, Jehovah is making lightnings, And rain [in] showers He doth give to them. To each — the herb in the field..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Esther 10 YLT | Read the Bible Online"
+title: "Esther 10"
 linkTitle: "10"
-description: >
-  Read Esther 10 Online | And the king Ahasuerus setteth a tribute on the land and the isles of the sea...
+description: "Esther 10 (YLT): And the king Ahasuerus setteth a tribute on the land and the isles of the sea..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 30 YLT | Read the Bible Online"
+title: "Proverbs 30"
 linkTitle: "30"
-description: >
-  Read Proverbs 30 Online | Words of a Gatherer, son of an obedient one, the declaration, an affirmation of the man: — I have wearied myself [for] God, I have wearied myself [for] God, and am consumed...
+description: "Proverbs 30 (YLT): Words of a Gatherer, son of an obedient one, the declaration, an affirmation of the man: — I have wearied myself [for] God, I have wearied myself [for] God, and am consumed..."
 weight: 30
 ---
 

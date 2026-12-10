@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 46 YLT | Read the Bible Online"
+title: "Isaiah 46"
 linkTitle: "46"
-description: >
-  Read Isaiah 46 Online | Bowed down hath Bel, stooping is Nebo, Their idols have been for the beast and for cattle, Your burdens are loaded, a burden to the weary...
+description: "Isaiah 46 (YLT): Bowed down hath Bel, stooping is Nebo, Their idols have been for the beast and for cattle, Your burdens are loaded, a burden to the weary..."
 weight: 46
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 25 YLT | Read the Bible Online"
+title: "Isaiah 25"
 linkTitle: "25"
-description: >
-  Read Isaiah 25 Online | O Jehovah, my God [art] Thou, I exalt Thee, I confess Thy name, For Thou hast done a wonderful thing, Counsels of old, stedfastness, O stedfast One...
+description: "Isaiah 25 (YLT): O Jehovah, my God [art] Thou, I exalt Thee, I confess Thy name, For Thou hast done a wonderful thing, Counsels of old, stedfastness, O stedfast One..."
 weight: 25
 ---
 

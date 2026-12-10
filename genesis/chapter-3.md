@@ -1,8 +1,7 @@
 ---
-title: "Genesis 3 YLT | Read the Bible Online"
+title: "Genesis 3"
 linkTitle: "3"
-description: >
-  Read Genesis 3 Online | And the serpent hath been subtile above every beast of the field which Jehovah God hath made, and he saith unto the woman, 'Is it true that God hath said, Ye do not eat of every tree of the garden?...
+description: "Genesis 3 (YLT): And the serpent hath been subtile above every beast of the field which Jehovah God hath made, and he saith unto the woman, 'Is it true that God hath said, Ye do not eat of every tree of the garden?..."
 weight: 3
 ---
 

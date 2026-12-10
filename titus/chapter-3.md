@@ -1,8 +1,7 @@
 ---
-title: "Titus 3 YLT | Read the Bible Online"
+title: "Titus 3"
 linkTitle: "3"
-description: >
-  Read Titus 3 Online | Remind them to be subject to principalities and authorities, to obey rule, unto every good work to be ready...
+description: "Titus 3 (YLT): Remind them to be subject to principalities and authorities, to obey rule, unto every good work to be ready..."
 weight: 3
 ---
 

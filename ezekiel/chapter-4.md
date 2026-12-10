@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 YLT | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | 'And thou, son of man, take to thee a brick, and thou hast put it before thee, and hast graven on it a city — Jerusalem...
+description: "Ezekiel 4 (YLT): 'And thou, son of man, take to thee a brick, and thou hast put it before thee, and hast graven on it a city — Jerusalem..."
 weight: 4
 ---
 

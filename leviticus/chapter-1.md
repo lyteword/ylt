@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 1 YLT | Read the Bible Online"
+title: "Leviticus 1"
 linkTitle: "1"
-description: >
-  Read Leviticus 1 Online | And Jehovah calleth unto Moses, and speaketh unto him out of the tent of meeting, saying...
+description: "Leviticus 1 (YLT): And Jehovah calleth unto Moses, and speaketh unto him out of the tent of meeting, saying..."
 weight: 1
 ---
 

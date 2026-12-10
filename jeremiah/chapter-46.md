@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 46 YLT | Read the Bible Online"
+title: "Jeremiah 46"
 linkTitle: "46"
-description: >
-  Read Jeremiah 46 Online | That which hath been the word of Jehovah unto Jeremiah the prophet concerning the nations...
+description: "Jeremiah 46 (YLT): That which hath been the word of Jehovah unto Jeremiah the prophet concerning the nations..."
 weight: 46
 ---
 

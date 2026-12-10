@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 21 YLT | Read the Bible Online"
+title: "2 Kings 21"
 linkTitle: "21"
-description: >
-  Read 2 Kings 21 Online | A son of twelve years [is] Manasseh in his reigning, and fifty and five years he hath reigned in Jerusalem, and the name of his mother [is] Hephzi-Bah...
+description: "2 Kings 21 (YLT): A son of twelve years [is] Manasseh in his reigning, and fifty and five years he hath reigned in Jerusalem, and the name of his mother [is] Hephzi-Bah..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 5 YLT | Read the Bible Online"
+title: "Ephesians 5"
 linkTitle: "5"
-description: >
-  Read Ephesians 5 Online | Become, then, followers of God, as children beloved...
+description: "Ephesians 5 (YLT): Become, then, followers of God, as children beloved..."
 weight: 5
 ---
 

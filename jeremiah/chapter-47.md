@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 47 YLT | Read the Bible Online"
+title: "Jeremiah 47"
 linkTitle: "47"
-description: >
-  Read Jeremiah 47 Online | That which hath been the word of Jehovah unto Jeremiah concerning the Philistines, before Pharaoh smiteth Gaza...
+description: "Jeremiah 47 (YLT): That which hath been the word of Jehovah unto Jeremiah concerning the Philistines, before Pharaoh smiteth Gaza..."
 weight: 47
 ---
 

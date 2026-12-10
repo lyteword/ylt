@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 6 YLT | Read the Bible Online"
+title: "2 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 2 Samuel 6 Online | And David gathered again every chosen one in Israel, thirty thousand...
+description: "2 Samuel 6 (YLT): And David gathered again every chosen one in Israel, thirty thousand..."
 weight: 6
 ---
 

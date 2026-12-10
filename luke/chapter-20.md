@@ -1,8 +1,7 @@
 ---
-title: "Luke 20 YLT | Read the Bible Online"
+title: "Luke 20"
 linkTitle: "20"
-description: >
-  Read Luke 20 Online | And it came to pass, on one of those days, as he is teaching the people in the temple, and proclaiming good news, the chief priests and the scribes, with the elders, came upon [him]...
+description: "Luke 20 (YLT): And it came to pass, on one of those days, as he is teaching the people in the temple, and proclaiming good news, the chief priests and the scribes, with the elders, came upon [him]..."
 weight: 20
 ---
 

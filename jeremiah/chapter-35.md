@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 35 YLT | Read the Bible Online"
+title: "Jeremiah 35"
 linkTitle: "35"
-description: >
-  Read Jeremiah 35 Online | The word that hath been unto Jeremiah from Jehovah, in the days of Jehoiakim son of Josiah king of Judah, saying...
+description: "Jeremiah 35 (YLT): The word that hath been unto Jeremiah from Jehovah, in the days of Jehoiakim son of Josiah king of Judah, saying..."
 weight: 35
 ---
 

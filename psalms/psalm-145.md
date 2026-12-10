@@ -1,8 +1,7 @@
 ---
-title: "Psalm 145 YLT | Read the Bible Online"
+title: "Psalm 145"
 linkTitle: "145"
-description: >
-  Read Psalm 145 Online | Praise by David. I exalt Thee, my God, O king, And bless Thy name to the age and for ever...
+description: "Psalm 145 (YLT): Praise by David. I exalt Thee, my God, O king, And bless Thy name to the age and for ever..."
 weight: 145
 ---
 

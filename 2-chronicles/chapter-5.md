@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 5 YLT | Read the Bible Online"
+title: "2 Chronicles 5"
 linkTitle: "5"
-description: >
-  Read 2 Chronicles 5 Online | And all the work that Solomon made for the house of Jehovah is finished, and Solomon bringeth in the sanctified things of David his father, and the silver, and the gold, and all the vessels he hath put among the treasures of the house of God...
+description: "2 Chronicles 5 (YLT): And all the work that Solomon made for the house of Jehovah is finished, and Solomon bringeth in the sanctified things of David his father, and the silver, and the gold, and all the vessels he hath put among the treasures of the house of God..."
 weight: 5
 ---
 

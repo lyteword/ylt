@@ -1,8 +1,7 @@
 ---
-title: "Exodus 11 YLT | Read the Bible Online"
+title: "Exodus 11"
 linkTitle: "11"
-description: >
-  Read Exodus 11 Online | And Jehovah saith unto Moses, 'One plague more I do bring in on Pharaoh, and on Egypt, afterwards he doth send you away from this; when he is sending you away, he surely casteth you out altogether from this [place]...
+description: "Exodus 11 (YLT): And Jehovah saith unto Moses, 'One plague more I do bring in on Pharaoh, and on Egypt, afterwards he doth send you away from this; when he is sending you away, he surely casteth you out altogether from this [place]..."
 weight: 11
 ---
 

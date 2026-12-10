@@ -1,8 +1,7 @@
 ---
-title: "Psalm 89 YLT | Read the Bible Online"
+title: "Psalm 89"
 linkTitle: "89"
-description: >
-  Read Psalm 89 Online | An instruction, by Ethan the Ezrahite. Of the kind acts of Jehovah, to the age I sing, To all generations I make known Thy faithfulness with my mouth...
+description: "Psalm 89 (YLT): An instruction, by Ethan the Ezrahite. Of the kind acts of Jehovah, to the age I sing, To all generations I make known Thy faithfulness with my mouth..."
 weight: 89
 ---
 

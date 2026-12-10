@@ -1,8 +1,7 @@
 ---
-title: "Psalm 149 YLT | Read the Bible Online"
+title: "Psalm 149"
 linkTitle: "149"
-description: >
-  Read Psalm 149 Online | Praise ye Jah! Sing ye to Jehovah a new song, His praise in an assembly of saints...
+description: "Psalm 149 (YLT): Praise ye Jah! Sing ye to Jehovah a new song, His praise in an assembly of saints..."
 weight: 149
 ---
 

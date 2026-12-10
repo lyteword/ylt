@@ -1,8 +1,7 @@
 ---
-title: "Psalm 38 YLT | Read the Bible Online"
+title: "Psalm 38"
 linkTitle: "38"
-description: >
-  Read Psalm 38 Online | A Psalm of David, 'To cause to remember.' Jehovah, in Thy wrath reprove me not, Nor in Thy fury chastise me...
+description: "Psalm 38 (YLT): A Psalm of David, 'To cause to remember.' Jehovah, in Thy wrath reprove me not, Nor in Thy fury chastise me..."
 weight: 38
 ---
 

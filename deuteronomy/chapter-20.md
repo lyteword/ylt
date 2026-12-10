@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 20 YLT | Read the Bible Online"
+title: "Deuteronomy 20"
 linkTitle: "20"
-description: >
-  Read Deuteronomy 20 Online | 'When thou goest out to battle against thine enemy, and hast seen horse and chariot — a people more numerous than thou — thou art not afraid of them, for Jehovah thy God [is] with thee, who is bringing thee up out of the land of Egypt...
+description: "Deuteronomy 20 (YLT): 'When thou goest out to battle against thine enemy, and hast seen horse and chariot — a people more numerous than thou — thou art not afraid of them, for Jehovah thy God [is] with thee, who is bringing thee up out of the land of Egypt..."
 weight: 20
 ---
 

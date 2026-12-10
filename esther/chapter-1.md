@@ -1,8 +1,7 @@
 ---
-title: "Esther 1 YLT | Read the Bible Online"
+title: "Esther 1"
 linkTitle: "1"
-description: >
-  Read Esther 1 Online | And it cometh to pass, in the days of Ahasuerus — he [is] Ahasuerus who is reigning from Hodu even unto Cush, seven and twenty and a hundred provinces ...
+description: "Esther 1 (YLT): And it cometh to pass, in the days of Ahasuerus — he [is] Ahasuerus who is reigning from Hodu even unto Cush, seven and twenty and a hundred provinces ..."
 weight: 1
 ---
 

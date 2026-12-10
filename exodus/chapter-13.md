@@ -1,8 +1,7 @@
 ---
-title: "Exodus 13 YLT | Read the Bible Online"
+title: "Exodus 13"
 linkTitle: "13"
-description: >
-  Read Exodus 13 Online | And Jehovah speaketh unto Moses, saying...
+description: "Exodus 13 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 13
 ---
 

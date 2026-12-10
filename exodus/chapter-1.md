@@ -1,8 +1,7 @@
 ---
-title: "Exodus 1 YLT | Read the Bible Online"
+title: "Exodus 1"
 linkTitle: "1"
-description: >
-  Read Exodus 1 Online | And these [are] the names of the sons of Israel who are coming into Egypt with Jacob; a man and his household have they come...
+description: "Exodus 1 (YLT): And these [are] the names of the sons of Israel who are coming into Egypt with Jacob; a man and his household have they come..."
 weight: 1
 ---
 

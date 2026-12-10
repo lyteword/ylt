@@ -1,8 +1,7 @@
 ---
-title: "Psalm 95 YLT | Read the Bible Online"
+title: "Psalm 95"
 linkTitle: "95"
-description: >
-  Read Psalm 95 Online | Come, we sing to Jehovah, We shout to the rock of our salvation...
+description: "Psalm 95 (YLT): Come, we sing to Jehovah, We shout to the rock of our salvation..."
 weight: 95
 ---
 

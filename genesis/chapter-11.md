@@ -1,8 +1,7 @@
 ---
-title: "Genesis 11 YLT | Read the Bible Online"
+title: "Genesis 11"
 linkTitle: "11"
-description: >
-  Read Genesis 11 Online | And the whole earth is of one pronunciation, and of the same words...
+description: "Genesis 11 (YLT): And the whole earth is of one pronunciation, and of the same words..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 19 YLT | Read the Bible Online"
+title: "2 Kings 19"
 linkTitle: "19"
-description: >
-  Read 2 Kings 19 Online | And it cometh to pass, at king Hezekiah's hearing, that he rendeth his garments, and covereth himself with sackcloth, and entereth the house of Jehovah...
+description: "2 Kings 19 (YLT): And it cometh to pass, at king Hezekiah's hearing, that he rendeth his garments, and covereth himself with sackcloth, and entereth the house of Jehovah..."
 weight: 19
 ---
 

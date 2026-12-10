@@ -1,8 +1,7 @@
 ---
-title: "Exodus 38 YLT | Read the Bible Online"
+title: "Exodus 38"
 linkTitle: "38"
-description: >
-  Read Exodus 38 Online | And he maketh the altar of burnt-offering of shittim wood, five cubits its length, and five cubits its breadth (square), and three cubits its height...
+description: "Exodus 38 (YLT): And he maketh the altar of burnt-offering of shittim wood, five cubits its length, and five cubits its breadth (square), and three cubits its height..."
 weight: 38
 ---
 

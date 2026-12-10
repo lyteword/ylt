@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 3 YLT | Read the Bible Online"
+title: "2 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 2 Timothy 3 Online | And this know thou, that in the last days there shall come perilous times...
+description: "2 Timothy 3 (YLT): And this know thou, that in the last days there shall come perilous times..."
 weight: 3
 ---
 

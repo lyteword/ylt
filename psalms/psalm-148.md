@@ -1,8 +1,7 @@
 ---
-title: "Psalm 148 YLT | Read the Bible Online"
+title: "Psalm 148"
 linkTitle: "148"
-description: >
-  Read Psalm 148 Online | Praise ye Jah! Praise ye Jehovah from the heavens, Praise ye Him in high places...
+description: "Psalm 148 (YLT): Praise ye Jah! Praise ye Jehovah from the heavens, Praise ye Him in high places..."
 weight: 148
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 1 YLT | Read the Bible Online"
+title: "Genesis 1"
 linkTitle: "1"
-description: >
-  Read Genesis 1 Online | In the beginning of God's preparing the heavens and the earth ...
+description: "Genesis 1 (YLT): In the beginning of God's preparing the heavens and the earth ..."
 weight: 1
 ---
 

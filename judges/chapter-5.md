@@ -1,8 +1,7 @@
 ---
-title: "Judges 5 YLT | Read the Bible Online"
+title: "Judges 5"
 linkTitle: "5"
-description: >
-  Read Judges 5 Online | And Deborah singeth — also Barak son of Abinoam — on that day, saying: ...
+description: "Judges 5 (YLT): And Deborah singeth — also Barak son of Abinoam — on that day, saying: ..."
 weight: 5
 ---
 

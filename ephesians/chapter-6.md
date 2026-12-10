@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 6 YLT | Read the Bible Online"
+title: "Ephesians 6"
 linkTitle: "6"
-description: >
-  Read Ephesians 6 Online | The children! obey your parents in the Lord, for this is righteous...
+description: "Ephesians 6 (YLT): The children! obey your parents in the Lord, for this is righteous..."
 weight: 6
 ---
 

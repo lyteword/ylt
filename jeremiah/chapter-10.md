@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 YLT | Read the Bible Online"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Read Jeremiah 10 Online | Hear ye the word, O house of Israel, That Jehovah hath spoken for you...
+description: "Jeremiah 10 (YLT): Hear ye the word, O house of Israel, That Jehovah hath spoken for you..."
 weight: 10
 ---
 

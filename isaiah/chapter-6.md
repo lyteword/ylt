@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 6 YLT | Read the Bible Online"
+title: "Isaiah 6"
 linkTitle: "6"
-description: >
-  Read Isaiah 6 Online | In the year of the death of king Uzziah — I see the Lord, sitting on a throne, high and lifted up, and His train is filling the temple...
+description: "Isaiah 6 (YLT): In the year of the death of king Uzziah — I see the Lord, sitting on a throne, high and lifted up, and His train is filling the temple..."
 weight: 6
 ---
 

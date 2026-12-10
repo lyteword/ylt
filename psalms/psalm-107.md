@@ -1,8 +1,7 @@
 ---
-title: "Psalm 107 YLT | Read the Bible Online"
+title: "Psalm 107"
 linkTitle: "107"
-description: >
-  Read Psalm 107 Online | 'Give ye thanks to Jehovah, For good, for to the age [is] His kindness:...
+description: "Psalm 107 (YLT): 'Give ye thanks to Jehovah, For good, for to the age [is] His kindness:..."
 weight: 107
 ---
 

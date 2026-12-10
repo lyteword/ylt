@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 5 YLT | Read the Bible Online"
+title: "Ezekiel 5"
 linkTitle: "5"
-description: >
-  Read Ezekiel 5 Online | 'And thou, son of man, take to thee a sharp weapon, the barber's razor thou dost take to thee, and thou hast caused [it] to pass over thy head, and over thy beard, and thou hast taken to thee weighing scales, and apportioned them...
+description: "Ezekiel 5 (YLT): 'And thou, son of man, take to thee a sharp weapon, the barber's razor thou dost take to thee, and thou hast caused [it] to pass over thy head, and over thy beard, and thou hast taken to thee weighing scales, and apportioned them..."
 weight: 5
 ---
 

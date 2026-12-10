@@ -1,8 +1,7 @@
 ---
-title: "Daniel 9 YLT | Read the Bible Online"
+title: "Daniel 9"
 linkTitle: "9"
-description: >
-  Read Daniel 9 Online | In the first year of Darius, son of Ahasuerus, of the seed of the Medes, who hath been made king over the kingdom of the Chaldeans...
+description: "Daniel 9 (YLT): In the first year of Darius, son of Ahasuerus, of the seed of the Medes, who hath been made king over the kingdom of the Chaldeans..."
 weight: 9
 ---
 

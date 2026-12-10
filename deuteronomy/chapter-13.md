@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 13 YLT | Read the Bible Online"
+title: "Deuteronomy 13"
 linkTitle: "13"
-description: >
-  Read Deuteronomy 13 Online | 'When there ariseth in your midst a prophet, or a dreamer of a dream, and he hath given unto thee a sign or wonder...
+description: "Deuteronomy 13 (YLT): 'When there ariseth in your midst a prophet, or a dreamer of a dream, and he hath given unto thee a sign or wonder..."
 weight: 13
 ---
 

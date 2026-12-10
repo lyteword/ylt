@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 8 YLT | Read the Bible Online"
+title: "Leviticus 8"
 linkTitle: "8"
-description: >
-  Read Leviticus 8 Online | And Jehovah speaketh unto Moses, saying...
+description: "Leviticus 8 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 8
 ---
 

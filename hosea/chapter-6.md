@@ -1,8 +1,7 @@
 ---
-title: "Hosea 6 YLT | Read the Bible Online"
+title: "Hosea 6"
 linkTitle: "6"
-description: >
-  Read Hosea 6 Online | 'Come, and we turn back unto Jehovah, For He hath torn, and He doth heal us, He doth smite, and He bindeth us up...
+description: "Hosea 6 (YLT): 'Come, and we turn back unto Jehovah, For He hath torn, and He doth heal us, He doth smite, and He bindeth us up..."
 weight: 6
 ---
 

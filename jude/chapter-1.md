@@ -1,8 +1,7 @@
 ---
-title: "Jude 1 YLT | Read the Bible Online"
+title: "Jude 1"
 linkTitle: "1"
-description: >
-  Read Jude 1 Online | Judas, of Jesus Christ a servant, and brother of James, to those sanctified in God the Father, and in Jesus Christ kept — called...
+description: "Jude 1 (YLT): Judas, of Jesus Christ a servant, and brother of James, to those sanctified in God the Father, and in Jesus Christ kept — called..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 1 YLT | Read the Bible Online"
+title: "Lamentations 1"
 linkTitle: "1"
-description: >
-  Read Lamentations 1 Online | How hath she sat alone, The city abounding with people! She hath been as a widow, The mighty among nations! Princes among provinces, She hath become tributary...
+description: "Lamentations 1 (YLT): How hath she sat alone, The city abounding with people! She hath been as a widow, The mighty among nations! Princes among provinces, She hath become tributary..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 4 YLT | Read the Bible Online"
+title: "2 Kings 4"
 linkTitle: "4"
-description: >
-  Read 2 Kings 4 Online | And a certain woman of the wives of the sons of the prophets hath cried unto Elisha, saying, 'Thy servant, my husband, is dead, and thou hast known that thy servant was fearing Jehovah, and the lender hath come to take my two children to him for servants....
+description: "2 Kings 4 (YLT): And a certain woman of the wives of the sons of the prophets hath cried unto Elisha, saying, 'Thy servant, my husband, is dead, and thou hast known that thy servant was fearing Jehovah, and the lender hath come to take my two children to him for servants..."
 weight: 4
 ---
 

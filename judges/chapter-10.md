@@ -1,8 +1,7 @@
 ---
-title: "Judges 10 YLT | Read the Bible Online"
+title: "Judges 10"
 linkTitle: "10"
-description: >
-  Read Judges 10 Online | And there riseth after Abimelech, to save Israel, Tola son of Puah, son of Dodo, a man of Issachar, and he is dwelling in Shamir, in the hill-country of Ephraim...
+description: "Judges 10 (YLT): And there riseth after Abimelech, to save Israel, Tola son of Puah, son of Dodo, a man of Issachar, and he is dwelling in Shamir, in the hill-country of Ephraim..."
 weight: 10
 ---
 

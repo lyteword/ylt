@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 YLT | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | 'And these [are] the judgments which thou dost set before them...
+description: "Exodus 21 (YLT): 'And these [are] the judgments which thou dost set before them..."
 weight: 21
 ---
 

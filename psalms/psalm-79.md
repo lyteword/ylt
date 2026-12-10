@@ -1,8 +1,7 @@
 ---
-title: "Psalm 79 YLT | Read the Bible Online"
+title: "Psalm 79"
 linkTitle: "79"
-description: >
-  Read Psalm 79 Online | A Psalm of Asaph. O God, nations have come into Thy inheritance, They have defiled Thy holy temple, They made Jerusalem become heaps...
+description: "Psalm 79 (YLT): A Psalm of Asaph. O God, nations have come into Thy inheritance, They have defiled Thy holy temple, They made Jerusalem become heaps..."
 weight: 79
 ---
 

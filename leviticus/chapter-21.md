@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 21 YLT | Read the Bible Online"
+title: "Leviticus 21"
 linkTitle: "21"
-description: >
-  Read Leviticus 21 Online | And Jehovah saith unto Moses, 'Speak unto the priests, sons of Aaron, and thou hast said unto them, For [any] person [a priest] is not defiled among his people...
+description: "Leviticus 21 (YLT): And Jehovah saith unto Moses, 'Speak unto the priests, sons of Aaron, and thou hast said unto them, For [any] person [a priest] is not defiled among his people..."
 weight: 21
 ---
 

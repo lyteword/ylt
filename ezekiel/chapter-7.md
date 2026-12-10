@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 7 YLT | Read the Bible Online"
+title: "Ezekiel 7"
 linkTitle: "7"
-description: >
-  Read Ezekiel 7 Online | And there is a word of Jehovah unto me, saying, 'And thou, son of man, Thus said the Lord Jehovah to the ground of Israel...
+description: "Ezekiel 7 (YLT): And there is a word of Jehovah unto me, saying, 'And thou, son of man, Thus said the Lord Jehovah to the ground of Israel..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 22 YLT | Read the Bible Online"
+title: "Leviticus 22"
 linkTitle: "22"
-description: >
-  Read Leviticus 22 Online | And Jehovah speaketh unto Moses, saying...
+description: "Leviticus 22 (YLT): And Jehovah speaketh unto Moses, saying..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 12 YLT | Read the Bible Online"
+title: "2 Chronicles 12"
 linkTitle: "12"
-description: >
-  Read 2 Chronicles 12 Online | And it cometh to pass, at the establishing of the kingdom of Rehoboam, and at his strengthening himself, he hath forsaken the law of Jehovah, and all Israel with him...
+description: "2 Chronicles 12 (YLT): And it cometh to pass, at the establishing of the kingdom of Rehoboam, and at his strengthening himself, he hath forsaken the law of Jehovah, and all Israel with him..."
 weight: 12
 ---
 

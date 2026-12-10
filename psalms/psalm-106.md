@@ -1,8 +1,7 @@
 ---
-title: "Psalm 106 YLT | Read the Bible Online"
+title: "Psalm 106"
 linkTitle: "106"
-description: >
-  Read Psalm 106 Online | Praise ye Jah, give thanks to Jehovah, For good, for to the age, [is] His kindness...
+description: "Psalm 106 (YLT): Praise ye Jah, give thanks to Jehovah, For good, for to the age, [is] His kindness..."
 weight: 106
 ---
 

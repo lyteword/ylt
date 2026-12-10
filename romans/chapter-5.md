@@ -1,8 +1,7 @@
 ---
-title: "Romans 5 YLT | Read the Bible Online"
+title: "Romans 5"
 linkTitle: "5"
-description: >
-  Read Romans 5 Online | Having been declared righteous, then, by faith, we have peace toward God through our Lord Jesus Christ...
+description: "Romans 5 (YLT): Having been declared righteous, then, by faith, we have peace toward God through our Lord Jesus Christ..."
 weight: 5
 ---
 

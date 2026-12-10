@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 11 YLT | Read the Bible Online"
+title: "Jeremiah 11"
 linkTitle: "11"
-description: >
-  Read Jeremiah 11 Online | The word that hath been unto Jeremiah from Jehovah, saying...
+description: "Jeremiah 11 (YLT): The word that hath been unto Jeremiah from Jehovah, saying..."
 weight: 11
 ---
 

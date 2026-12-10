@@ -1,8 +1,7 @@
 ---
-title: "Acts 27 YLT | Read the Bible Online"
+title: "Acts 27"
 linkTitle: "27"
-description: >
-  Read Acts 27 Online | And when our sailing to Italy was determined, they were delivering up both Paul and certain others, prisoners, to a centurion, by name Julius, of the band of Sebastus...
+description: "Acts 27 (YLT): And when our sailing to Italy was determined, they were delivering up both Paul and certain others, prisoners, to a centurion, by name Julius, of the band of Sebastus..."
 weight: 27
 ---
 

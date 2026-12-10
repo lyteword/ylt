@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 20 YLT | Read the Bible Online"
+title: "Proverbs 20"
 linkTitle: "20"
-description: >
-  Read Proverbs 20 Online | Wine [is] a scorner — strong drink [is] noisy, And any going astray in it is not wise...
+description: "Proverbs 20 (YLT): Wine [is] a scorner — strong drink [is] noisy, And any going astray in it is not wise..."
 weight: 20
 ---
 

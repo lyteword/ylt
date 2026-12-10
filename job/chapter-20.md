@@ -1,8 +1,7 @@
 ---
-title: "Job 20 YLT | Read the Bible Online"
+title: "Job 20"
 linkTitle: "20"
-description: >
-  Read Job 20 Online | And Zophar the Naamathite answereth and saith: ...
+description: "Job 20 (YLT): And Zophar the Naamathite answereth and saith: ..."
 weight: 20
 ---
 

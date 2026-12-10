@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 30 YLT | Read the Bible Online"
+title: "2 Chronicles 30"
 linkTitle: "30"
-description: >
-  Read 2 Chronicles 30 Online | And Hezekiah sendeth unto all Israel and Judah, and also letters he hath written unto Ephraim and Manasseh, to come in to the house of Jehovah in Jerusalem, to make a passover to Jehovah, God of Israel...
+description: "2 Chronicles 30 (YLT): And Hezekiah sendeth unto all Israel and Judah, and also letters he hath written unto Ephraim and Manasseh, to come in to the house of Jehovah in Jerusalem, to make a passover to Jehovah, God of Israel..."
 weight: 30
 ---
 

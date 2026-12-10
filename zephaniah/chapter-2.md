@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 2 YLT | Read the Bible Online"
+title: "Zephaniah 2"
 linkTitle: "2"
-description: >
-  Read Zephaniah 2 Online | Bend yourselves, yea, bend ye, O nation not desired...
+description: "Zephaniah 2 (YLT): Bend yourselves, yea, bend ye, O nation not desired..."
 weight: 2
 ---
 

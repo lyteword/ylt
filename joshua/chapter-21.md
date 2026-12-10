@@ -1,8 +1,7 @@
 ---
-title: "Joshua 21 YLT | Read the Bible Online"
+title: "Joshua 21"
 linkTitle: "21"
-description: >
-  Read Joshua 21 Online | And the heads of the fathers of the Levites draw nigh unto Eleazar the priest, and unto Joshua son of Nun, and unto the heads of the fathers of the tribes of the sons of Israel...
+description: "Joshua 21 (YLT): And the heads of the fathers of the Levites draw nigh unto Eleazar the priest, and unto Joshua son of Nun, and unto the heads of the fathers of the tribes of the sons of Israel..."
 weight: 21
 ---
 

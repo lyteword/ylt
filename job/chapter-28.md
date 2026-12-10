@@ -1,8 +1,7 @@
 ---
-title: "Job 28 YLT | Read the Bible Online"
+title: "Job 28"
 linkTitle: "28"
-description: >
-  Read Job 28 Online | Surely there is for silver a source, And a place for the gold they refine...
+description: "Job 28 (YLT): Surely there is for silver a source, And a place for the gold they refine..."
 weight: 28
 ---
 

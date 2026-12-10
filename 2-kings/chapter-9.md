@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 9 YLT | Read the Bible Online"
+title: "2 Kings 9"
 linkTitle: "9"
-description: >
-  Read 2 Kings 9 Online | And Elisha the prophet hath called to one of the sons of the prophets, and saith to him, 'Gird up thy loins, and take this vial of oil in thy hand, and go to Ramoth-Gilead...
+description: "2 Kings 9 (YLT): And Elisha the prophet hath called to one of the sons of the prophets, and saith to him, 'Gird up thy loins, and take this vial of oil in thy hand, and go to Ramoth-Gilead..."
 weight: 9
 ---
 

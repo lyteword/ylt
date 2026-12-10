@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 40 YLT | Read the Bible Online"
+title: "Isaiah 40"
 linkTitle: "40"
-description: >
-  Read Isaiah 40 Online | Comfort ye, comfort ye, My people, saith your God...
+description: "Isaiah 40 (YLT): Comfort ye, comfort ye, My people, saith your God..."
 weight: 40
 ---
 

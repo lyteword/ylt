@@ -1,8 +1,7 @@
 ---
-title: "Romans 11 YLT | Read the Bible Online"
+title: "Romans 11"
 linkTitle: "11"
-description: >
-  Read Romans 11 Online | I say, then, Did God cast away His people? let it not be! for I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin...
+description: "Romans 11 (YLT): I say, then, Did God cast away His people? let it not be! for I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin..."
 weight: 11
 ---
 

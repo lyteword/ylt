@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 31 YLT | Read the Bible Online"
+title: "1 Samuel 31"
 linkTitle: "31"
-description: >
-  Read 1 Samuel 31 Online | And the Philistines are fighting against Israel, and the men of Israel flee from the face of the Philistines, and fall wounded in mount Gilboa...
+description: "1 Samuel 31 (YLT): And the Philistines are fighting against Israel, and the men of Israel flee from the face of the Philistines, and fall wounded in mount Gilboa..."
 weight: 31
 ---
 

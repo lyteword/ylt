@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 3 YLT | Read the Bible Online"
+title: "1 Chronicles 3"
 linkTitle: "3"
-description: >
-  Read 1 Chronicles 3 Online | And these were sons of David, who were born to him in Hebron: the first-born Amnon, of Ahinoam the Jezreelitess; second Daniel, of Abigail the Carmelitess...
+description: "1 Chronicles 3 (YLT): And these were sons of David, who were born to him in Hebron: the first-born Amnon, of Ahinoam the Jezreelitess; second Daniel, of Abigail the Carmelitess..."
 weight: 3
 ---
 

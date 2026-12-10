@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 51 YLT | Read the Bible Online"
+title: "Jeremiah 51"
 linkTitle: "51"
-description: >
-  Read Jeremiah 51 Online | Thus said Jehovah: Lo, I am stirring up against Babylon, And the inhabitants of Leb — My withstanders, A destroying wind...
+description: "Jeremiah 51 (YLT): Thus said Jehovah: Lo, I am stirring up against Babylon, And the inhabitants of Leb — My withstanders, A destroying wind..."
 weight: 51
 ---
 

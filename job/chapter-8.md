@@ -1,8 +1,7 @@
 ---
-title: "Job 8 YLT | Read the Bible Online"
+title: "Job 8"
 linkTitle: "8"
-description: >
-  Read Job 8 Online | And Bildad the Shuhite answereth and saith: ...
+description: "Job 8 (YLT): And Bildad the Shuhite answereth and saith: ..."
 weight: 8
 ---
 

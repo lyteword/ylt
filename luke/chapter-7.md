@@ -1,8 +1,7 @@
 ---
-title: "Luke 7 YLT | Read the Bible Online"
+title: "Luke 7"
 linkTitle: "7"
-description: >
-  Read Luke 7 Online | And when he completed all his sayings in the ears of the people, he went into Capernaum...
+description: "Luke 7 (YLT): And when he completed all his sayings in the ears of the people, he went into Capernaum..."
 weight: 7
 ---
 

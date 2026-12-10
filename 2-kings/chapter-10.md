@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 10 YLT | Read the Bible Online"
+title: "2 Kings 10"
 linkTitle: "10"
-description: >
-  Read 2 Kings 10 Online | And Ahab hath seventy sons in Samaria, and Jehu writeth letters, and sendeth to Samaria, unto the heads of Jezreel, the elders, and unto the supporters of Ahab, saying...
+description: "2 Kings 10 (YLT): And Ahab hath seventy sons in Samaria, and Jehu writeth letters, and sendeth to Samaria, unto the heads of Jezreel, the elders, and unto the supporters of Ahab, saying..."
 weight: 10
 ---
 

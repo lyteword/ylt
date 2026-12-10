@@ -1,8 +1,7 @@
 ---
-title: "Job 42 YLT | Read the Bible Online"
+title: "Job 42"
 linkTitle: "42"
-description: >
-  Read Job 42 Online | And Job answereth Jehovah and saith: ...
+description: "Job 42 (YLT): And Job answereth Jehovah and saith: ..."
 weight: 42
 ---
 

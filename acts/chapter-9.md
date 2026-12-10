@@ -1,8 +1,7 @@
 ---
-title: "Acts 9 YLT | Read the Bible Online"
+title: "Acts 9"
 linkTitle: "9"
-description: >
-  Read Acts 9 Online | And Saul, yet breathing of threatening and slaughter to the disciples of the Lord, having gone to the chief priest...
+description: "Acts 9 (YLT): And Saul, yet breathing of threatening and slaughter to the disciples of the Lord, having gone to the chief priest..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 YLT | Read the Bible Online"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Read Psalm 65 Online | To the Overseer. — A Psalm of David. A Song. To Thee, silence — praise, O God, [is] in Zion, And to Thee is a vow completed...
+description: "Psalm 65 (YLT): To the Overseer. — A Psalm of David. A Song. To Thee, silence — praise, O God, [is] in Zion, And to Thee is a vow completed..."
 weight: 65
 ---
 

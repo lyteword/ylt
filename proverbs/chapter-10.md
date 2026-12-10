@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 10 YLT | Read the Bible Online"
+title: "Proverbs 10"
 linkTitle: "10"
-description: >
-  Read Proverbs 10 Online | Proverbs of Solomon. A wise son causeth a father to rejoice, And a foolish son [is] an affliction to his mother...
+description: "Proverbs 10 (YLT): Proverbs of Solomon. A wise son causeth a father to rejoice, And a foolish son [is] an affliction to his mother..."
 weight: 10
 ---
 

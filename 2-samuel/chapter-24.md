@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 24 YLT | Read the Bible Online"
+title: "2 Samuel 24"
 linkTitle: "24"
-description: >
-  Read 2 Samuel 24 Online | And the anger of Jehovah addeth to burn against Israel, and [an adversary] moveth David about them, saying, 'Go, number Israel and Judah....
+description: "2 Samuel 24 (YLT): And the anger of Jehovah addeth to burn against Israel, and [an adversary] moveth David about them, saying, 'Go, number Israel and Judah..."
 weight: 24
 ---
 

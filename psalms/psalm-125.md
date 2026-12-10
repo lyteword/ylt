@@ -1,8 +1,7 @@
 ---
-title: "Psalm 125 YLT | Read the Bible Online"
+title: "Psalm 125"
 linkTitle: "125"
-description: >
-  Read Psalm 125 Online | A Song of the Ascents. Those trusting in Jehovah [are] as Mount Zion, It is not moved — to the age it abideth...
+description: "Psalm 125 (YLT): A Song of the Ascents. Those trusting in Jehovah [are] as Mount Zion, It is not moved — to the age it abideth..."
 weight: 125
 ---
 

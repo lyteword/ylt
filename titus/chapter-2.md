@@ -1,8 +1,7 @@
 ---
-title: "Titus 2 YLT | Read the Bible Online"
+title: "Titus 2"
 linkTitle: "2"
-description: >
-  Read Titus 2 Online | And thou — be speaking what doth become the sound teaching...
+description: "Titus 2 (YLT): And thou — be speaking what doth become the sound teaching..."
 weight: 2
 ---
 

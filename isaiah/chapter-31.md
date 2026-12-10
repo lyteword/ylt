@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 31 YLT | Read the Bible Online"
+title: "Isaiah 31"
 linkTitle: "31"
-description: >
-  Read Isaiah 31 Online | Woe [to] those going down to Egypt for help, And on horses lean, And trust on chariots, because many, And on horsemen, because very strong, And have not looked on the Holy One of Israel, And Jehovah have not sought...
+description: "Isaiah 31 (YLT): Woe [to] those going down to Egypt for help, And on horses lean, And trust on chariots, because many, And on horsemen, because very strong, And have not looked on the Holy One of Israel, And Jehovah have not sought..."
 weight: 31
 ---
 

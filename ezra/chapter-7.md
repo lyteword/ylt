@@ -1,8 +1,7 @@
 ---
-title: "Ezra 7 YLT | Read the Bible Online"
+title: "Ezra 7"
 linkTitle: "7"
-description: >
-  Read Ezra 7 Online | And after these things, in the reign of Artaxerxes king of Persia, Ezra son of Seraiah, son of Azariah, son of Hilkiah...
+description: "Ezra 7 (YLT): And after these things, in the reign of Artaxerxes king of Persia, Ezra son of Seraiah, son of Azariah, son of Hilkiah..."
 weight: 7
 ---
 

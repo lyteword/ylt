@@ -1,8 +1,7 @@
 ---
-title: "Job 23 YLT | Read the Bible Online"
+title: "Job 23"
 linkTitle: "23"
-description: >
-  Read Job 23 Online | And Job answereth and saith: ...
+description: "Job 23 (YLT): And Job answereth and saith: ..."
 weight: 23
 ---
 

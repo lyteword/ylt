@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 8 YLT | Read the Bible Online"
+title: "Jeremiah 8"
 linkTitle: "8"
-description: >
-  Read Jeremiah 8 Online | At that time, an affirmation of Jehovah, They bring the bones of the kings of Judah, And the bones of its princes, And the bones of the priests, And the bones of the prophets, And the bones of inhabitants of Jerusalem, Out of their graves...
+description: "Jeremiah 8 (YLT): At that time, an affirmation of Jehovah, They bring the bones of the kings of Judah, And the bones of its princes, And the bones of the priests, And the bones of the prophets, And the bones of inhabitants of Jerusalem, Out of their graves..."
 weight: 8
 ---
 

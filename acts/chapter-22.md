@@ -1,8 +1,7 @@
 ---
-title: "Acts 22 YLT | Read the Bible Online"
+title: "Acts 22"
 linkTitle: "22"
-description: >
-  Read Acts 22 Online | 'Men, brethren, and fathers, hear my defence now unto you;' ...
+description: "Acts 22 (YLT): 'Men, brethren, and fathers, hear my defence now unto you;' ..."
 weight: 22
 ---
 

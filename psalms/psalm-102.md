@@ -1,8 +1,7 @@
 ---
-title: "Psalm 102 YLT | Read the Bible Online"
+title: "Psalm 102"
 linkTitle: "102"
-description: >
-  Read Psalm 102 Online | A Prayer of the afflicted when he is feeble, and before Jehovah poureth out his plaint. O Jehovah, hear my prayer, yea, my cry to Thee cometh...
+description: "Psalm 102 (YLT): A Prayer of the afflicted when he is feeble, and before Jehovah poureth out his plaint. O Jehovah, hear my prayer, yea, my cry to Thee cometh..."
 weight: 102
 ---
 

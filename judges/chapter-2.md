@@ -1,8 +1,7 @@
 ---
-title: "Judges 2 YLT | Read the Bible Online"
+title: "Judges 2"
 linkTitle: "2"
-description: >
-  Read Judges 2 Online | And a messenger of Jehovah goeth up from Gilgal unto Bochim...
+description: "Judges 2 (YLT): And a messenger of Jehovah goeth up from Gilgal unto Bochim..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 13 YLT | Read the Bible Online"
+title: "Jeremiah 13"
 linkTitle: "13"
-description: >
-  Read Jeremiah 13 Online | Thus said Jehovah unto me, 'Go, and thou hast got for thee a girdle of linen, and hast placed it on thy loins, and into water thou dost not cause it to enter:...
+description: "Jeremiah 13 (YLT): Thus said Jehovah unto me, 'Go, and thou hast got for thee a girdle of linen, and hast placed it on thy loins, and into water thou dost not cause it to enter:..."
 weight: 13
 ---
 

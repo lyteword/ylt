@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 11 YLT | Read the Bible Online"
+title: "1 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 1 Corinthians 11 Online | Followers of me become ye, as I also [am] of Christ...
+description: "1 Corinthians 11 (YLT): Followers of me become ye, as I also [am] of Christ..."
 weight: 11
 ---
 

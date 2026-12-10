@@ -1,8 +1,7 @@
 ---
-title: "Galatians 6 YLT | Read the Bible Online"
+title: "Galatians 6"
 linkTitle: "6"
-description: >
-  Read Galatians 6 Online | Brethren, if a man also may be overtaken in any trespass, ye who [are] spiritual restore such a one in a spirit of meekness, considering thyself — lest thou also may be tempted...
+description: "Galatians 6 (YLT): Brethren, if a man also may be overtaken in any trespass, ye who [are] spiritual restore such a one in a spirit of meekness, considering thyself — lest thou also may be tempted..."
 weight: 6
 ---
 

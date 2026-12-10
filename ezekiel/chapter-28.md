@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 28 YLT | Read the Bible Online"
+title: "Ezekiel 28"
 linkTitle: "28"
-description: >
-  Read Ezekiel 28 Online | And there is a word of Jehovah unto me, saying...
+description: "Ezekiel 28 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 28
 ---
 

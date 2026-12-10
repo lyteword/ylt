@@ -1,8 +1,7 @@
 ---
-title: "Hosea 8 YLT | Read the Bible Online"
+title: "Hosea 8"
 linkTitle: "8"
-description: >
-  Read Hosea 8 Online | 'Unto thy mouth — a trumpet, As an eagle against the house of Jehovah, Because they transgressed My covenant, And against My law they have rebelled...
+description: "Hosea 8 (YLT): 'Unto thy mouth — a trumpet, As an eagle against the house of Jehovah, Because they transgressed My covenant, And against My law they have rebelled..."
 weight: 8
 ---
 

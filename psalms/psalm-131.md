@@ -1,8 +1,7 @@
 ---
-title: "Psalm 131 YLT | Read the Bible Online"
+title: "Psalm 131"
 linkTitle: "131"
-description: >
-  Read Psalm 131 Online | A Song of the Ascents, by David. Jehovah, my heart hath not been haughty, Nor have mine eyes been high, Nor have I walked in great things, And in things too wonderful for me...
+description: "Psalm 131 (YLT): A Song of the Ascents, by David. Jehovah, my heart hath not been haughty, Nor have mine eyes been high, Nor have I walked in great things, And in things too wonderful for me..."
 weight: 131
 ---
 

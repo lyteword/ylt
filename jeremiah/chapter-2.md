@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 2 YLT | Read the Bible Online"
+title: "Jeremiah 2"
 linkTitle: "2"
-description: >
-  Read Jeremiah 2 Online | And there is a word of Jehovah unto me, saying...
+description: "Jeremiah 2 (YLT): And there is a word of Jehovah unto me, saying..."
 weight: 2
 ---
 

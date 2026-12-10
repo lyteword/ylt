@@ -1,8 +1,7 @@
 ---
-title: "Psalm 114 YLT | Read the Bible Online"
+title: "Psalm 114"
 linkTitle: "114"
-description: >
-  Read Psalm 114 Online | In the going out of Israel from Egypt, The house of Jacob from a strange people...
+description: "Psalm 114 (YLT): In the going out of Israel from Egypt, The house of Jacob from a strange people..."
 weight: 114
 ---
 

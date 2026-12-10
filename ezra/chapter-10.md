@@ -1,8 +1,7 @@
 ---
-title: "Ezra 10 YLT | Read the Bible Online"
+title: "Ezra 10"
 linkTitle: "10"
-description: >
-  Read Ezra 10 Online | And at Ezra's praying, and at his making confession, weeping and casting himself down before the house of God, there have been gathered unto him out of Israel an assembly very great — men and women and children — for the people have wept, multiplying weeping...
+description: "Ezra 10 (YLT): And at Ezra's praying, and at his making confession, weeping and casting himself down before the house of God, there have been gathered unto him out of Israel an assembly very great — men and women and children — for the people have wept, multiplying weeping..."
 weight: 10
 ---
 

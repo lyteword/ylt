@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 64 YLT | Read the Bible Online"
+title: "Isaiah 64"
 linkTitle: "64"
-description: >
-  Read Isaiah 64 Online | Didst Thou not rend the heavens? Thou didst come down, From thy presence did mountains flow...
+description: "Isaiah 64 (YLT): Didst Thou not rend the heavens? Thou didst come down, From thy presence did mountains flow..."
 weight: 64
 ---
 

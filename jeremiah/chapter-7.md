@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 7 YLT | Read the Bible Online"
+title: "Jeremiah 7"
 linkTitle: "7"
-description: >
-  Read Jeremiah 7 Online | The word that hath been unto Jeremiah from Jehovah, saying...
+description: "Jeremiah 7 (YLT): The word that hath been unto Jeremiah from Jehovah, saying..."
 weight: 7
 ---
 

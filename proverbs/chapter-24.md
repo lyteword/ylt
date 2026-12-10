@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 24 YLT | Read the Bible Online"
+title: "Proverbs 24"
 linkTitle: "24"
-description: >
-  Read Proverbs 24 Online | Be not envious of evil men, And desire not to be with them...
+description: "Proverbs 24 (YLT): Be not envious of evil men, And desire not to be with them..."
 weight: 24
 ---
 

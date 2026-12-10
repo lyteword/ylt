@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 19 YLT | Read the Bible Online"
+title: "2 Samuel 19"
 linkTitle: "19"
-description: >
-  Read 2 Samuel 19 Online | And it is declared to Joab, 'Lo, the king is weeping and mourning for Absalom;...
+description: "2 Samuel 19 (YLT): And it is declared to Joab, 'Lo, the king is weeping and mourning for Absalom;..."
 weight: 19
 ---
 

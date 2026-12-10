@@ -1,8 +1,7 @@
 ---
-title: "Acts 10 YLT | Read the Bible Online"
+title: "Acts 10"
 linkTitle: "10"
-description: >
-  Read Acts 10 Online | And there was a certain man in Caesarea, by name Cornelius, a centurion from a band called Italian...
+description: "Acts 10 (YLT): And there was a certain man in Caesarea, by name Cornelius, a centurion from a band called Italian..."
 weight: 10
 ---
 

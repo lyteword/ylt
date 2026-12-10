@@ -1,8 +1,7 @@
 ---
-title: "Genesis 49 YLT | Read the Bible Online"
+title: "Genesis 49"
 linkTitle: "49"
-description: >
-  Read Genesis 49 Online | And Jacob calleth unto his sons and saith, 'Be gathered together, and I declare to you that which doth happen with you in the latter end of the days...
+description: "Genesis 49 (YLT): And Jacob calleth unto his sons and saith, 'Be gathered together, and I declare to you that which doth happen with you in the latter end of the days..."
 weight: 49
 ---
 

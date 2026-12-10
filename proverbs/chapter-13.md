@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 13 YLT | Read the Bible Online"
+title: "Proverbs 13"
 linkTitle: "13"
-description: >
-  Read Proverbs 13 Online | A wise son — the instruction of a father, And a scorner — he hath not heard rebuke...
+description: "Proverbs 13 (YLT): A wise son — the instruction of a father, And a scorner — he hath not heard rebuke..."
 weight: 13
 ---
 

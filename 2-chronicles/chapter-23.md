@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 23 YLT | Read the Bible Online"
+title: "2 Chronicles 23"
 linkTitle: "23"
-description: >
-  Read 2 Chronicles 23 Online | And in the seventh year hath Jehoiada strengthened himself, and taketh the heads of the hundreds, even Azariah son of Jeroham, and Ishmael son of Jehohanan, and Azariah son of Obed, and Maaseiah son of Adaiah, and Elishaphat son of Zichri, with him into covenant...
+description: "2 Chronicles 23 (YLT): And in the seventh year hath Jehoiada strengthened himself, and taketh the heads of the hundreds, even Azariah son of Jeroham, and Ishmael son of Jehohanan, and Azariah son of Obed, and Maaseiah son of Adaiah, and Elishaphat son of Zichri, with him into covenant..."
 weight: 23
 ---
 

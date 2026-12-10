@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 YLT | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | In many parts, and many ways, God of old having spoken to the fathers in the prophets...
+description: "Hebrews 1 (YLT): In many parts, and many ways, God of old having spoken to the fathers in the prophets..."
 weight: 1
 ---
 

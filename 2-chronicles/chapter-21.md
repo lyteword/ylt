@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 21 YLT | Read the Bible Online"
+title: "2 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 2 Chronicles 21 Online | And Jehoshaphat lieth with his fathers, and is buried with his fathers in the city of David, and Jehoram his son reigneth in his stead...
+description: "2 Chronicles 21 (YLT): And Jehoshaphat lieth with his fathers, and is buried with his fathers in the city of David, and Jehoram his son reigneth in his stead..."
 weight: 21
 ---
 

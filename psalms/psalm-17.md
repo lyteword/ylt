@@ -1,8 +1,7 @@
 ---
-title: "Psalm 17 YLT | Read the Bible Online"
+title: "Psalm 17"
 linkTitle: "17"
-description: >
-  Read Psalm 17 Online | A Prayer of David. Hear, O Jehovah, righteousness, attend my cry, Give ear [to] my prayer, without lips of deceit...
+description: "Psalm 17 (YLT): A Prayer of David. Hear, O Jehovah, righteousness, attend my cry, Give ear [to] my prayer, without lips of deceit..."
 weight: 17
 ---
 

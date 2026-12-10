@@ -1,8 +1,7 @@
 ---
-title: "Numbers 3 YLT | Read the Bible Online"
+title: "Numbers 3"
 linkTitle: "3"
-description: >
-  Read Numbers 3 Online | And these [are] births of Aaron and Moses, in the day of Jehovah's speaking with Moses in mount Sinai...
+description: "Numbers 3 (YLT): And these [are] births of Aaron and Moses, in the day of Jehovah's speaking with Moses in mount Sinai..."
 weight: 3
 ---
 

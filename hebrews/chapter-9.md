@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 9 YLT | Read the Bible Online"
+title: "Hebrews 9"
 linkTitle: "9"
-description: >
-  Read Hebrews 9 Online | It had, indeed, then (even the first tabernacle) ordinances of service, also a worldly sanctuary...
+description: "Hebrews 9 (YLT): It had, indeed, then (even the first tabernacle) ordinances of service, also a worldly sanctuary..."
 weight: 9
 ---
 

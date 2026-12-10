@@ -1,8 +1,7 @@
 ---
-title: "Genesis 26 YLT | Read the Bible Online"
+title: "Genesis 26"
 linkTitle: "26"
-description: >
-  Read Genesis 26 Online | And there is a famine in the land, besides the first famine which was in the days of Abraham, and Isaac goeth unto Abimelech king of the Philistines, to Gerar...
+description: "Genesis 26 (YLT): And there is a famine in the land, besides the first famine which was in the days of Abraham, and Isaac goeth unto Abimelech king of the Philistines, to Gerar..."
 weight: 26
 ---
 

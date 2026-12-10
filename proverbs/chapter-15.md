@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 15 YLT | Read the Bible Online"
+title: "Proverbs 15"
 linkTitle: "15"
-description: >
-  Read Proverbs 15 Online | A soft answer turneth back fury, And a grievous word raiseth up anger...
+description: "Proverbs 15 (YLT): A soft answer turneth back fury, And a grievous word raiseth up anger..."
 weight: 15
 ---
 

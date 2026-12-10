@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 15 YLT | Read the Bible Online"
+title: "Leviticus 15"
 linkTitle: "15"
-description: >
-  Read Leviticus 15 Online | And Jehovah speaketh unto Moses, and unto Aaron, saying...
+description: "Leviticus 15 (YLT): And Jehovah speaketh unto Moses, and unto Aaron, saying..."
 weight: 15
 ---
 

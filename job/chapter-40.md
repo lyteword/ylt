@@ -1,8 +1,7 @@
 ---
-title: "Job 40 YLT | Read the Bible Online"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Read Job 40 Online | And Jehovah doth answer Job, and saith: ...
+description: "Job 40 (YLT): And Jehovah doth answer Job, and saith: ..."
 weight: 40
 ---
 

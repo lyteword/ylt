@@ -1,8 +1,7 @@
 ---
-title: "Genesis 44 YLT | Read the Bible Online"
+title: "Genesis 44"
 linkTitle: "44"
-description: >
-  Read Genesis 44 Online | And he commandeth him who [is] over his house, saying, 'Fill the bags of the men [with] food, as they are able to bear, and put the money of each in the mouth of his bag...
+description: "Genesis 44 (YLT): And he commandeth him who [is] over his house, saying, 'Fill the bags of the men [with] food, as they are able to bear, and put the money of each in the mouth of his bag..."
 weight: 44
 ---
 

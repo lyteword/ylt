@@ -1,8 +1,7 @@
 ---
-title: "John 8 YLT | Read the Bible Online"
+title: "John 8"
 linkTitle: "8"
-description: >
-  Read John 8 Online | And at dawn he came again to the temple...
+description: "John 8 (YLT): And at dawn he came again to the temple..."
 weight: 8
 ---
 

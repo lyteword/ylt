@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 1 YLT | Read the Bible Online"
+title: "Habakkuk 1"
 linkTitle: "1"
-description: >
-  Read Habakkuk 1 Online | The burden that Habakkuk the prophet hath seen...
+description: "Habakkuk 1 (YLT): The burden that Habakkuk the prophet hath seen..."
 weight: 1
 ---
 

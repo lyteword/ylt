@@ -1,8 +1,7 @@
 ---
-title: "Job 19 YLT | Read the Bible Online"
+title: "Job 19"
 linkTitle: "19"
-description: >
-  Read Job 19 Online | And Job answereth and saith: ...
+description: "Job 19 (YLT): And Job answereth and saith: ..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 66 YLT | Read the Bible Online"
+title: "Isaiah 66"
 linkTitle: "66"
-description: >
-  Read Isaiah 66 Online | Thus said Jehovah: The heavens [are] My throne, And the earth My footstool, Where [is] this — the house that ye build for Me? And where [is] this — the place — My rest...
+description: "Isaiah 66 (YLT): Thus said Jehovah: The heavens [are] My throne, And the earth My footstool, Where [is] this — the house that ye build for Me? And where [is] this — the place — My rest..."
 weight: 66
 ---
 

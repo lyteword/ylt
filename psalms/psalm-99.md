@@ -1,8 +1,7 @@
 ---
-title: "Psalm 99 YLT | Read the Bible Online"
+title: "Psalm 99"
 linkTitle: "99"
-description: >
-  Read Psalm 99 Online | Jehovah hath reigned, peoples tremble, The Inhabitant of the cherubs, the earth shaketh...
+description: "Psalm 99 (YLT): Jehovah hath reigned, peoples tremble, The Inhabitant of the cherubs, the earth shaketh..."
 weight: 99
 ---
 

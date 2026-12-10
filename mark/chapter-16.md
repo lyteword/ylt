@@ -1,8 +1,7 @@
 ---
-title: "Mark 16 YLT | Read the Bible Online"
+title: "Mark 16"
 linkTitle: "16"
-description: >
-  Read Mark 16 Online | And the sabbath having past, Mary the Magdalene, and Mary of James, and Salome, bought spices, that having come, they may anoint him...
+description: "Mark 16 (YLT): And the sabbath having past, Mary the Magdalene, and Mary of James, and Salome, bought spices, that having come, they may anoint him..."
 weight: 16
 ---
 

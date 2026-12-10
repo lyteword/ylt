@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 YLT | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | To the Overseer. — By sons of Korah. A Psalm. All ye peoples, clap the hand, Shout to God with a voice of singing...
+description: "Psalm 47 (YLT): To the Overseer. — By sons of Korah. A Psalm. All ye peoples, clap the hand, Shout to God with a voice of singing..."
 weight: 47
 ---
 

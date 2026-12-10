@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 29 YLT | Read the Bible Online"
+title: "Isaiah 29"
 linkTitle: "29"
-description: >
-  Read Isaiah 29 Online | Woe [to] Ariel, Ariel, The city of the encampment of David! Add year to year, let festivals go round...
+description: "Isaiah 29 (YLT): Woe [to] Ariel, Ariel, The city of the encampment of David! Add year to year, let festivals go round..."
 weight: 29
 ---
 

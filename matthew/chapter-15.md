@@ -1,8 +1,7 @@
 ---
-title: "Matthew 15 YLT | Read the Bible Online"
+title: "Matthew 15"
 linkTitle: "15"
-description: >
-  Read Matthew 15 Online | Then come unto Jesus do they from Jerusalem — scribes and Pharisees — saying...
+description: "Matthew 15 (YLT): Then come unto Jesus do they from Jerusalem — scribes and Pharisees — saying..."
 weight: 15
 ---
 

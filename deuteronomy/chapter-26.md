@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 26 YLT | Read the Bible Online"
+title: "Deuteronomy 26"
 linkTitle: "26"
-description: >
-  Read Deuteronomy 26 Online | 'And it hath been, when thou comest in unto the land which Jehovah thy God is giving to thee — an inheritance, and thou hast possessed it, and dwelt in it...
+description: "Deuteronomy 26 (YLT): 'And it hath been, when thou comest in unto the land which Jehovah thy God is giving to thee — an inheritance, and thou hast possessed it, and dwelt in it..."
 weight: 26
 ---
 

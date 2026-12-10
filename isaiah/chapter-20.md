@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 20 YLT | Read the Bible Online"
+title: "Isaiah 20"
 linkTitle: "20"
-description: >
-  Read Isaiah 20 Online | In the year of the coming in of Tartan to Ashdod, when Sargon king of Asshur sendeth him, and he fighteth against Ashdod, and captureth it...
+description: "Isaiah 20 (YLT): In the year of the coming in of Tartan to Ashdod, when Sargon king of Asshur sendeth him, and he fighteth against Ashdod, and captureth it..."
 weight: 20
 ---
 

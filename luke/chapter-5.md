@@ -1,8 +1,7 @@
 ---
-title: "Luke 5 YLT | Read the Bible Online"
+title: "Luke 5"
 linkTitle: "5"
-description: >
-  Read Luke 5 Online | And it came to pass, in the multitude pressing on him to hear the word of God, that he was standing beside the lake of Gennesaret...
+description: "Luke 5 (YLT): And it came to pass, in the multitude pressing on him to hear the word of God, that he was standing beside the lake of Gennesaret..."
 weight: 5
 ---
 

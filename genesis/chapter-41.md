@@ -1,8 +1,7 @@
 ---
-title: "Genesis 41 YLT | Read the Bible Online"
+title: "Genesis 41"
 linkTitle: "41"
-description: >
-  Read Genesis 41 Online | And it cometh to pass, at the end of two years of days that Pharaoh is dreaming, and lo, he is standing by the River...
+description: "Genesis 41 (YLT): And it cometh to pass, at the end of two years of days that Pharaoh is dreaming, and lo, he is standing by the River..."
 weight: 41
 ---
 

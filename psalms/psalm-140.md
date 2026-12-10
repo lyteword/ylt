@@ -1,8 +1,7 @@
 ---
-title: "Psalm 140 YLT | Read the Bible Online"
+title: "Psalm 140"
 linkTitle: "140"
-description: >
-  Read Psalm 140 Online | To the Overseer. — A Psalm of David. Deliver me, O Jehovah, from an evil man, From one of violence Thou keepest me...
+description: "Psalm 140 (YLT): To the Overseer. — A Psalm of David. Deliver me, O Jehovah, from an evil man, From one of violence Thou keepest me..."
 weight: 140
 ---
 

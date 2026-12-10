@@ -1,8 +1,7 @@
 ---
-title: "Psalm 49 YLT | Read the Bible Online"
+title: "Psalm 49"
 linkTitle: "49"
-description: >
-  Read Psalm 49 Online | To the Overseer. — By sons of Korah. A Psalm. Hear this, all ye peoples, Give ear, all ye inhabitants of the world...
+description: "Psalm 49 (YLT): To the Overseer. — By sons of Korah. A Psalm. Hear this, all ye peoples, Give ear, all ye inhabitants of the world..."
 weight: 49
 ---
 

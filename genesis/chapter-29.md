@@ -1,8 +1,7 @@
 ---
-title: "Genesis 29 YLT | Read the Bible Online"
+title: "Genesis 29"
 linkTitle: "29"
-description: >
-  Read Genesis 29 Online | And Jacob lifteth up his feet, and goeth towards the land of the sons of the east...
+description: "Genesis 29 (YLT): And Jacob lifteth up his feet, and goeth towards the land of the sons of the east..."
 weight: 29
 ---
 

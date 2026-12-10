@@ -1,8 +1,7 @@
 ---
-title: "Psalm 129 YLT | Read the Bible Online"
+title: "Psalm 129"
 linkTitle: "129"
-description: >
-  Read Psalm 129 Online | A Song of the Ascents. Often they distressed me from my youth, Pray, let Israel say...
+description: "Psalm 129 (YLT): A Song of the Ascents. Often they distressed me from my youth, Pray, let Israel say..."
 weight: 129
 ---
 

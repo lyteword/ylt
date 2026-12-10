@@ -1,8 +1,7 @@
 ---
-title: "Psalm 123 YLT | Read the Bible Online"
+title: "Psalm 123"
 linkTitle: "123"
-description: >
-  Read Psalm 123 Online | A Song of the Ascents. Unto Thee I have lifted up mine eyes, O dweller in the heavens...
+description: "Psalm 123 (YLT): A Song of the Ascents. Unto Thee I have lifted up mine eyes, O dweller in the heavens..."
 weight: 123
 ---
 

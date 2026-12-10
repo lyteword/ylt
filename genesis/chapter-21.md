@@ -1,8 +1,7 @@
 ---
-title: "Genesis 21 YLT | Read the Bible Online"
+title: "Genesis 21"
 linkTitle: "21"
-description: >
-  Read Genesis 21 Online | And Jehovah hath looked after Sarah as He hath said, and Jehovah doth to Sarah as He hath spoken...
+description: "Genesis 21 (YLT): And Jehovah hath looked after Sarah as He hath said, and Jehovah doth to Sarah as He hath spoken..."
 weight: 21
 ---
 

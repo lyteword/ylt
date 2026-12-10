@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 6 YLT | Read the Bible Online"
+title: "Deuteronomy 6"
 linkTitle: "6"
-description: >
-  Read Deuteronomy 6 Online | 'And this [is] the command, the statutes and the judgments which Jehovah your God hath commanded to teach you, to do in the land which ye are passing over thither to possess it...
+description: "Deuteronomy 6 (YLT): 'And this [is] the command, the statutes and the judgments which Jehovah your God hath commanded to teach you, to do in the land which ye are passing over thither to possess it..."
 weight: 6
 ---
 

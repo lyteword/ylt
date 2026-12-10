@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 3 YLT | Read the Bible Online"
+title: "Lamentations 3"
 linkTitle: "3"
-description: >
-  Read Lamentations 3 Online | I [am] the man [who] hath seen affliction By the rod of His wrath...
+description: "Lamentations 3 (YLT): I [am] the man [who] hath seen affliction By the rod of His wrath..."
 weight: 3
 ---
 

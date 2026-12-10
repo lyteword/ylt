@@ -1,8 +1,7 @@
 ---
-title: "Exodus 23 YLT | Read the Bible Online"
+title: "Exodus 23"
 linkTitle: "23"
-description: >
-  Read Exodus 23 Online | 'Thou dost not lift up a vain report; thou dost not put thy hand with a wicked man to be a violent witness...
+description: "Exodus 23 (YLT): 'Thou dost not lift up a vain report; thou dost not put thy hand with a wicked man to be a violent witness..."
 weight: 23
 ---
 
