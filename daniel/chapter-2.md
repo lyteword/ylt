@@ -1,8 +1,7 @@
 ---
-title: "Daniel 2 YLT | Read the Bible Online"
+title: "Daniel 2"
 linkTitle: "2"
-description: >
-  Read Daniel 2 Online | And in the second year of the reign of Nebuchadnezzar, dreamed hath Nebuchadnezzar dreams, and his spirit doth move itself, and his sleep hath been against him...
+description: "Daniel 2 (YLT): And in the second year of the reign of Nebuchadnezzar, dreamed hath Nebuchadnezzar dreams, and his spirit doth move itself, and his sleep hath been against him..."
 weight: 2
 ---
 

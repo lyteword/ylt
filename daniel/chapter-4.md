@@ -1,8 +1,7 @@
 ---
-title: "Daniel 4 YLT | Read the Bible Online"
+title: "Daniel 4"
 linkTitle: "4"
-description: >
-  Read Daniel 4 Online | 'Nebuchadnezzar the king to all peoples, nations, and languages, who are dwelling in all the earth: Your peace be great...
+description: "Daniel 4 (YLT): 'Nebuchadnezzar the king to all peoples, nations, and languages, who are dwelling in all the earth: Your peace be great..."
 weight: 4
 ---
 

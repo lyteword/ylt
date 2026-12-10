@@ -1,8 +1,7 @@
 ---
-title: "Daniel 8 YLT | Read the Bible Online"
+title: "Daniel 8"
 linkTitle: "8"
-description: >
-  Read Daniel 8 Online | 'In the third year of the reign of Belshazzar the king, a vision hath appeared unto me — I Daniel — after that which had appeared unto me at the beginning...
+description: "Daniel 8 (YLT): 'In the third year of the reign of Belshazzar the king, a vision hath appeared unto me — I Daniel — after that which had appeared unto me at the beginning..."
 weight: 8
 ---
 

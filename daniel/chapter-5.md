@@ -1,8 +1,7 @@
 ---
-title: "Daniel 5 YLT | Read the Bible Online"
+title: "Daniel 5"
 linkTitle: "5"
-description: >
-  Read Daniel 5 Online | Belshazzar the king hath made a great feast to a thousand of his great men, and before the thousand he is drinking wine...
+description: "Daniel 5 (YLT): Belshazzar the king hath made a great feast to a thousand of his great men, and before the thousand he is drinking wine..."
 weight: 5
 ---
 
