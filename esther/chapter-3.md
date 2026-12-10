@@ -1,8 +1,7 @@
 ---
-title: "Esther 3 YLT | Read the Bible Online"
+title: "Esther 3"
 linkTitle: "3"
-description: >
-  Read Esther 3 Online | After these things hath the king Ahasuerus exalted Haman son of Hammedatha the Agagite, and lifteth him up, and setteth his throne above all the heads who [are] with him...
+description: "Esther 3 (YLT): After these things hath the king Ahasuerus exalted Haman son of Hammedatha the Agagite, and lifteth him up, and setteth his throne above all the heads who [are] with him..."
 weight: 3
 ---
 

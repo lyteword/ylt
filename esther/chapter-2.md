@@ -1,8 +1,7 @@
 ---
-title: "Esther 2 YLT | Read the Bible Online"
+title: "Esther 2"
 linkTitle: "2"
-description: >
-  Read Esther 2 Online | After these things, at the ceasing of the fury of the king Ahasuerus, he hath remembered Vashti, and that which she did, and that which hath been decreed concerning her...
+description: "Esther 2 (YLT): After these things, at the ceasing of the fury of the king Ahasuerus, he hath remembered Vashti, and that which she did, and that which hath been decreed concerning her..."
 weight: 2
 ---
 
