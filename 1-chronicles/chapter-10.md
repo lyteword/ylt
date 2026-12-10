@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 10 YLT | Read the Bible Online"
+title: "1 Chronicles 10"
 linkTitle: "10"
-description: >
-  Read 1 Chronicles 10 Online | And the Philistines have fought with Israel, and the men of Israel flee from the face of the Philistines, and fall wounded in mount Gilboa...
+description: "1 Chronicles 10 (YLT): And the Philistines have fought with Israel, and the men of Israel flee from the face of the Philistines, and fall wounded in mount Gilboa..."
 weight: 10
 ---
 

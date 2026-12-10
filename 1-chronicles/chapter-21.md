@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 21 YLT | Read the Bible Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 1 Chronicles 21 Online | And there standeth up an adversary against Israel, and persuadeth David to number Israel...
+description: "1 Chronicles 21 (YLT): And there standeth up an adversary against Israel, and persuadeth David to number Israel..."
 weight: 21
 ---
 

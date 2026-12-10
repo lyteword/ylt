@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 15 YLT | Read the Bible Online"
+title: "1 Chronicles 15"
 linkTitle: "15"
-description: >
-  Read 1 Chronicles 15 Online | And he maketh for himself houses in the city of David, and prepareth a place for the ark of God, and stretcheth out for it a tent...
+description: "1 Chronicles 15 (YLT): And he maketh for himself houses in the city of David, and prepareth a place for the ark of God, and stretcheth out for it a tent..."
 weight: 15
 ---
 

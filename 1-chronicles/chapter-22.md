@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 22 YLT | Read the Bible Online"
+title: "1 Chronicles 22"
 linkTitle: "22"
-description: >
-  Read 1 Chronicles 22 Online | And David saith, 'This is the house of Jehovah God, and this the altar for burnt-offering for Israel....
+description: "1 Chronicles 22 (YLT): And David saith, 'This is the house of Jehovah God, and this the altar for burnt-offering for Israel..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 11 YLT | Read the Bible Online"
+title: "1 Chronicles 11"
 linkTitle: "11"
-description: >
-  Read 1 Chronicles 11 Online | And gathered are all Israel unto David to Hebron, saying, 'Lo, thy bone and thy flesh [are] we...
+description: "1 Chronicles 11 (YLT): And gathered are all Israel unto David to Hebron, saying, 'Lo, thy bone and thy flesh [are] we..."
 weight: 11
 ---
 

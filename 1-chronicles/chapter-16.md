@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 16 YLT | Read the Bible Online"
+title: "1 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 1 Chronicles 16 Online | And they bring in the ark of God, and set it up in the midst of the tent that David hath stretched out for it, and they bring near burnt-offerings and peace-offerings before God...
+description: "1 Chronicles 16 (YLT): And they bring in the ark of God, and set it up in the midst of the tent that David hath stretched out for it, and they bring near burnt-offerings and peace-offerings before God..."
 weight: 16
 ---
 

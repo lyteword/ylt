@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 23 YLT | Read the Bible Online"
+title: "1 Chronicles 23"
 linkTitle: "23"
-description: >
-  Read 1 Chronicles 23 Online | And David is old, and satisfied with days, and causeth his son Solomon to reign over Israel...
+description: "1 Chronicles 23 (YLT): And David is old, and satisfied with days, and causeth his son Solomon to reign over Israel..."
 weight: 23
 ---
 
