@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 3 YLT | Read the Bible Online"
+title: "Zephaniah 3"
 linkTitle: "3"
-description: >
-  Read Zephaniah 3 Online | Woe [to] the rebellious and polluted, The oppressing city...
+description: "Zephaniah 3 (YLT): Woe [to] the rebellious and polluted, The oppressing city..."
 weight: 3
 ---
 
