@@ -1,8 +1,7 @@
 ---
-title: "Romans 15 YLT | Read the Bible Online"
+title: "Romans 15"
 linkTitle: "15"
-description: >
-  Read Romans 15 Online | And we ought — we who are strong — to bear the infirmities of the weak, and not to please ourselves...
+description: "Romans 15 (YLT): And we ought — we who are strong — to bear the infirmities of the weak, and not to please ourselves..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Romans 4 YLT | Read the Bible Online"
+title: "Romans 4"
 linkTitle: "4"
-description: >
-  Read Romans 4 Online | What, then, shall we say Abraham our father, to have found, according to flesh...
+description: "Romans 4 (YLT): What, then, shall we say Abraham our father, to have found, according to flesh..."
 weight: 4
 ---
 

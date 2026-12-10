@@ -1,8 +1,7 @@
 ---
-title: "Romans 10 YLT | Read the Bible Online"
+title: "Romans 10"
 linkTitle: "10"
-description: >
-  Read Romans 10 Online | Brethren, the pleasure indeed of my heart, and my supplication that [is] to God for Israel, is — for salvation...
+description: "Romans 10 (YLT): Brethren, the pleasure indeed of my heart, and my supplication that [is] to God for Israel, is — for salvation..."
 weight: 10
 ---
 

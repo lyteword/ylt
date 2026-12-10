@@ -1,8 +1,7 @@
 ---
-title: "Romans 7 YLT | Read the Bible Online"
+title: "Romans 7"
 linkTitle: "7"
-description: >
-  Read Romans 7 Online | Are ye ignorant, brethren — for to those knowing law I speak — that the law hath lordship over the man as long as he liveth...
+description: "Romans 7 (YLT): Are ye ignorant, brethren — for to those knowing law I speak — that the law hath lordship over the man as long as he liveth..."
 weight: 7
 ---
 

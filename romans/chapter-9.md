@@ -1,8 +1,7 @@
 ---
-title: "Romans 9 YLT | Read the Bible Online"
+title: "Romans 9"
 linkTitle: "9"
-description: >
-  Read Romans 9 Online | Truth I say in Christ, I lie not, my conscience bearing testimony with me in the Holy Spirit...
+description: "Romans 9 (YLT): Truth I say in Christ, I lie not, my conscience bearing testimony with me in the Holy Spirit..."
 weight: 9
 ---
 

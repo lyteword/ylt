@@ -1,8 +1,7 @@
 ---
-title: "Romans 14 YLT | Read the Bible Online"
+title: "Romans 14"
 linkTitle: "14"
-description: >
-  Read Romans 14 Online | And him who is weak in the faith receive ye — not to determinations of reasonings...
+description: "Romans 14 (YLT): And him who is weak in the faith receive ye — not to determinations of reasonings..."
 weight: 14
 ---
 

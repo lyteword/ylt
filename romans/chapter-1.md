@@ -1,8 +1,7 @@
 ---
-title: "Romans 1 YLT | Read the Bible Online"
+title: "Romans 1"
 linkTitle: "1"
-description: >
-  Read Romans 1 Online | Paul, a servant of Jesus Christ, a called apostle, having been separated to the good news of God ...
+description: "Romans 1 (YLT): Paul, a servant of Jesus Christ, a called apostle, having been separated to the good news of God ..."
 weight: 1
 ---
 
