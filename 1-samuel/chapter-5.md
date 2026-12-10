@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 5 YLT | Read the Bible Online"
+title: "1 Samuel 5"
 linkTitle: "5"
-description: >
-  Read 1 Samuel 5 Online | And the Philistines have taken the ark of God, and bring it in from Eben-Ezer to Ashdod...
+description: "1 Samuel 5 (YLT): And the Philistines have taken the ark of God, and bring it in from Eben-Ezer to Ashdod..."
 weight: 5
 ---
 

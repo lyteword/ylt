@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 10 YLT | Read the Bible Online"
+title: "1 Samuel 10"
 linkTitle: "10"
-description: >
-  Read 1 Samuel 10 Online | And Samuel taketh the vial of the oil, and poureth on his head, and kisseth him, and saith, 'Is it not because Jehovah hath appointed thee over His inheritance for leader...
+description: "1 Samuel 10 (YLT): And Samuel taketh the vial of the oil, and poureth on his head, and kisseth him, and saith, 'Is it not because Jehovah hath appointed thee over His inheritance for leader..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 1 YLT | Read the Bible Online"
+title: "1 Samuel 1"
 linkTitle: "1"
-description: >
-  Read 1 Samuel 1 Online | And there is a certain man of Ramathaim-Zophim, of the hill-country of Ephraim, and his name [is] Elkanah, son of Jeroham, son of Elihu, son of Tohu, son of Zuph, and Ephrathite...
+description: "1 Samuel 1 (YLT): And there is a certain man of Ramathaim-Zophim, of the hill-country of Ephraim, and his name [is] Elkanah, son of Jeroham, son of Elihu, son of Tohu, son of Zuph, and Ephrathite..."
 weight: 1
 ---
 

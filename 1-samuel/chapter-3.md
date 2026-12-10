@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 3 YLT | Read the Bible Online"
+title: "1 Samuel 3"
 linkTitle: "3"
-description: >
-  Read 1 Samuel 3 Online | And the youth Samuel is serving Jehovah before Eli, and the word of Jehovah hath been precious in those days — there is no vision broken forth...
+description: "1 Samuel 3 (YLT): And the youth Samuel is serving Jehovah before Eli, and the word of Jehovah hath been precious in those days — there is no vision broken forth..."
 weight: 3
 ---
 

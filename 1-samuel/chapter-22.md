@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 22 YLT | Read the Bible Online"
+title: "1 Samuel 22"
 linkTitle: "22"
-description: >
-  Read 1 Samuel 22 Online | And David goeth thence, and is escaped unto the cave of Adullam, and his brethren hear, and all the house of his father, and go down unto him thither...
+description: "1 Samuel 22 (YLT): And David goeth thence, and is escaped unto the cave of Adullam, and his brethren hear, and all the house of his father, and go down unto him thither..."
 weight: 22
 ---
 

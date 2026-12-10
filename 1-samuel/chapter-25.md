@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 25 YLT | Read the Bible Online"
+title: "1 Samuel 25"
 linkTitle: "25"
-description: >
-  Read 1 Samuel 25 Online | And Samuel dieth, and all Israel are gathered, and mourn for him, and bury him in his house, in Ramah; and David riseth and goeth down unto the wilderness of Paran...
+description: "1 Samuel 25 (YLT): And Samuel dieth, and all Israel are gathered, and mourn for him, and bury him in his house, in Ramah; and David riseth and goeth down unto the wilderness of Paran..."
 weight: 25
 ---
 

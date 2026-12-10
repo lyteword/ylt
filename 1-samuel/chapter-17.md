@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 17 YLT | Read the Bible Online"
+title: "1 Samuel 17"
 linkTitle: "17"
-description: >
-  Read 1 Samuel 17 Online | And the Philistines gather their camps to battle, and are gathered to Shochoh, which [is] to Judah, and encamp between Shochoh and Azekah, in Ephes-Dammim...
+description: "1 Samuel 17 (YLT): And the Philistines gather their camps to battle, and are gathered to Shochoh, which [is] to Judah, and encamp between Shochoh and Azekah, in Ephes-Dammim..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 28 YLT | Read the Bible Online"
+title: "1 Samuel 28"
 linkTitle: "28"
-description: >
-  Read 1 Samuel 28 Online | And it cometh to pass in those days, that the Philistines gather their camps for the war, to fight against Israel, and Achish saith unto David, 'Thou dost certainly know that with me thou dost go out into the camp, thou and thy men....
+description: "1 Samuel 28 (YLT): And it cometh to pass in those days, that the Philistines gather their camps for the war, to fight against Israel, and Achish saith unto David, 'Thou dost certainly know that with me thou dost go out into the camp, thou and thy men..."
 weight: 28
 ---
 
