@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 4 YLT | Read the Bible Online"
+title: "Zechariah 4"
 linkTitle: "4"
-description: >
-  Read Zechariah 4 Online | And the messenger who is speaking with me doth turn back, and stir me up as one who is stirred up out of his sleep...
+description: "Zechariah 4 (YLT): And the messenger who is speaking with me doth turn back, and stir me up as one who is stirred up out of his sleep..."
 weight: 4
 ---
 

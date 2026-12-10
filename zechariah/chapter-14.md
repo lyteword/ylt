@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 14 YLT | Read the Bible Online"
+title: "Zechariah 14"
 linkTitle: "14"
-description: >
-  Read Zechariah 14 Online | Lo, a day hath come to Jehovah, And divided hath been thy spoil in thy midst...
+description: "Zechariah 14 (YLT): Lo, a day hath come to Jehovah, And divided hath been thy spoil in thy midst..."
 weight: 14
 ---
 

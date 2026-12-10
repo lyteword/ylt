@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 11 YLT | Read the Bible Online"
+title: "Zechariah 11"
 linkTitle: "11"
-description: >
-  Read Zechariah 11 Online | Open, O Lebanon, thy doors, And fire doth devour among thy cedars...
+description: "Zechariah 11 (YLT): Open, O Lebanon, thy doors, And fire doth devour among thy cedars..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 7 YLT | Read the Bible Online"
+title: "Zechariah 7"
 linkTitle: "7"
-description: >
-  Read Zechariah 7 Online | And it cometh to pass, in the fourth year of Darius the king hath a word of Jehovah been unto Zechariah, in the fourth of the ninth month, in Chisleu...
+description: "Zechariah 7 (YLT): And it cometh to pass, in the fourth year of Darius the king hath a word of Jehovah been unto Zechariah, in the fourth of the ninth month, in Chisleu..."
 weight: 7
 ---
 
