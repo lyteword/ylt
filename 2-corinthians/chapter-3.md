@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 3 YLT | Read the Bible Online"
+title: "2 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 2 Corinthians 3 Online | Do we begin again to recommend ourselves, except we need, as some, letters of recommendation unto you, or from you...
+description: "2 Corinthians 3 (YLT): Do we begin again to recommend ourselves, except we need, as some, letters of recommendation unto you, or from you..."
 weight: 3
 ---
 

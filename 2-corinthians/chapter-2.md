@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 2 YLT | Read the Bible Online"
+title: "2 Corinthians 2"
 linkTitle: "2"
-description: >
-  Read 2 Corinthians 2 Online | And I decided this to myself, not again to come in sorrow unto you...
+description: "2 Corinthians 2 (YLT): And I decided this to myself, not again to come in sorrow unto you..."
 weight: 2
 ---
 

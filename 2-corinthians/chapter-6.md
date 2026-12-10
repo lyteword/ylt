@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 6 YLT | Read the Bible Online"
+title: "2 Corinthians 6"
 linkTitle: "6"
-description: >
-  Read 2 Corinthians 6 Online | And working together also we call upon [you] that ye receive not in vain the grace of God ...
+description: "2 Corinthians 6 (YLT): And working together also we call upon [you] that ye receive not in vain the grace of God ..."
 weight: 6
 ---
 

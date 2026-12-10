@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 11 YLT | Read the Bible Online"
+title: "2 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 2 Corinthians 11 Online | O that ye were bearing with me a little of the folly, but ye also do bear with me...
+description: "2 Corinthians 11 (YLT): O that ye were bearing with me a little of the folly, but ye also do bear with me..."
 weight: 11
 ---
 
