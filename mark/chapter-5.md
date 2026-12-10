@@ -1,8 +1,7 @@
 ---
-title: "Mark 5 YLT | Read the Bible Online"
+title: "Mark 5"
 linkTitle: "5"
-description: >
-  Read Mark 5 Online | And they came to the other side of the sea, to the region of the Gadarenes...
+description: "Mark 5 (YLT): And they came to the other side of the sea, to the region of the Gadarenes..."
 weight: 5
 ---
 

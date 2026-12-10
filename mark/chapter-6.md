@@ -1,8 +1,7 @@
 ---
-title: "Mark 6 YLT | Read the Bible Online"
+title: "Mark 6"
 linkTitle: "6"
-description: >
-  Read Mark 6 Online | And he went forth thence, and came to his own country, and his disciples do follow him...
+description: "Mark 6 (YLT): And he went forth thence, and came to his own country, and his disciples do follow him..."
 weight: 6
 ---
 

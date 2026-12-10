@@ -1,8 +1,7 @@
 ---
-title: "Mark 1 YLT | Read the Bible Online"
+title: "Mark 1"
 linkTitle: "1"
-description: >
-  Read Mark 1 Online | A beginning of the good news of Jesus Christ, Son of God...
+description: "Mark 1 (YLT): A beginning of the good news of Jesus Christ, Son of God..."
 weight: 1
 ---
 

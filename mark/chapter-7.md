@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 YLT | Read the Bible Online"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Read Mark 7 Online | And gathered together unto him are the Pharisees, and certain of the scribes, having come from Jerusalem...
+description: "Mark 7 (YLT): And gathered together unto him are the Pharisees, and certain of the scribes, having come from Jerusalem..."
 weight: 7
 ---
 
