@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 24 YLT | Read the Bible Online"
+title: "2 Kings 24"
 linkTitle: "24"
-description: >
-  Read 2 Kings 24 Online | In his days hath Nebuchadnezzar king of Babylon come up, and Jehoiakim is to him a servant three years; and he turneth and rebelleth against him...
+description: "2 Kings 24 (YLT): In his days hath Nebuchadnezzar king of Babylon come up, and Jehoiakim is to him a servant three years; and he turneth and rebelleth against him..."
 weight: 24
 ---
 

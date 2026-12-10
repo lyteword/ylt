@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 3 YLT | Read the Bible Online"
+title: "2 Kings 3"
 linkTitle: "3"
-description: >
-  Read 2 Kings 3 Online | And Jehoram son of Ahab hath reigned over Israel, in Samaria, in the eighteenth year of Jehoshaphat king of Judah, and he reigneth twelve years...
+description: "2 Kings 3 (YLT): And Jehoram son of Ahab hath reigned over Israel, in Samaria, in the eighteenth year of Jehoshaphat king of Judah, and he reigneth twelve years..."
 weight: 3
 ---
 

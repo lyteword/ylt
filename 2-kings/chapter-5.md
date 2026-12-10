@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 5 YLT | Read the Bible Online"
+title: "2 Kings 5"
 linkTitle: "5"
-description: >
-  Read 2 Kings 5 Online | And Naaman, head of the host of the king of Aram, was a great man before his lord, and accepted of face, for by him had Jehovah given salvation to Aram, and the man was mighty in valour — leprous...
+description: "2 Kings 5 (YLT): And Naaman, head of the host of the king of Aram, was a great man before his lord, and accepted of face, for by him had Jehovah given salvation to Aram, and the man was mighty in valour — leprous..."
 weight: 5
 ---
 
