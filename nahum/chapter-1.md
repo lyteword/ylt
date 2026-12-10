@@ -1,8 +1,7 @@
 ---
-title: "Nahum 1 YLT | Read the Bible Online"
+title: "Nahum 1"
 linkTitle: "1"
-description: >
-  Read Nahum 1 Online | Burden of Nineveh. The Book of the Vision of Nahum the Elkoshite...
+description: "Nahum 1 (YLT): Burden of Nineveh. The Book of the Vision of Nahum the Elkoshite..."
 weight: 1
 ---
 
