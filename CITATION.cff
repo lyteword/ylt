@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "The Holy Bible: Young's Literal Translation (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/ylt"
+url: "https://github.com/lyteword/ylt"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - youngs-literal-translation
+  - ylt
+  - robert-young
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Holy Bible, Consisting of the Old and New Covenants, Translated According to the Letter and Idioms of the Original Languages"
+    authors:
+      - family-names: "Young"
+        given-names: "Robert"
+    year: 1898
+    edition: "3rd revised edition"
+    publisher:
+      name: "George Adam Young & Co."
+      city: "Edinburgh"
+    notes: "First published in Edinburgh by A. Fullarton & Co. in 1862; revised in 1863/1887, with the final 3rd revised edition published posthumously in Edinburgh by George Adam Young & Co. in 1898 (the text basis of eBible.org engylt)."
+  - type: data
+    title: "Young's Literal Translation (engylt)"
+    authors:
+      - family-names: "Young"
+        given-names: "Robert"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=engylt"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions (1898 revised edition)."

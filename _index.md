@@ -2,12 +2,12 @@
 title: "Young's Literal Translation (YLT)"
 linkTitle: "Young's Literal Translation"
 description: "A highly literal translation that attempts to preserve the grammatical structure and verb tenses of the Hebrew and Greek."
-meta: "1862 · Young's Literal Translation"
-year: "1862"
+meta: "1898 · Young's Literal Translation"
+year: "1898"
 weight: 6
 cascade:
   edition: "Young's Literal Translation"
-  year: "1862"
+  year: "1898"
 ---
 
 The Young’s Literal Translation (YLT) is an English translation of the Bible produced by the Scottish publisher and biblical scholar Robert Young. First published in 1862 and later revised in 1887 and 1898, it was created with the goal of presenting the biblical text as closely as possible to the original Hebrew and Greek wording. Young is also known for compiling Young’s Analytical Concordance to the Bible, and his translation reflects the same scholarly emphasis on direct engagement with the original languages.
